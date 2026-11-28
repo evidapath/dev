@@ -657,3 +657,15 @@ text without such a phrase is still refused. 13 per-term/per-credit folders rebu
 us_fields.field_for: "artificial intelligence", "computational finance", "integrated circuit", "intelligent medic",
 "nanomedicine" mapped before the generic keys (AI had been mapped to Art).
 .xls/.xlsx catalogues are converted to text pages (tju-catalog-2027.txt, hit-majors-2027.txt) so quotes are checked.
+
+## 2026-11-29: third batch (5 of 10; the list's remaining entries are mostly blocked)
+
+Pending (all dry-run HTTP 200; new countries be, fr): ugent (Ghent, 67 Dutch-taught bachelor's, € 1181.40 per 60
+credits for EEA and non-EEA students, 2026-2027), uga (Grenoble Alpes, 32 licences, differentiated fee €2,902),
+upc (Paris Cité, 13 licences; 2027-28 differentiated fee 2 902 €), sorbonne (9 Lettres licences, €178 with non-EU
+exemption policy), saclay (3 licences, €178, 2025-26 figure). French licences are added only where the programme
+page states the length with a figure (builder checks the number).
+
+Held (reasons in the queue): Seoul National, Copenhagen, Toulouse, UAB, Complutense, UNAM, Unicamp, Utah.
+Remaining todo entries are blocked (403), unpublished for 2027, in currencies the app can't convert (SAR, LBP,
+EGP, IRR), or Spanish/French catalogues without a checkable length.

@@ -1,0 +1,56 @@
+{
+  "uni": "be-ugent",
+  "slug": "wiskunde",
+  "sources": {
+    "course": {
+      "url": "https://studiekiezer.ugent.be/2027/bachelor-of-science-in-de-wiskunde",
+      "page": "84fca1aa5dcc",
+      "title": "Bachelor of Science in de wiskunde | UGent Studiekiezer 2027-2028",
+      "organization": "Ghent University",
+      "quotes": [
+        "Universiteit Gent: Bachelor of Science in de wiskunde",
+        "2027-2028",
+        "bacheloropleiding 3 jaar 180 studiepunten Faculteit Wetenschappen Nederlands"
+      ]
+    },
+    "fees": {
+      "url": "https://www.ugent.be/student/en/administration/tuition/tuition-fee-bachelor-programme-linking-programme-and-preparatory-programme.htm/copy_of_tuitionbalinkprepa20262027",
+      "page": "71f5f31d2cf8",
+      "title": "Tuition Fee Bachelor Programme, Linking Programme and Preparatory Programme 2026-2027 | Ghent University",
+      "organization": "Ghent University",
+      "quotes": [
+        "Tuition Fee Bachelor Programme, Linking Programme and Preparatory Programme 2026-2027",
+        "EEA-students and N on-EEA students enrolled for Dutch- taught programmes with a diplomacontract",
+        "€ 305.40 fixed amount + € 14.60 per credit For 60 credits: € 1181.40",
+        "© 2026 Ghent University"
+      ]
+    }
+  },
+  "program": {
+    "name": "Bachelor of Science in de wiskunde",
+    "degree_type": "Bachelor of Science",
+    "field": "Mathematics",
+    "faculty": "Faculteit Wetenschappen",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "nl"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "",
+    "source": "course",
+    "summary": "Bachelor of Science in de wiskunde, Faculteit Wetenschappen, Ghent University; bachelor's programme, 3 years, 180 credits, taught in Dutch.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "all-students",
+      "currency": "EUR",
+      "tuition_annual": 1181.4,
+      "academic_year": "2026-2027 (2027-2028 rate not yet on this page)",
+      "source": "fees",
+      "note": "Dutch-taught programmes, EEA and non-EEA students: € 305.40 fixed amount + € 14.60 per credit; for 60 credits € 1181.40 (2026-2027)."
+    }
+  ],
+  "admissions": []
+}

@@ -1,0 +1,54 @@
+{
+  "uni": "be-ugent",
+  "name": "Ghent University",
+  "aliases": [
+    "Universiteit Gent",
+    "UGent"
+  ],
+  "type": "public",
+  "website": "https://www.ugent.be",
+  "country": {
+    "cc": "be",
+    "name": "Belgium",
+    "currency": "EUR"
+  },
+  "city": {
+    "slug": "be-ghent",
+    "name": "Ghent"
+  },
+  "sources": {
+    "main": {
+      "url": "https://www.ugent.be/student/en/administration/tuition/tuition-fee-bachelor-programme-linking-programme-and-preparatory-programme.htm/copy_of_tuitionbalinkprepa20262027",
+      "page": "71f5f31d2cf8",
+      "title": "Tuition Fee Bachelor Programme, Linking Programme and Preparatory Programme 2026-2027 | Ghent University",
+      "organization": "Ghent University",
+      "quotes": [
+        "Tuition Fee Bachelor Programme, Linking Programme and Preparatory Programme 2026-2027",
+        "EEA-students and N on-EEA students enrolled for Dutch- taught programmes with a diplomacontract",
+        "€ 305.40 fixed amount + € 14.60 per credit For 60 credits: € 1181.40",
+        "© 2026 Ghent University"
+      ]
+    },
+    "fees": {
+      "url": "https://www.ugent.be/student/en/administration/tuition/tuition-fee-bachelor-programme-linking-programme-and-preparatory-programme.htm/copy_of_tuitionbalinkprepa20262027",
+      "page": "71f5f31d2cf8",
+      "title": "Tuition Fee Bachelor Programme, Linking Programme and Preparatory Programme 2026-2027 | Ghent University",
+      "organization": "Ghent University",
+      "quotes": [
+        "Tuition Fee Bachelor Programme, Linking Programme and Preparatory Programme 2026-2027",
+        "EEA-students and N on-EEA students enrolled for Dutch- taught programmes with a diplomacontract",
+        "€ 305.40 fixed amount + € 14.60 per credit For 60 credits: € 1181.40",
+        "© 2026 Ghent University"
+      ]
+    }
+  },
+  "main_source": "main",
+  "residency": [
+    {
+      "key": "all-students",
+      "label": "EEA and non-EEA students (Dutch-taught)",
+      "description": "UGent tuition for Dutch-taught bachelor's programmes, 2026-2027.",
+      "source": "fees"
+    }
+  ]
+}

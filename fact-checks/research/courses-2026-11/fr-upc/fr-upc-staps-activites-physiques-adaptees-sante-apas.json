@@ -1,0 +1,57 @@
+{
+  "uni": "fr-upc",
+  "slug": "staps-activites-physiques-adaptees-sante-apas",
+  "sources": {
+    "course": {
+      "url": "https://odf.u-paris.fr/fr/offre-de-formation/licence-XA/sciences-humaines-et-sociales-SHS/staps-activites-physiques-adaptees-sante-apas-KI4GE152.html",
+      "page": "472b9c9e711a",
+      "title": "Licence STAPS - Activités Physiques Adaptées – Santé (APAS) | Université Paris Cité (ODF)",
+      "organization": "Université Paris Cité",
+      "quotes": [
+        "STAPS - Activités Physiques Adaptées – Santé (APAS) - Paris Cité",
+        "Licence STAPS de l’Université Paris Cité, assortie de trois mentions est organisée en trois années",
+        "Niveau d'études visé BAC +3 (niveau 6)"
+      ]
+    },
+    "fees": {
+      "url": "https://u-paris.fr/droits-dinscription-tarifs-exonerations/",
+      "page": "f4799073a988",
+      "title": "Droits d'inscription / Tarifs / Exonérations | Université Paris Cité",
+      "organization": "Université Paris Cité",
+      "quotes": [
+        "Montant des droits 2026-2027 : 178 euros pour une inscription en licence",
+        "Tous les étudiants extracommunautaires sont désormais susceptibles d’être assujettis aux droits différenciés, sauf s’ils relèvent d’une situation d’exonération prévue par la réglementation ou d’une décision d’exonération accordée par l’établissement.",
+        "Les montants des droits différenciés applicables en 2026-2027 sont les suivants : – Inscription en licence : 2 902 €",
+        "Droits d’inscription 2027-2028",
+        "l’université Paris Cité"
+      ]
+    }
+  },
+  "program": {
+    "name": "Licence STAPS - Activités Physiques Adaptées – Santé (APAS)",
+    "degree_type": "Licence (Bachelor)",
+    "field": "Sport Science",
+    "faculty": "",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "fr"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "",
+    "source": "course",
+    "summary": "Licence STAPS - Activités Physiques Adaptées – Santé (APAS), Université Paris Cité; a three-year licence (stated on the programme page).",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "international",
+      "currency": "EUR",
+      "tuition_annual": 2902,
+      "academic_year": "2027-2028 (2026-2027 amounts)",
+      "source": "fees",
+      "note": "From 2027-2028 new non-EU students may be charged the differentiated licence fee, 2 902 € at 2026-2027 rates, unless exempt; the national licence fee is 178 euros."
+    }
+  ],
+  "admissions": []
+}

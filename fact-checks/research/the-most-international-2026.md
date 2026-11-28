@@ -75,7 +75,7 @@ Countries new to EvidaPath (need country maps, card tint, visa links with the fi
 | 62 | University of California, Berkeley | United States | done (pending 2026-11-26-berkeley.ndjson) |
 | 63 | Lebanese University | Lebanon | todo |
 | 64 | Free University of Berlin | Germany | done (pending 2026-11-26-fu-berlin.ndjson; German-taught, no tuition) |
-| 65 | University of Copenhagen | Denmark | todo |
+| 65 | University of Copenhagen | Denmark | held: no bachelor's tuition figure found; bachelor's are Danish-taught (2026-11-29) |
 | =66 | Universität Heidelberg | Germany | have |
 | =66 | Yale University | United States | done (pending 2026-11-26-yale.ndjson) |
 | 68 | Columbia University | United States | done (pending 2026-11-27-columbia.ndjson; 78 Columbia College majors; Columbia Engineering not added) |
@@ -85,7 +85,7 @@ Countries new to EvidaPath (need country maps, card tint, visa links with the fi
 | 72 | University of Oslo | Norway | done (pending 2026-11-27-oslo.ndjson; Technology Systems, its English bachelor's) |
 | =73 | Humboldt University of Berlin | Germany | held: no current semester-fee page found (only a ~10-year-old one) (2026-11-26) |
 | =73 | University of Cape Town | South Africa | held: 2027 fees not yet published (per-course fees) (2026-11-26) |
-| 75 | Sorbonne University | France | todo |
+| 75 | Sorbonne University | France | done (pending 2026-11-27-sorbonne.ndjson; 9 Faculté des Lettres licences stating 6 semestres / 3 ans; Sciences and Health catalogues not read) |
 | 76 | Johns Hopkins University | United States | done (pending 2026-11-26-jhu.ndjson) |
 | 77 | Georgia Institute of Technology | United States | done (pending 2026-11-26-gatech.ndjson) |
 | 78 | LMU Munich | Germany | have |
@@ -102,10 +102,10 @@ Countries new to EvidaPath (need country maps, card tint, visa links with the fi
 | =89 | Purdue University West Lafayette | United States | have |
 | =89 | University of Tübingen | Germany | done (pending 2026-11-26-tuebingen.ndjson; German-taught) |
 | 91 | University of California, Irvine | United States | held: no statement of the standard length found (2026-11-27) |
-| =92 | Ghent University | Belgium | todo |
+| =92 | Ghent University | Belgium | done (pending 2026-11-27-ugent.ndjson; 67 Dutch-taught bachelor's; ~45 LW language combinations not reachable (lazy-loaded); 3 English-taught held: fee only 'same as master') |
 | =92 | University of Rochester | United States | done (pending 2026-11-27-rochester.ndjson; 92 Arts & Sciences and Hajim programmes; Eastman and Nursing not added) |
 | 94 | University of Bonn | Germany | done (pending 2026-11-27-bonn.ndjson; 59 BA/BSc; no tuition, ~EUR 300/semester) |
-| 95 | Université Paris-Saclay | France | todo |
+| 95 | Université Paris-Saclay | France | done (pending 2026-11-27-saclay.ndjson; 3 licences stating 3 années; €178, 2025-26 figure) |
 | 96 | Technical University of Berlin | Germany | have |
 | 97 | New York University | United States | have |
 | 98 | Boston University | United States | done (pending 2026-11-27-bu.ndjson; 136 majors) |
@@ -115,10 +115,10 @@ Countries new to EvidaPath (need country maps, card tint, visa links with the fi
 | 102 | RWTH Aachen University | Germany | have |
 | 103 | Politecnico di Milano | Italy | have |
 | 104 | Duke University | United States | held: bulletin 'All Programs' page renders without the list (2026-11-27) |
-| 105 | Universitat Autònoma de Barcelona (UAB) | Spain | todo |
-| 106 | Université Paris Cité | France | todo |
+| 105 | Universitat Autònoma de Barcelona (UAB) | Spain | held: non-EU bachelor's credit price not clearly labelled (2026-11-29) |
+| 106 | Université Paris Cité | France | done (pending 2026-11-27-upc.ndjson; 13 licences stating 3 years with a figure; 2027-28 differentiated fee 2 902 €) |
 | 107 | University of Southern California | United States | held: catalogue degree list page is an archived overview; flat tuition $37,692/semester found (2026-11-28) |
-| 108 | University of Toulouse | France | todo |
+| 108 | University of Toulouse | France | held: catalogue spans member institutions with different non-EU fee policies (2026-11-29) |
 | 109 | Stony Brook University | United States | held: catalog majors page loads without the list (2026-11-27) |
 | 110 | Charles University | Czechia | done (pending 2026-11-27-cuni.ndjson; all 21 full-time English-taught bachelor's in the admission portal) |
 | 111 | University of California, Santa Cruz | United States | done (pending 2026-11-27-ucsc.ndjson; 75 majors) |
@@ -126,7 +126,7 @@ Countries new to EvidaPath (need country maps, card tint, visa links with the fi
 | 113 | Sungkyunkwan University (SKKU) | South Korea | held: only an AY2020 fee table and a 2026 estimate range (2026-11-28) |
 | 114 | University of California, Los Angeles | United States | done (pending 2026-11-27-ucla.ndjson; 134 majors) |
 | =115 | Northwestern University | United States | done (pending 2026-11-27-northwestern.ndjson; 86 majors; adjunct majors left out) |
-| =115 | Université Grenoble Alpes | France | todo |
+| =115 | Université Grenoble Alpes | France | done (pending 2026-11-27-uga.ndjson; 32 licences with 'Durée 3 ans'; differentiated fee €2,902) |
 | 117 | University of Hamburg | Germany | held: A-Z list 404; programme pages carry no details (2026-11-28) |
 | =118 | TU Dresden | Germany | held: programme search (SINS) renders results only in the browser (2026-11-28) |
 | =118 | University of Helsinki | Finland | done (pending 2026-11-27-helsinki.ndjson; the 2 English-taught bachelor's) |
@@ -151,7 +151,7 @@ Countries new to EvidaPath (need country maps, card tint, visa links with the fi
 | =138 | Virginia Polytechnic Institute and State University | United States | done (pending 2026-11-27-vt.ndjson; 107 majors with college fees; ~30 majors without a college tag on their page left out) |
 | 140 | North Carolina State University | United States | done (pending 2026-11-27-ncsu.ndjson; 94 majors) |
 | 141 | Tel Aviv University | Israel | done (pending 2026-11-27-tau.ndjson; BA Liberal Arts; Management & Liberal Arts held: no length stated) |
-| 142 | National Autonomous University of Mexico | Mexico | todo |
+| 142 | National Autonomous University of Mexico | Mexico | held: foreign-student fee in a 1978/1985 regulation ($ 5,000.00, currency basis unclear) (2026-11-29) |
 | 143 | University of Wisconsin-Madison | United States | held: business/nursing/engineering pay extra tuition not stated per major (2026-11-27) |
 | 145 | Indiana University | United States | held: programme list is 58 script pages mixing graduate and double-major entries (2026-11-28) |
 | 146 | Dartmouth College | United States | held: catalog gives 'twelve terms' including summer terms, not a length in years (2026-11-27) |
@@ -172,7 +172,7 @@ Countries new to EvidaPath (need country maps, card tint, visa links with the fi
 | 163 | Georgetown University | United States | done for the College of Arts & Sciences (pending 2026-11-27-georgetown.ndjson; 50 majors); SFS/MSB bulletin pages 404 |
 | 164 | Sapienza University of Rome | Italy | have |
 | 165 | University of Granada | Spain | todo |
-| 166 | Complutense University of Madrid | Spain | todo |
+| 166 | Complutense University of Madrid | Spain | held: price per level found (non-resident = 4th-enrolment rate), but degree length only in Spanish ordinals in leaflets (2026-11-29) |
 | =167 | University of Maryland, College Park | United States | done (pending 2026-11-27-umd.ndjson; 101 majors; junior/senior differential for Business, Engineering, CS) |
 | =169 | Hebrew University of Jerusalem | Israel | done (pending 2026-11-27-huji.ndjson; 3 international BA tracks) |
 | =169 | University of Iowa | United States | held: two official pages give different international fees (2026-11-27) |
@@ -193,10 +193,10 @@ Countries new to EvidaPath (need country maps, card tint, visa links with the fi
 | =184 | University of Minnesota | United States | held: 403 (bot protection) (2026-11-28) |
 | =186 | University of São Paulo | Brazil | todo |
 | =186 | University of Tsukuba | Japan | held: no programme length stated (2027 guidelines, English-programme pages) (2026-11-28) |
-| 188 | University of Utah | United States | todo |
+| 188 | University of Utah | United States | held: college surcharges per credit hour; yearly figure would understate (2026-11-29) |
 | 189 | Tianjin University | China | done (pending 2026-11-27-tju.ndjson; 80 programmes from the 2027 catalogue; Chinese-taught Clinical Medicine '4Y' left out, to check) |
 | =190 | Korea Advanced Institute of Science and Technology (KAIST) | South Korea | have |
-| =190 | Seoul National University | South Korea | todo |
+| =190 | Seoul National University | South Korea | held: Spring 2027 guide tuition table doesn't state the period (semester vs year) (2026-11-29) |
 | 192 | The University of Osaka | Japan | done (pending 2026-11-27-osaka.ndjson; Human Sciences International Undergraduate Degree Program, length from the 2027 guidelines) |
 | 193 | Kyoto University | Japan | done (pending 2026-11-27-kyoto.ndjson; Kyoto iUP, 9 faculties) |
 | 194 | Kyushu University | Japan | done (pending 2026-11-27-kyushu.ndjson; 4 IUPE programmes) |
@@ -204,7 +204,7 @@ Countries new to EvidaPath (need country maps, card tint, visa links with the fi
 | 198 | Nagoya University | Japan | done (pending 2026-11-27-nagoya.ndjson; 10 G30 programmes) |
 | 199 | Southeast University | China | todo |
 | 200 | Nankai University | China | held: 2027 programme catalogue download behind an image-code check (2026-11-28) |
-| 201 | University of Campinas | Brazil | todo |
+| 201 | University of Campinas | Brazil | held: entrance exam requires CPF/CRNM; no clear route for students abroad (2026-11-29) |
 | 202 | Keio University | Japan | held: no current PEARL/GIGA fee on the pages read (2026-11-27) |
 | =203 | Pohang University of Science and Technology (POSTECH) | South Korea | held: no list of majors or length stated for the international track (2026-11-28) |
 | =203 | Sichuan University | China | held: undated fee page, no programme durations (2026-11-28) |

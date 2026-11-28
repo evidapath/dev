@@ -1,0 +1,57 @@
+{
+  "uni": "fr-upc",
+  "name": "Université Paris Cité",
+  "aliases": [
+    "Paris Cité",
+    "Université de Paris",
+    "University Paris Cité"
+  ],
+  "type": "public",
+  "website": "https://u-paris.fr",
+  "country": {
+    "cc": "fr",
+    "name": "France",
+    "currency": "EUR"
+  },
+  "city": {
+    "slug": "fr-paris",
+    "name": "Paris"
+  },
+  "sources": {
+    "main": {
+      "url": "https://u-paris.fr/droits-dinscription-tarifs-exonerations/",
+      "page": "f4799073a988",
+      "title": "Droits d'inscription / Tarifs / Exonérations | Université Paris Cité",
+      "organization": "Université Paris Cité",
+      "quotes": [
+        "Montant des droits 2026-2027 : 178 euros pour une inscription en licence",
+        "Tous les étudiants extracommunautaires sont désormais susceptibles d’être assujettis aux droits différenciés, sauf s’ils relèvent d’une situation d’exonération prévue par la réglementation ou d’une décision d’exonération accordée par l’établissement.",
+        "Les montants des droits différenciés applicables en 2026-2027 sont les suivants : – Inscription en licence : 2 902 €",
+        "Droits d’inscription 2027-2028",
+        "l’université Paris Cité"
+      ]
+    },
+    "fees": {
+      "url": "https://u-paris.fr/droits-dinscription-tarifs-exonerations/",
+      "page": "f4799073a988",
+      "title": "Droits d'inscription / Tarifs / Exonérations | Université Paris Cité",
+      "organization": "Université Paris Cité",
+      "quotes": [
+        "Montant des droits 2026-2027 : 178 euros pour une inscription en licence",
+        "Tous les étudiants extracommunautaires sont désormais susceptibles d’être assujettis aux droits différenciés, sauf s’ils relèvent d’une situation d’exonération prévue par la réglementation ou d’une décision d’exonération accordée par l’établissement.",
+        "Les montants des droits différenciés applicables en 2026-2027 sont les suivants : – Inscription en licence : 2 902 €",
+        "Droits d’inscription 2027-2028",
+        "l’université Paris Cité"
+      ]
+    }
+  },
+  "main_source": "main",
+  "residency": [
+    {
+      "key": "international",
+      "label": "Non-EU students (differentiated fees, from 2027-2028)",
+      "description": "Université Paris Cité differentiated licence fee (2026-2027 amount).",
+      "source": "fees"
+    }
+  ]
+}

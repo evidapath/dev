@@ -1,0 +1,54 @@
+{
+  "uni": "fr-saclay",
+  "slug": "mathematiques",
+  "sources": {
+    "course": {
+      "url": "https://www.universite-paris-saclay.fr/formation/licence/mathematiques",
+      "page": "cb4eb8c88959",
+      "title": "Licence Mathématiques | Université Paris-Saclay",
+      "organization": "Université Paris-Saclay",
+      "quotes": [
+        "Mathématiques | Université Paris-Saclay",
+        "La Licence est un diplôme qui s'obtient au bout de 3 années d'études"
+      ]
+    },
+    "fees": {
+      "url": "https://www.universite-paris-saclay.fr/en/admission/tuition-fees",
+      "page": "5f0639bf2e28",
+      "title": "Tuition fees | Université Paris-Saclay",
+      "organization": "Université Paris-Saclay",
+      "quotes": [
+        "For the 2025–2026 academic year, tuition fees are set as follows (2026-2027 fees coming soon): Bachelor level Master level Doctoral level €178",
+        "non-EU students who are subject to differentiated fees are eligible for a partial exemption, which brings the differentiated registration fees in line with the fees applicable to domestic students",
+        "Tuition fees | Université Paris-Saclay"
+      ]
+    }
+  },
+  "program": {
+    "name": "Licence Mathématiques",
+    "degree_type": "Licence (Bachelor)",
+    "field": "Mathematics",
+    "faculty": "",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "fr"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "",
+    "source": "course",
+    "summary": "Licence Mathématiques, Université Paris-Saclay; three years (stated on the programme page).",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "all-students",
+      "currency": "EUR",
+      "tuition_annual": 178,
+      "academic_year": "2025-2026 (2026-2027 not yet published on the page)",
+      "source": "fees",
+      "note": "Bachelor level €178 (2025-2026; 2026-2027 fees coming soon). Non-EU students subject to differentiated fees get a partial exemption to the domestic rate."
+    }
+  ],
+  "admissions": []
+}

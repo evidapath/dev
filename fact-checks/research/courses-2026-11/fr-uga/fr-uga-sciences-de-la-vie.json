@@ -1,0 +1,57 @@
+{
+  "uni": "fr-uga",
+  "slug": "sciences-de-la-vie",
+  "sources": {
+    "course": {
+      "url": "https://formations.univ-grenoble-alpes.fr/fr/catalogue-2021/licence-XA/licence-sciences-de-la-vie-IAIB1MEI.html",
+      "page": "542f69a77d09",
+      "title": "Licence Sciences de la vie | UGA Catalogue des formations",
+      "organization": "Université Grenoble Alpes",
+      "quotes": [
+        "Licence Sciences de la vie - UGA - Catalogue des formations",
+        "Niveau d'étude visé Bac +3 ECTS 180 crédits Durée 3 ans Composante Département de la licence sciences et technologies (DLST), UFR de Chimie et de biologie, UFR Physique, Ingénierie, Terre, Environnement, Mécanique (PhITEM) Langue(s) d'enseignement Anglais",
+        "Niveau d'entrée Bac ",
+        "Programme 2027-2028"
+      ]
+    },
+    "fees": {
+      "url": "https://etudier.univ-grenoble-alpes.fr/en/apply-and-register/cost-of-education/registration-fees/the-amount-of-the-enrollment-fees-at-the-university-of-grenoble-alpes-1615749.kjsp",
+      "page": "c23869f48a9f",
+      "title": "The amount of the enrollment fees at the Université Grenoble Alpes",
+      "organization": "Université Grenoble Alpes",
+      "quotes": [
+        "UGA Tuition and Fees for the 2026–2027 Academic Year",
+        "Health-Specific Access Pathway (PASS) Second and third years of medical, pharmacy, and midwifery programs 178 € 167 € (*) €2,902",
+        "Differentiated tuition fees These higher fees are generally paid by students enrolled in bachelor’s and master’s programs who are not citizens of the European Union",
+        "Université Grenoble Alpes 621 Avenue Centrale 38400 Saint-Martin-d'Hères France"
+      ]
+    }
+  },
+  "program": {
+    "name": "Licence Sciences de la vie",
+    "degree_type": "Licence (Bachelor)",
+    "field": "Biology",
+    "faculty": "Département de la licence sciences et technologies (DLST), UFR de Chimie et de biologie, UFR Physique, Ingénierie, Terre, Environnement, Mécanique (PhITEM)",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "",
+    "source": "course",
+    "summary": "Licence Sciences de la vie, Département de la licence sciences et technologies (DLST), UFR de Chimie et de biologie, UFR Physique, Ingénierie, Terre, Environnement, Mécanique (PhITEM), Université Grenoble Alpes; 3 years (Bac +3), taught in Anglais.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "international",
+      "currency": "EUR",
+      "tuition_annual": 2902,
+      "academic_year": "2026-2027",
+      "source": "fees",
+      "note": "Bachelor's degree, 2026-2027: differentiated rate €2,902 for most non-EU students; national rate 178 € (EU/EEA and others not subject to differentiated fees)."
+    }
+  ],
+  "admissions": []
+}

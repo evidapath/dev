@@ -1,0 +1,56 @@
+{
+  "uni": "fr-sorbonne",
+  "name": "Sorbonne Université",
+  "aliases": [
+    "Sorbonne University",
+    "Sorbonne"
+  ],
+  "type": "public",
+  "website": "https://www.sorbonne-universite.fr",
+  "country": {
+    "cc": "fr",
+    "name": "France",
+    "currency": "EUR"
+  },
+  "city": {
+    "slug": "fr-paris",
+    "name": "Paris"
+  },
+  "sources": {
+    "main": {
+      "url": "https://www.sorbonne-universite.fr/en/education/study-sorbonne-university/enrolment-procedures-and-tuition-fees",
+      "page": "c5efe861880a",
+      "title": "Enrolment procedures and tuition fees | Sorbonne University",
+      "organization": "Sorbonne Université",
+      "quotes": [
+        "Enrolment fees for the 2026/2027 academic year*: Bachelor’s degree programmes: €178",
+        "Non-EU students who are subject to differentiated tuition fees but are not automatically exempt may apply for an exemption.",
+        "Sorbonne University has introduced an exemption policy",
+        "Enrolment procedures and tuition fees | Sorbonne Université",
+        "Sorbonne University 21, rue de l'école de médecine 75006 Paris"
+      ]
+    },
+    "fees": {
+      "url": "https://www.sorbonne-universite.fr/en/education/study-sorbonne-university/enrolment-procedures-and-tuition-fees",
+      "page": "c5efe861880a",
+      "title": "Enrolment procedures and tuition fees | Sorbonne University",
+      "organization": "Sorbonne Université",
+      "quotes": [
+        "Enrolment fees for the 2026/2027 academic year*: Bachelor’s degree programmes: €178",
+        "Non-EU students who are subject to differentiated tuition fees but are not automatically exempt may apply for an exemption.",
+        "Sorbonne University has introduced an exemption policy",
+        "Enrolment procedures and tuition fees | Sorbonne Université",
+        "Sorbonne University 21, rue de l'école de médecine 75006 Paris"
+      ]
+    }
+  },
+  "main_source": "main",
+  "residency": [
+    {
+      "key": "all-students",
+      "label": "All students (non-EU: after exemption)",
+      "description": "Sorbonne Université bachelor's enrolment fee, 2026/2027.",
+      "source": "fees"
+    }
+  ]
+}

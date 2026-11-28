@@ -1,0 +1,51 @@
+{
+  "uni": "fr-saclay",
+  "name": "Université Paris-Saclay",
+  "aliases": [
+    "Paris-Saclay University",
+    "Paris-Saclay"
+  ],
+  "type": "public",
+  "website": "https://www.universite-paris-saclay.fr",
+  "country": {
+    "cc": "fr",
+    "name": "France",
+    "currency": "EUR"
+  },
+  "city": {
+    "slug": "fr-gif-sur-yvette",
+    "name": "Gif-sur-Yvette"
+  },
+  "sources": {
+    "main": {
+      "url": "https://www.universite-paris-saclay.fr/formation/licence/sciences-de-la-vie",
+      "page": "fabf2a0c8afb",
+      "title": "Sciences de la Vie | Université Paris-Saclay",
+      "organization": "Université Paris-Saclay",
+      "quotes": [
+        "Sciences de la Vie | Université Paris-Saclay",
+        "Siège de l'université 3 rue Joliot Curie, Bâtiment Breguet, 91190 Gif-sur-Yvette"
+      ]
+    },
+    "fees": {
+      "url": "https://www.universite-paris-saclay.fr/en/admission/tuition-fees",
+      "page": "5f0639bf2e28",
+      "title": "Tuition fees | Université Paris-Saclay",
+      "organization": "Université Paris-Saclay",
+      "quotes": [
+        "For the 2025–2026 academic year, tuition fees are set as follows (2026-2027 fees coming soon): Bachelor level Master level Doctoral level €178",
+        "non-EU students who are subject to differentiated fees are eligible for a partial exemption, which brings the differentiated registration fees in line with the fees applicable to domestic students",
+        "Tuition fees | Université Paris-Saclay"
+      ]
+    }
+  },
+  "main_source": "main",
+  "residency": [
+    {
+      "key": "all-students",
+      "label": "All students (non-EU: partial exemption to domestic rate)",
+      "description": "Université Paris-Saclay bachelor-level tuition fee.",
+      "source": "fees"
+    }
+  ]
+}

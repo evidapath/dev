@@ -1,0 +1,65 @@
+{
+  "uni": "fr-sorbonne",
+  "slug": "geographie-et-amenagement",
+  "sources": {
+    "course": {
+      "url": "https://formations-lettres.sorbonne-universite.fr/fr/index/licence-XA/sciences-humaines-et-sociales-SHS/licence-geographie-et-amenagement-LGEAM1L_601.html",
+      "page": "dc02ea1aca7c",
+      "title": "LICENCE Géographie et Aménagement | Sorbonne Université, Faculté des Lettres",
+      "organization": "Sorbonne Université",
+      "quotes": [
+        "LICENCE Géographie et Aménagement - Catalogue des formations",
+        "01 53 09 56 02 ; L3 : 01 53 09 56 27 Organisation Programme La licence (bac+3) correspond à 6 semestres et est validée par"
+      ]
+    },
+    "fees": {
+      "url": "https://www.sorbonne-universite.fr/en/education/study-sorbonne-university/enrolment-procedures-and-tuition-fees",
+      "page": "c5efe861880a",
+      "title": "Enrolment procedures and tuition fees | Sorbonne University",
+      "organization": "Sorbonne Université",
+      "quotes": [
+        "Enrolment fees for the 2026/2027 academic year*: Bachelor’s degree programmes: €178",
+        "Non-EU students who are subject to differentiated tuition fees but are not automatically exempt may apply for an exemption.",
+        "Sorbonne University has introduced an exemption policy",
+        "Enrolment procedures and tuition fees | Sorbonne Université",
+        "Sorbonne University 21, rue de l'école de médecine 75006 Paris"
+      ]
+    },
+    "news": {
+      "url": "https://www.sorbonne-universite.fr/en/news/governing-board-sorbonne-university-unanimously-approves-its-exemption-policy-international",
+      "page": "af0ea5ca9f7e",
+      "title": "The Governing Board at Sorbonne University unanimously approves its exemption policy for international students for the 2026-2027 academic year",
+      "organization": "Sorbonne Université",
+      "quotes": [
+        "It will ensure that all non-EU students will pay the same tuition fees as other students"
+      ]
+    }
+  },
+  "program": {
+    "name": "Licence Géographie et Aménagement",
+    "degree_type": "Licence (Bachelor)",
+    "field": "Geography",
+    "faculty": "",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "fr"
+    ],
+    "entry_year": "2026-2027",
+    "platform": "",
+    "source": "course",
+    "summary": "LICENCE Géographie et Aménagement, Faculté des Lettres, Sorbonne Université; a three-year licence.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "all-students",
+      "currency": "EUR",
+      "tuition_annual": 178,
+      "academic_year": "2026/2027",
+      "source": "fees",
+      "note": "Bachelor's enrolment fee €178 (2026/2027). Non-EU students subject to differentiated fees must apply for an exemption; Sorbonne's board policy is that all non-EU students pay the same fees as other students."
+    }
+  ],
+  "admissions": []
+}

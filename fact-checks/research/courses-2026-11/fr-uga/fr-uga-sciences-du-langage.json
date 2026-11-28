@@ -1,0 +1,57 @@
+{
+  "uni": "fr-uga",
+  "slug": "sciences-du-langage",
+  "sources": {
+    "course": {
+      "url": "https://formations.univ-grenoble-alpes.fr/fr/catalogue-2021/licence-XA/licence-sciences-du-langage-IBBXV3CB.html",
+      "page": "fa9c9beac365",
+      "title": "Licence Sciences du langage | UGA Catalogue des formations",
+      "organization": "Université Grenoble Alpes",
+      "quotes": [
+        "Licence Sciences du langage - UGA - Catalogue des formations",
+        "Niveau d'étude visé Bac +3 ECTS 180 crédits Durée 3 ans Composante UFR Langage, lettres et arts du spectacle, information et communication (LLASIC) Langue(s) d'enseignement Français",
+        "Niveau d'entrée Bac ",
+        "Programme 2027-2028"
+      ]
+    },
+    "fees": {
+      "url": "https://etudier.univ-grenoble-alpes.fr/en/apply-and-register/cost-of-education/registration-fees/the-amount-of-the-enrollment-fees-at-the-university-of-grenoble-alpes-1615749.kjsp",
+      "page": "c23869f48a9f",
+      "title": "The amount of the enrollment fees at the Université Grenoble Alpes",
+      "organization": "Université Grenoble Alpes",
+      "quotes": [
+        "UGA Tuition and Fees for the 2026–2027 Academic Year",
+        "Health-Specific Access Pathway (PASS) Second and third years of medical, pharmacy, and midwifery programs 178 € 167 € (*) €2,902",
+        "Differentiated tuition fees These higher fees are generally paid by students enrolled in bachelor’s and master’s programs who are not citizens of the European Union",
+        "Université Grenoble Alpes 621 Avenue Centrale 38400 Saint-Martin-d'Hères France"
+      ]
+    }
+  },
+  "program": {
+    "name": "Licence Sciences du langage",
+    "degree_type": "Licence (Bachelor)",
+    "field": "Linguistics",
+    "faculty": "UFR Langage, lettres et arts du spectacle, information et communication (LLASIC)",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "fr"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "",
+    "source": "course",
+    "summary": "Licence Sciences du langage, UFR Langage, lettres et arts du spectacle, information et communication (LLASIC), Université Grenoble Alpes; 3 years (Bac +3), taught in Français.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "international",
+      "currency": "EUR",
+      "tuition_annual": 2902,
+      "academic_year": "2026-2027",
+      "source": "fees",
+      "note": "Bachelor's degree, 2026-2027: differentiated rate €2,902 for most non-EU students; national rate 178 € (EU/EEA and others not subject to differentiated fees)."
+    }
+  ],
+  "admissions": []
+}

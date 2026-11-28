@@ -1,0 +1,55 @@
+{
+  "uni": "fr-uga",
+  "name": "Université Grenoble Alpes",
+  "aliases": [
+    "UGA",
+    "Grenoble Alpes University",
+    "University of Grenoble Alpes"
+  ],
+  "type": "public",
+  "website": "https://www.univ-grenoble-alpes.fr",
+  "country": {
+    "cc": "fr",
+    "name": "France",
+    "currency": "EUR"
+  },
+  "city": {
+    "slug": "fr-grenoble",
+    "name": "Grenoble"
+  },
+  "sources": {
+    "main": {
+      "url": "https://etudier.univ-grenoble-alpes.fr/en/apply-and-register/cost-of-education/registration-fees/the-amount-of-the-enrollment-fees-at-the-university-of-grenoble-alpes-1615749.kjsp",
+      "page": "c23869f48a9f",
+      "title": "The amount of the enrollment fees at the Université Grenoble Alpes",
+      "organization": "Université Grenoble Alpes",
+      "quotes": [
+        "UGA Tuition and Fees for the 2026–2027 Academic Year",
+        "Health-Specific Access Pathway (PASS) Second and third years of medical, pharmacy, and midwifery programs 178 € 167 € (*) €2,902",
+        "Differentiated tuition fees These higher fees are generally paid by students enrolled in bachelor’s and master’s programs who are not citizens of the European Union",
+        "Université Grenoble Alpes 621 Avenue Centrale 38400 Saint-Martin-d'Hères France"
+      ]
+    },
+    "fees": {
+      "url": "https://etudier.univ-grenoble-alpes.fr/en/apply-and-register/cost-of-education/registration-fees/the-amount-of-the-enrollment-fees-at-the-university-of-grenoble-alpes-1615749.kjsp",
+      "page": "c23869f48a9f",
+      "title": "The amount of the enrollment fees at the Université Grenoble Alpes",
+      "organization": "Université Grenoble Alpes",
+      "quotes": [
+        "UGA Tuition and Fees for the 2026–2027 Academic Year",
+        "Health-Specific Access Pathway (PASS) Second and third years of medical, pharmacy, and midwifery programs 178 € 167 € (*) €2,902",
+        "Differentiated tuition fees These higher fees are generally paid by students enrolled in bachelor’s and master’s programs who are not citizens of the European Union",
+        "Université Grenoble Alpes 621 Avenue Centrale 38400 Saint-Martin-d'Hères France"
+      ]
+    }
+  },
+  "main_source": "main",
+  "residency": [
+    {
+      "key": "international",
+      "label": "Non-EU students (differentiated fees)",
+      "description": "UGA differentiated tuition for bachelor's degrees, 2026-2027.",
+      "source": "fees"
+    }
+  ]
+}
