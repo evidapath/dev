@@ -592,6 +592,53 @@ function pickProgram(
   return { program: matches[0] ?? progs[0] ?? null, matches: matches.map((p) => p.name) };
 }
 
+// Every university's alternatives come from the same ranked list (same subject, budget,
+// languages and rates), so it is built once per search instead of once per university:
+// analysing every university for Find My Path stays linear as universities are added.
+const altCache = new WeakMap<University[], Map<string, Alternative[]>>();
+function alternativeCandidates(
+  universities: University[],
+  student: StudentInput,
+  langs: string[],
+  fx: FxRates | null,
+): Alternative[] {
+  const key = JSON.stringify([student.subject, student.budgetUsd, langs, fx?.date ?? null, !!fx]);
+  let byKey = altCache.get(universities);
+  if (!byKey) altCache.set(universities, (byKey = new Map()));
+  const hit = byKey.get(key);
+  if (hit) return hit;
+  const list = universities
+    .map((o) => {
+      const p = pickProgram(o, student.subject);
+      if (!p.matches.length || !p.program) return null;
+      const c = annualCostUsd({ ...o, costs: p.program.costs }, fx);
+      if (!c) return null;
+      const language = teachingLanguage(p.program, langs);
+      return {
+        id: o.id,
+        name: o.name,
+        flag: o.flag,
+        program: p.program.name,
+        annualUsd: Math.round(c.usd),
+        fit: budgetFit(c, student.budgetUsd),
+        complete: c.complete,
+        ...(language ? { language } : {}),
+      };
+    })
+    .filter((a): a is Alternative => !!a && a.fit !== "over")
+    // English-taught first, then verified-total before tuition-only, then cheapest.
+    .sort(
+      (a, b) =>
+        Number(!!a.language) - Number(!!b.language) ||
+        Number(a.fit !== "within") - Number(b.fit !== "within") ||
+        a.annualUsd - b.annualUsd,
+    );
+  // Keep the cache small: a student changing their answers creates a new key each time.
+  if (byKey.size > 50) byKey.clear();
+  byKey.set(key, list);
+  return list;
+}
+
 function today(): string {
   return new Date().toISOString().slice(0, 10);
 }
@@ -710,33 +757,8 @@ export function analyze(
   };
 
   // Alternatives: same subject, fits budget (or cheapest known), never this university.
-  const alternatives: Alternative[] = universities
-    .filter((o) => o.id !== u.id)
-    .map((o) => {
-      const p = pickProgram(o, student.subject);
-      if (!p.matches.length || !p.program) return null;
-      const c = annualCostUsd({ ...o, costs: p.program.costs }, fx);
-      if (!c) return null;
-      const language = teachingLanguage(p.program, langs);
-      return {
-        id: o.id,
-        name: o.name,
-        flag: o.flag,
-        program: p.program.name,
-        annualUsd: Math.round(c.usd),
-        fit: budgetFit(c, student.budgetUsd),
-        complete: c.complete,
-        ...(language ? { language } : {}),
-      };
-    })
-    .filter((a): a is Alternative => !!a && a.fit !== "over")
-    // English-taught first, then verified-total before tuition-only, then cheapest.
-    .sort(
-      (a, b) =>
-        Number(!!a.language) - Number(!!b.language) ||
-        Number(a.fit !== "within") - Number(b.fit !== "within") ||
-        a.annualUsd - b.annualUsd,
-    )
+  const alternatives = alternativeCandidates(universities, student, langs, fx)
+    .filter((a) => a.id !== u.id)
     .slice(0, 3);
 
   // Levers: concrete, controllable next steps derived from the gaps above.

@@ -3,16 +3,14 @@ import { CourseExplorer } from "../components/CourseExplorer";
 import { courseSlugs, slugify, universityPath } from "../lib/paths";
 import { canonicalLink, ogUrlMeta } from "../lib/seo";
 import { jsonLdScript, universityJsonLd } from "../lib/structured-data";
-import { loadUniversities } from "../lib/use-live-data";
+import { loadUniversity } from "../lib/use-live-data";
 
 // One page per university, showing one course at a time (CourseExplorer). It opens on the
 // headline course; each course also has its own page (universities_.$slug_.$course.tsx).
 // Only verified records get a page; the illustrative fallback set never does.
 export const Route = createFileRoute("/universities_/$slug")({
   loader: async ({ params }) => {
-    const d = await loadUniversities();
-    const u =
-      d.source === "sanity" ? d.universities.find((x) => slugify(x.name) === params.slug) : null;
+    const u = await loadUniversity(params.slug);
     if (!u) throw notFound();
     return u;
   },

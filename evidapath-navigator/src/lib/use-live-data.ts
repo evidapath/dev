@@ -1,9 +1,10 @@
 import { useCallback, useEffect, useState } from "react";
 import { useServerFn } from "@tanstack/react-start";
-import { getUniversities } from "./universities.functions";
+import { getUniversities, getUniversityBySlug } from "./universities.functions";
 import { getScholarships } from "./scholarships.functions";
 import { getFxRates, type FxRates } from "./fx.functions";
 import type { Scholarship, University } from "./mock-data";
+import { slugify } from "./paths";
 
 // Client-side cache for the public reference data (universities, scholarships,
 // FX). It changes rarely, so one fetch per 10 minutes is shared by every page:
@@ -25,6 +26,8 @@ function cached<T>(load: () => Promise<T>) {
   };
 }
 
+// The full list once this browser has asked for it (lets single-university pages skip a request).
+let uniLoaded: Promise<Awaited<ReturnType<typeof getUniversities>>> | null = null;
 let uniCache: ReturnType<typeof cached<Awaited<ReturnType<typeof getUniversities>>>> | null = null;
 let scholCache: ReturnType<typeof cached<Awaited<ReturnType<typeof getScholarships>>>> | null =
   null;
@@ -33,7 +36,7 @@ let fxCache: ReturnType<typeof cached<FxRates | null>> | null = null;
 /** Drop-in for useServerFn(getUniversities), served from the shared cache. */
 export function useUniversitiesFn() {
   const fn = useServerFn(getUniversities);
-  return useCallback(() => (uniCache ??= cached(() => fn()))(), [fn]);
+  return useCallback(() => (uniLoaded = (uniCache ??= cached(() => fn()))()), [fn]);
 }
 
 /**
@@ -43,7 +46,22 @@ export function useUniversitiesFn() {
  */
 export function loadUniversities() {
   if (typeof window === "undefined") return getUniversities();
-  return (uniCache ??= cached(() => getUniversities()))();
+  return (uniLoaded = (uniCache ??= cached(() => getUniversities()))());
+}
+
+/**
+ * For the university and course pages: one university. Uses the full list when this browser
+ * already has it (no request at all); otherwise asks the server for that university only.
+ * Null when it isn't in the verified data (the page shows "not found").
+ */
+export async function loadUniversity(slug: string): Promise<University | null> {
+  if (typeof window !== "undefined" && uniLoaded) {
+    const d = await uniLoaded;
+    return d.source === "sanity"
+      ? (d.universities.find((x) => slugify(x.name) === slug) ?? null)
+      : null;
+  }
+  return getUniversityBySlug({ data: slug });
 }
 
 /** Drop-in for useServerFn(getScholarships), served from the shared cache. */

@@ -121,7 +121,8 @@ What they mean in practice here:
 4. Keep only new records when re-building a folder that was partly applied:
    `python3 -I scripts/research/keep_new.py <out.ndjson> <pending.ndjson>`.
 5. Dry-run against Sanity (`/data/mutate/staging?dryRun=true`), check patched excerpts only
-   append, run `scripts/research/sim` before/after, secret-scan, then write
+   append, run `scripts/research/sim` before/after, run the speed budget
+   (`cd scripts/research/sim && bun perf.ts`, must exit 0), secret-scan, then write
    `fact-checks/pending/<date>-<name>.ndjson`, update
    `fact-checks/research/courses-2026-11/README.md` (done / blocked / found on the way),
    commit, push, report with commands.

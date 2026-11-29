@@ -23,34 +23,83 @@ const API_VERSION = "2021-10-21";
 
 const PENDING = "Pending verified data";
 
-const UNIVERSITIES_QUERY = `*[_type=="university"] | order(canonical_name){
-  id, canonical_name, aliases, institution_type, official_website, record_status, last_verified,
-  evidapath_verified,
-  "country": country_ref->name,
-  "countryCode": country_ref->id,
-  "countryCurrency": country_ref->currency_default,
-  "city": primary_city_ref->name,
-  "deadlines": *[_type=="decisionPlan" && references(^._id)] | order(application_deadline){
+// Universities with their deadlines, programmes, costs and entry requirements, fetched flat:
+// each document type once, joined below by reference. The earlier nested query ran a
+// sub-query per university and per programme (about 2.4 s for 145 universities, growing with
+// every programme added); the flat one reads each type in a single pass (about 1.3 s, with
+// identical results), so it stays proportional to the data as universities are added.
+const UNIVERSITIES_FLAT_QUERY = `{
+  "unis": *[_type=="university"] | order(canonical_name){
+    _id, id, canonical_name, aliases, institution_type, official_website, record_status, last_verified,
+    evidapath_verified,
+    "country": country_ref->name,
+    "countryCode": country_ref->id,
+    "countryCurrency": country_ref->currency_default,
+    "city": primary_city_ref->name,
+    "scholarshipCount": count(*[_type=="scholarship" && ^.id in institutions_covered && ("undergraduate" in degree_levels || "BSc" in degree_levels)])
+  },
+  "plans": *[_type=="decisionPlan"] | order(application_deadline){
+    "uni": university_ref._ref,
     plan_type, application_deadline, decision_release_date, binding, application_platform,
     "round": extension_metadata.note, "program": program_ref->program_name
   },
-  "programs": *[_type=="program" && references(^._id)] | order(program_name){
+  "programs": *[_type=="program"] | order(program_name){
+    _id, "uni": university_ref._ref,
     program_name, degree_type, duration_value, duration_unit, field_of_study,
-    language_of_instruction, record_status,
-    "costs": *[_type=="costProfile" && references(^._id)]{
-      tuition_annual, tuition_basis, mandatory_fees_annual, estimated_living_costs_annual,
-      living_cost_source_note, "livingBasis": living_cost_source_basis.kind, verification_status,
-      currency, duration_years, "residencyDesc": residency_category_ref->description,
-      "residencyLabel": residency_category_ref->label
-    },
-    "admissions": *[_type=="admissionsRequirement" && references(^._id)]{
-      curriculum_type, academic_threshold, student_summary, required_subjects, verification_status,
-      "tests": standardized_tests[]{test_name, required, notes},
-      "languages": language_requirements[]{language, min_score}
-    }
+    language_of_instruction, record_status
   },
-  "scholarshipCount": count(*[_type=="scholarship" && ^.id in institutions_covered && ("undergraduate" in degree_levels || "BSc" in degree_levels)])
+  "costs": *[_type=="costProfile"]{
+    "prog": program_ref._ref,
+    tuition_annual, tuition_basis, mandatory_fees_annual, estimated_living_costs_annual,
+    living_cost_source_note, "livingBasis": living_cost_source_basis.kind, verification_status,
+    currency, duration_years, "residencyDesc": residency_category_ref->description,
+    "residencyLabel": residency_category_ref->label
+  },
+  "admissions": *[_type=="admissionsRequirement"]{
+    "prog": program_ref._ref,
+    curriculum_type, academic_threshold, student_summary, required_subjects, verification_status,
+    "tests": standardized_tests[]{test_name, required, notes},
+    "languages": language_requirements[]{language, min_score}
+  }
 }`;
+
+interface FlatResult {
+  unis: (Omit<SanityUniversity, "deadlines" | "programs"> & { _id: string })[];
+  plans: (SanityDeadline & { uni: string | null })[];
+  programs: (Omit<SanityProgram, "costs" | "admissions"> & { _id: string; uni: string | null })[];
+  costs: (SanityCost & { prog: string | null })[];
+  admissions: (SanityAdmissionReq & { prog: string | null })[];
+}
+
+function groupBy<T>(items: T[], key: (t: T) => string | null): Map<string, T[]> {
+  const out = new Map<string, T[]>();
+  for (const it of items) {
+    const k = key(it);
+    if (!k) continue;
+    const list = out.get(k);
+    if (list) list.push(it);
+    else out.set(k, [it]);
+  }
+  return out;
+}
+
+/** Rebuild the nested shape (university → programmes → costs/admissions) from the flat result. */
+function joinFlat(f: FlatResult): SanityUniversity[] {
+  const plans = groupBy(f.plans || [], (p) => p.uni);
+  const programs = groupBy(f.programs || [], (p) => p.uni);
+  const costs = groupBy(f.costs || [], (c) => c.prog);
+  const admissions = groupBy(f.admissions || [], (a) => a.prog);
+  return (f.unis || []).map(({ _id, scholarshipCount, ...u }) => ({
+    ...u,
+    deadlines: (plans.get(_id) ?? []).map(({ uni: _u, ...d }) => d),
+    programs: (programs.get(_id) ?? []).map(({ _id: pid, uni: _u, ...p }) => ({
+      ...p,
+      costs: (costs.get(pid) ?? []).map(({ prog: _p, ...c }) => c),
+      admissions: (admissions.get(pid) ?? []).map(({ prog: _p, ...a }) => a),
+    })),
+    scholarshipCount,
+  }));
+}
 
 interface SanityCost {
   tuition_annual: number | null;
@@ -517,18 +566,22 @@ function buildProgramView(p: SanityProgram, countryCurrency: string | null): Pro
   const currency = cost?.currency || countryCurrency || "";
   const years = durationYears(p);
   const totals = costTotals(tuition, fees, living, years);
-  const admissionsByCurriculum = (p.admissions || [])
-    .filter((a) => a.curriculum_type)
-    .map((a) => ({
-      curriculum: a.curriculum_type as string,
-      threshold: a.academic_threshold,
-      ...(a.student_summary ? { summary: a.student_summary } : {}),
-      ...(notChecked(a.verification_status) ? { notChecked: true } : {}),
-      subjects: (a.required_subjects || []).filter((s): s is string => !!s),
-      tests: (a.tests || [])
-        .filter((t) => t.test_name && t.required !== "not_required")
-        .map((t) => `${t.test_name}${t.required ? ` (${testRequirement(t.required)})` : ""}`),
-    }));
+  const admissionsByCurriculum = shared(
+    (p.admissions || [])
+      .filter((a) => a.curriculum_type)
+      .map((a) =>
+        shared({
+          curriculum: a.curriculum_type as string,
+          threshold: a.academic_threshold,
+          ...(a.student_summary ? { summary: a.student_summary } : {}),
+          ...(notChecked(a.verification_status) ? { notChecked: true } : {}),
+          subjects: (a.required_subjects || []).filter((s): s is string => !!s),
+          tests: (a.tests || [])
+            .filter((t) => t.test_name && t.required !== "not_required")
+            .map((t) => `${t.test_name}${t.required ? ` (${testRequirement(t.required)})` : ""}`),
+        }),
+      ),
+  );
   // English test needed (as the university words it): the most common wording
   // across this programme's admissions rows, so one stray row doesn't win.
   const englishCounts = new Map<string, number>();
@@ -555,9 +608,23 @@ function buildProgramView(p: SanityProgram, countryCurrency: string | null): Pro
     },
     ...(note ? { costResidencyNote: note } : {}),
     ...(cost?.residencyLabel ? { costLabel: cost.residencyLabel } : {}),
-    ...(tiers.length > 1 ? { costTiers: tiers } : {}),
+    ...(tiers.length > 1 ? { costTiers: shared(tiers) } : {}),
     admissionsByCurriculum,
   };
+}
+
+// Identical entry-requirement rows and fee tiers repeat across a university's programmes
+// (one college-wide rule copied to every major: hundreds of copies at the larger US
+// universities). Mapping them to one shared object keeps memory flat, and the server-function
+// serializer writes a repeated object once, so the data sent to browsers grows with the number
+// of distinct requirements, not programmes x requirements. Shared objects are never mutated.
+let internTable = new Map<string, unknown>();
+function shared<T>(value: T): T {
+  const key = JSON.stringify(value);
+  const hit = internTable.get(key);
+  if (hit !== undefined) return hit as T;
+  internTable.set(key, value);
+  return value;
 }
 
 function adapt(u: SanityUniversity): University {
@@ -676,9 +743,18 @@ function adapt(u: SanityUniversity): University {
 }
 
 /** Fetch the five-school set from Sanity and adapt to the app's University shape. */
+// The mapped list is kept per query result: pages rendered by the same worker reuse it
+// instead of re-mapping thousands of programmes on every request.
+let adapted: { flat: FlatResult; value: University[] } | null = null;
 export async function getUniversitiesFromSanity(): Promise<University[]> {
-  const rows = await sanityQuery<SanityUniversity[]>(UNIVERSITIES_QUERY);
-  return (rows || []).map(adapt);
+  const flat = await sanityQuery<FlatResult>(UNIVERSITIES_FLAT_QUERY);
+  if (adapted?.flat === flat) return adapted.value;
+  const rows = flat ? joinFlat(flat) : [];
+  internTable = new Map();
+  const value = rows.map(adapt);
+  internTable = new Map();
+  adapted = { flat, value };
+  return value;
 }
 
 // ── Scholarships ─────────────────────────────────────────────────────────────

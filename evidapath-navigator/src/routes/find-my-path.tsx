@@ -20,7 +20,7 @@ import { storedUkHome, storeUkHome } from "../lib/residence";
 import { UkHomeCheckbox } from "../components/UkHomeCheckbox";
 import { PathwayResults } from "../components/PathwayResults";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
-import { useEffect, useRef, useState } from "react";
+import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { useServerFn } from "@tanstack/react-start";
 import {
   ArrowRight,
@@ -306,30 +306,45 @@ function FindMyPathPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [answers, showResults, user]);
 
-  const countries = Array.from(new Set(universities.map((u) => u.country))).sort();
+  const countries = useMemo(
+    () => Array.from(new Set(universities.map((u) => u.country))).sort(),
+    [universities],
+  );
   // Every language a programme in our data is taught in, so a student can say so.
-  const languageOptions = studyLanguages(universities);
+  const languageOptions = useMemo(() => studyLanguages(universities), [universities]);
 
   // Results grouped the way a student reads them (see lib/pathways.ts): what fits
   // the budget first, then good matches that cost more with ways to close the gap.
   const budgetUsd = Number(answers.budget);
   const noBudgetLimit = !Number.isFinite(budgetUsd) || budgetUsd >= BUDGET_MAX;
-  const result = buildPathways({
-    universities,
-    scholarships,
-    fx,
-    region: answers.region,
-    input: {
-      curriculum: answers.curriculum,
-      gradeBand: answers.gradeBand,
-      subject: answers.subject,
-      budgetUsd: noBudgetLimit ? BUDGET_MAX : budgetUsd,
-      citizenship: answers.citizenship,
-      languages: parseLangs(answers.languages),
-      ukHome: answers.ukHome === "1",
-    },
-  });
-  const coveredAnywhere = universities.some((u) => offersSubject(u, answers.subject));
+  // Results follow the answers a moment behind the typing (useDeferredValue), and are only
+  // recomputed when an input changes, so typing and sliders stay smooth.
+  const q = useDeferredValue(answers);
+  const qBudget = Number(q.budget);
+  const qNoLimit = !Number.isFinite(qBudget) || qBudget >= BUDGET_MAX;
+  const result = useMemo(
+    () =>
+      buildPathways({
+        universities,
+        scholarships,
+        fx,
+        region: q.region,
+        input: {
+          curriculum: q.curriculum,
+          gradeBand: q.gradeBand,
+          subject: q.subject,
+          budgetUsd: qNoLimit ? BUDGET_MAX : qBudget,
+          citizenship: q.citizenship,
+          languages: parseLangs(q.languages),
+          ukHome: q.ukHome === "1",
+        },
+      }),
+    [universities, scholarships, fx, q, qNoLimit, qBudget],
+  );
+  const coveredAnywhere = useMemo(
+    () => universities.some((u) => offersSubject(u, q.subject)),
+    [universities, q.subject],
+  );
   // "Save my path" saves what's realistic: within budget, plus probably-affordable.
   const pathways = [...result.groups.within, ...result.groups.unpriced].map((r) => r.u);
 
