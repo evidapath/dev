@@ -111,8 +111,99 @@ export const parseLangs = (v: string | undefined | null): string[] =>
     .map((x) => x.trim())
     .filter(Boolean);
 
+// ─── Exact grades ──────────────────────────────────────────────────────────
+// After the curriculum, the student gives their actual (or predicted) result in
+// that curriculum's own scale. It's stored in the same string field as a band,
+// prefixed "Exact:", so saved profiles and every form keep working.
+
+export type GradeKind = "ib" | "alevel" | "gpa" | "percent" | "abitur";
+
+/** Which scale a curriculum's result is given in. */
+export function gradeKindFor(curriculum: string): GradeKind {
+  if (/\bIB\b|baccalaureate/i.test(curriculum)) return "ib";
+  if (/a[- ]?level/i.test(curriculum)) return "alevel";
+  if (/\bUS\b|american|high school|\bAP\b/i.test(curriculum)) return "gpa";
+  if (/abitur/i.test(curriculum)) return "abitur";
+  return "percent"; // UAE MoE, CBSE/ISC, national curricula: overall percentage
+}
+
+export const A_LEVEL_GRADES = ["A*", "A", "B", "C", "D", "E"] as const;
+
+/** Valid value for the scale, or null. */
+export function cleanGrade(kind: GradeKind, raw: string): string | null {
+  const v = raw.trim().toUpperCase().replace(/\s+/g, "");
+  if (kind === "alevel") {
+    const g = v.match(/A\*|[A-E]/g);
+    return g && g.length === 3 && g.join("") === v ? g.join("") : null;
+  }
+  const n = Number(v.replace(",", "."));
+  if (!Number.isFinite(n)) return null;
+  if (kind === "ib") return Number.isInteger(n) && n >= 1 && n <= 45 ? String(n) : null;
+  if (kind === "gpa") return n > 0 && n <= 4 ? String(Math.round(n * 100) / 100) : null;
+  if (kind === "abitur") return n >= 1 && n <= 4 ? n.toFixed(1) : null;
+  return n > 0 && n <= 100 ? String(Math.round(n * 10) / 10) : null;
+}
+
+/** The stored string for an exact result ("Exact: IB 38"). */
+export function exactBand(kind: GradeKind, value: string): string {
+  switch (kind) {
+    case "ib":
+      return `Exact: IB ${value}`;
+    case "alevel":
+      return `Exact: A-levels ${value}`;
+    case "gpa":
+      return `Exact: GPA ${value}`;
+    case "abitur":
+      return `Exact: Abitur ${value}`;
+    default:
+      return `Exact: ${value}%`;
+  }
+}
+
+/** The exact result in a stored band, or null for a range band. */
+export function parseExact(band: string): { kind: GradeKind; value: string } | null {
+  const m = band.match(
+    /^Exact:\s*(?:(IB) (\d{1,2})|A-levels ((?:A\*|[A-E]){3})|GPA (\d(?:\.\d{1,2})?)|Abitur (\d\.\d)|(\d{1,3}(?:\.\d)?)%)$/,
+  );
+  if (!m) return null;
+  if (m[1]) return { kind: "ib", value: m[2]! };
+  if (m[3]) return { kind: "alevel", value: m[3] };
+  if (m[4]) return { kind: "gpa", value: m[4] };
+  if (m[5]) return { kind: "abitur", value: m[5] };
+  return { kind: "percent", value: m[6]! };
+}
+
+/** Short text for a band: the exact result, or the band's name. */
+export function gradeLabel(band: string): string {
+  return band.replace(/^Exact:\s*/, "").replace(/^([^:]+):.*$/, "$1");
+}
+
+const AL_PTS: Record<string, number> = { "A*": 6, A: 5, B: 4, C: 3, D: 2, E: 1 };
+
+/** True below roughly AAB / IB 34 / GPA 3.6 / 85% / Abitur 2.4 (the "Competitive" band). */
+export function isModestGrade(band: string): boolean {
+  const e = parseExact(band);
+  if (!e) return (bandPercent(band)?.lo ?? 100) < 85;
+  const n = Number(e.value);
+  switch (e.kind) {
+    case "ib":
+      return n < 34;
+    case "alevel":
+      return (e.value.match(/A\*|[A-E]/g) ?? []).reduce((t, g) => t + AL_PTS[g]!, 0) < 14;
+    case "gpa":
+      return n < 3.6;
+    case "abitur":
+      return n > 2.4;
+    default:
+      return n < 85;
+  }
+}
+
 /** Percentage range for a band, also for bands saved before % was added. */
 export function bandPercent(band: string): { lo: number; hi: number } | null {
+  const ex = band.match(/^Exact:\s*(\d{1,3}(?:\.\d)?)%$/);
+  if (ex) return { lo: Number(ex[1]), hi: Number(ex[1]) };
+  if (/^Exact:/.test(band)) return null;
   const m = band.match(/(\d{2})\s*-\s*(\d{2})\s*%|(\d{2})\s*%\+/);
   if (m) return m[3] ? { lo: Number(m[3]), hi: 100 } : { lo: Number(m[1]), hi: Number(m[2]) };
   if (/^top/i.test(band)) return { lo: 95, hi: 100 };

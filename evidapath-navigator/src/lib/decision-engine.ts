@@ -2,7 +2,7 @@ import { annualCostUsd, budgetFit, matchesSubject, BUDGET_MAX, type BudgetFit } 
 import type { FxRates } from "./fx.functions";
 import { toUsd } from "./fx.functions";
 import type { CostTier, ProgramView, Scholarship, University } from "./mock-data";
-import { bandPercent, languageName } from "./curricula";
+import { bandPercent, languageName, parseExact } from "./curricula";
 
 export { languageName };
 
@@ -171,6 +171,15 @@ function aLevelScore(grades: string): number | null {
 
 /** Student's band as numeric ranges per system (lower = worst case, upper = best case). */
 function studentRanges(band: string) {
+  const exact = parseExact(band);
+  if (exact) {
+    const one = (n: number | null) => (n == null ? null : { lo: n, hi: n });
+    return {
+      ib: exact.kind === "ib" ? one(Number(exact.value)) : null,
+      alevel: exact.kind === "alevel" ? one(aLevelScore(exact.value)) : null,
+      gpa: exact.kind === "gpa" ? one(Number(exact.value)) : null,
+    };
+  }
   const ib = band.match(/IB\s*(\d{2})(?:\s*-\s*(\d{2})|\+)/i);
   const al = band.match(/((?:A\*|[A-E]){3})(?:\s*-\s*((?:A\*|[A-E]){3}))?/);
   const gpa = band.match(/GPA\s*(\d\.\d)(?:\s*-\s*(\d\.\d))?/i);
@@ -204,6 +213,8 @@ const ROW_MATCH: Record<System, RegExp> = {
   abitur: /abitur/i,
   other: /general international|\bother\b|\bnational\b/i,
 };
+
+const span = (lo: number, hi: number) => (lo === hi ? String(lo) : `${lo}–${hi}`);
 
 function compare(lo: number, hi: number, req: number): Level {
   if (lo >= req) return "strong";
@@ -253,6 +264,9 @@ function academicFit(
     };
   }
   const s = studentRanges(student.gradeBand);
+  // An exact result is named as given ("A*AA", "GPA 3.85"); a band stays generic.
+  const exact = parseExact(student.gradeBand);
+  const yours = (generic: string) => (exact ? exact.value : generic);
   // Monash publishes a points score for three A Levels (A*/A=5 … E=1).
   const monashPts = text.match(/A Level score (\d+)[^.;]*?A\*\/A=5/i);
   if (sys === "alevel" && monashPts && s.alevel) {
@@ -274,7 +288,7 @@ function academicFit(
         level,
         reqLevel: req / 15,
         studentLevel: Math.min(a, b) / 15,
-        headline: headlineFor(level, `A Level score ${req}`, "your A-level band"),
+        headline: headlineFor(level, `A Level score ${req}`, yours("your A-level band")),
       };
     }
   }
@@ -308,7 +322,7 @@ function academicFit(
       level,
       reqLevel: req / 45,
       studentLevel: s.ib.lo / 45,
-      headline: headlineFor(level, `IB ${req}`, `IB ${s.ib.lo}–${s.ib.hi}`),
+      headline: headlineFor(level, `IB ${req}`, `IB ${span(s.ib.lo, s.ib.hi)}`),
     };
   }
   if (sys === "alevel" && alReq && s.alevel) {
@@ -319,7 +333,7 @@ function academicFit(
       level,
       reqLevel: req / 18,
       studentLevel: s.alevel.lo / 18,
-      headline: headlineFor(level, alReq[1]!, "your A-level band"),
+      headline: headlineFor(level, alReq[1]!, yours("your A-level band")),
     };
   }
   // Percentage-graded curricula (UAE MoE, Indian CBSE/ISC): "80%", "minimum 85%".
@@ -334,7 +348,7 @@ function academicFit(
       level,
       reqLevel: req / 100,
       studentLevel: pct.lo / 100,
-      headline: headlineFor(level, `${req}%`, `${pct.lo}–${pct.hi}%`),
+      headline: headlineFor(level, `${req}%`, `${span(pct.lo, pct.hi)}%`),
     };
   }
   if (sys === "us" && gpaReq && s.gpa) {
@@ -345,7 +359,7 @@ function academicFit(
       level,
       reqLevel: req / 4,
       studentLevel: s.gpa.lo / 4,
-      headline: headlineFor(level, `GPA ${req}`, "your GPA band"),
+      headline: headlineFor(level, `GPA ${req}`, yours("your GPA band")),
     };
   }
   // IB/US rows that only restate A-level grades: flag instead of comparing.
@@ -374,9 +388,9 @@ function academicFit(
 }
 
 function headlineFor(level: Level, req: string, yours: string): string {
-  if (level === "strong") return `Your band meets the published ${req}`;
+  if (level === "strong") return `Your grades meet the published ${req}`;
   if (level === "edge") return `Borderline: ${req} is published; ${yours} only partly reaches it`;
-  return `Below the published ${req}`;
+  return `Below the published ${req} (yours: ${yours})`;
 }
 
 // ─── Funding ───────────────────────────────────────────────────────────────

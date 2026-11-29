@@ -303,7 +303,7 @@ function addComparisons(candidates: Candidate[], meta: Map<string, Meta>) {
     .map((c) => ({
       c,
       v: Number(factOf(c, "selectivity")?.text.match(/(\d\.\d\d) on/)?.[1]),
-      ok: /^Entry for [^:]*: Your band meets/.test(factOf(c, "entry")?.text ?? ""),
+      ok: /^Entry for [^:]*: Your (?:band|grades) meets?/.test(factOf(c, "entry")?.text ?? ""),
     }))
     .filter((x) => x.ok && Number.isFinite(x.v));
   const grades = (scope: string) => (pos: number, n: number, tied: boolean) =>
@@ -347,7 +347,7 @@ function codeSummary(pack: ReturnType<typeof buildPack>): CitedLine {
   const has = (re: RegExp, kind: string) =>
     pack.candidates.filter((c) => c.facts.some((f) => f.kind === kind && re.test(f.text)));
   const n = pack.candidates.length;
-  const meets = has(/^Entry for [^:]*: Your band meets/, "entry");
+  const meets = has(/^Entry for [^:]*: Your (?:band|grades) meets?/, "entry");
   const fits = has(/^Fits/, "budget");
   const both = meets.filter((c) => fits.includes(c)).length;
   const noLimit = has(/No budget limit/, "budget").length > 0;

@@ -3,8 +3,14 @@ import { buildPathways } from "../lib/pathways";
 import {
   CURRICULA,
   GRADE_BANDS,
-  bandPercent,
+  A_LEVEL_GRADES,
+  cleanGrade,
+  exactBand,
+  gradeKindFor,
+  isModestGrade,
+  parseExact,
   studyLanguages,
+  type GradeKind,
   currentCurriculum,
   parseLangs,
   withCurrent,
@@ -82,7 +88,7 @@ interface IntakeAnswers {
 
 const STEPS = [
   { key: "curriculum", title: "Where are you studying now?", icon: Globe },
-  { key: "gradeBand", title: "How are you doing academically?", icon: GraduationCap },
+  { key: "gradeBand", title: "Your grades (predicted or final)", icon: GraduationCap },
   { key: "subject", title: "What do you want to study?", icon: Sparkles },
   { key: "region", title: "Where would you consider studying?", icon: MapPin },
   { key: "budget", title: "What can your family realistically spend?", icon: DollarSign },
@@ -92,7 +98,7 @@ const STEPS = [
 
 const DEFAULTS: IntakeAnswers = {
   curriculum: "IB Diploma",
-  gradeBand: GRADE_BANDS[1],
+  gradeBand: "",
   subject: "Computer Science",
   region: "Open to anywhere",
   budget: "40000",
@@ -211,6 +217,11 @@ function FindMyPathPage() {
   const set = (k: keyof IntakeAnswers, v: string) =>
     setAnswers((a) => {
       const next = { ...a, [k]: v };
+      // A result in another curriculum's scale no longer applies: ask again.
+      if (k === "curriculum") {
+        const ex = parseExact(a.gradeBand);
+        if (ex && ex.kind !== gradeKindFor(v)) next.gradeBand = "";
+      }
       // Abitur students can study in German: tick it for them (they can untick).
       if (k === "curriculum" && /abitur/i.test(v) && !parseLangs(a.languages).includes("de"))
         next.languages = [...parseLangs(a.languages), "de"].join(",");
@@ -273,6 +284,10 @@ function FindMyPathPage() {
   };
 
   const next = () => {
+    if (STEPS[step]!.key === "gradeBand" && !answers.gradeBand) {
+      toast.error("Add your grades so we can match universities to them.");
+      return;
+    }
     if (step < STEPS.length - 1) setStep(step + 1);
     else {
       saveProfile();
@@ -361,6 +376,12 @@ function FindMyPathPage() {
             setStep(0);
           }}
         />
+        {!answers.gradeBand && (
+          <p className="text-sm font-semibold text-bronze">
+            Add your grades above so universities can be matched to them. Until then, no grade
+            comparison is made.
+          </p>
+        )}
         {!noBudgetLimit && !fx && (
           <p className="text-xs text-bronze">
             Exchange rates are unavailable right now, so costs in other currencies can't be compared
@@ -397,7 +418,7 @@ function FindMyPathPage() {
             savedIds={savedIds}
             onSave={saveUni}
             subjectCovered={coveredAnywhere}
-            modestGrades={(bandPercent(answers.gradeBand)?.lo ?? 100) < 85}
+            modestGrades={isModestGrade(answers.gradeBand)}
           />
         )}
 
@@ -459,6 +480,11 @@ function FindMyPathPage() {
         <form
           onSubmit={(e) => {
             e.preventDefault();
+            if (!answers.gradeBand) {
+              toast.error("Add your grades so we can match universities to them.");
+              document.getElementById("fmp-grade")?.focus();
+              return;
+            }
             saveProfile();
             sendLead();
             setShowResults(true);
@@ -670,9 +696,21 @@ function ResultsFilters({
           </div>
           <BudgetSlider value={answers.budget} set={set} />
         </div>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div className="space-y-2">
+            <label className="text-xs font-semibold uppercase text-muted-foreground">
+              Curriculum
+            </label>
+            <StepField stepKey="curriculum" answers={answers} set={set} countries={countries} />
+          </div>
+          <div className="space-y-2 sm:col-span-2">
+            <p className="text-xs font-semibold uppercase text-muted-foreground">Your grades</p>
+            <GradeField answers={answers} set={set} />
+          </div>
+        </div>
         <LanguageChips value={answers.languages} set={set} options={languageOptions} />
         <button onClick={onEditAll} className="text-xs font-semibold text-primary hover:underline">
-          Edit all my answers (curriculum, grades, citizenship…)
+          Edit all my answers (citizenship, preferences…)
         </button>
       </div>
     </div>
@@ -748,17 +786,7 @@ function StepField({
         </select>
       );
     case "gradeBand":
-      return (
-        <select
-          value={answers.gradeBand}
-          onChange={(e) => set("gradeBand", e.target.value)}
-          className={inputCls}
-        >
-          {withCurrent(GRADE_BANDS, answers.gradeBand).map((g) => (
-            <option key={g}>{g}</option>
-          ))}
-        </select>
-      );
+      return <GradeField answers={answers} set={set} />;
     case "subject":
       return (
         <input
@@ -807,4 +835,179 @@ function StepField({
     default:
       return null;
   }
+}
+
+const GRADE_INPUT: Record<
+  Exclude<GradeKind, "alevel">,
+  { label: string; placeholder: string; step: string; min: number; max: number; hint: string }
+> = {
+  ib: {
+    label: "Predicted IB Diploma total",
+    placeholder: "e.g. 36",
+    step: "1",
+    min: 1,
+    max: 45,
+    hint: "Out of 45, including TOK/EE points.",
+  },
+  gpa: {
+    label: "Unweighted GPA",
+    placeholder: "e.g. 3.7",
+    step: "0.01",
+    min: 0,
+    max: 4,
+    hint: "On a 4.0 scale, without AP/honours weighting.",
+  },
+  percent: {
+    label: "Overall percentage",
+    placeholder: "e.g. 88",
+    step: "0.1",
+    min: 0,
+    max: 100,
+    hint: "Your overall (or predicted) final-year average.",
+  },
+  abitur: {
+    label: "Abitur grade (Durchschnittsnote)",
+    placeholder: "e.g. 1.7",
+    step: "0.1",
+    min: 1,
+    max: 4,
+    hint: "1.0 is the best grade.",
+  },
+};
+
+// The student's actual (or predicted) result, in their curriculum's own scale,
+// so it's compared number for number with each university's published
+// requirement. A range is still possible for students who don't know yet.
+function GradeField({ answers, set }: { answers: IntakeAnswers; set: SetAnswer }) {
+  const kind = gradeKindFor(answers.curriculum);
+  const exact = parseExact(answers.gradeBand);
+  const current = exact && exact.kind === kind ? exact.value : "";
+  const [draft, setDraft] = useState(current);
+  const [useBand, setUseBand] = useState(!!answers.gradeBand && !exact);
+  // A-level picks, kept while only some of the three are chosen.
+  const split = (v: string) => {
+    const g = v.match(/A\*|[A-E]/g) ?? [];
+    return [g[0] ?? "", g[1] ?? "", g[2] ?? ""];
+  };
+  const [alPicks, setAlPicks] = useState<string[]>(() => split(current));
+  useEffect(() => {
+    if (current || kind !== "alevel") setAlPicks(split(current));
+  }, [current, kind]);
+  // Follow a saved or changed value, but keep what's being typed when it's invalid.
+  useEffect(() => {
+    if (current) setDraft(current);
+  }, [current]);
+  useEffect(() => {
+    setDraft(current);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [kind]);
+  const commit = (raw: string) => {
+    setDraft(raw);
+    const v = cleanGrade(kind, raw);
+    set("gradeBand", v ? exactBand(kind, v) : "");
+  };
+
+  if (useBand)
+    return (
+      <div className="space-y-1.5">
+        <select
+          id="fmp-grade"
+          value={answers.gradeBand}
+          onChange={(e) => set("gradeBand", e.target.value)}
+          className={inputCls}
+        >
+          <option value="">Pick a range…</option>
+          {withCurrent(GRADE_BANDS, answers.gradeBand)
+            .filter(Boolean)
+            .map((g) => (
+              <option key={g}>{g}</option>
+            ))}
+        </select>
+        <button
+          type="button"
+          onClick={() => {
+            setUseBand(false);
+            set("gradeBand", "");
+          }}
+          className="text-xs font-semibold text-primary hover:underline"
+        >
+          Enter my exact grades instead (more accurate)
+        </button>
+      </div>
+    );
+
+  const al = kind === "alevel" ? alPicks : [];
+  return (
+    <div className="space-y-1.5">
+      {kind === "alevel" ? (
+        <div
+          className="flex items-center gap-2"
+          role="group"
+          aria-label="Best three A-level grades"
+        >
+          {[0, 1, 2].map((i) => (
+            <select
+              key={i}
+              id={i === 0 ? "fmp-grade" : undefined}
+              aria-label={`A-level grade ${i + 1}`}
+              value={al[i] ?? ""}
+              onChange={(e) => {
+                const g = [...alPicks];
+                g[i] = e.target.value;
+                setAlPicks(g);
+                // Highest first, the way offers are written (A*AA, not AA*A).
+                const sorted = g.every(Boolean)
+                  ? [...g].sort(
+                      (x, y) =>
+                        A_LEVEL_GRADES.indexOf(x as (typeof A_LEVEL_GRADES)[number]) -
+                        A_LEVEL_GRADES.indexOf(y as (typeof A_LEVEL_GRADES)[number]),
+                    )
+                  : g;
+                if (sorted.every(Boolean)) commit(sorted.join(""));
+                else if (answers.gradeBand) set("gradeBand", "");
+              }}
+              className={`${inputCls} w-20! shrink-0`}
+            >
+              <option value="">–</option>
+              {A_LEVEL_GRADES.map((x) => (
+                <option key={x}>{x}</option>
+              ))}
+            </select>
+          ))}
+          <span className="text-xs text-muted-foreground">Your best three (predicted)</span>
+        </div>
+      ) : (
+        <div className="flex items-center gap-2">
+          <input
+            id="fmp-grade"
+            type="number"
+            inputMode="decimal"
+            aria-label={GRADE_INPUT[kind].label}
+            placeholder={GRADE_INPUT[kind].placeholder}
+            step={GRADE_INPUT[kind].step}
+            min={GRADE_INPUT[kind].min}
+            max={GRADE_INPUT[kind].max}
+            value={draft}
+            onChange={(e) => commit(e.target.value)}
+            className={`${inputCls} max-w-40`}
+          />
+          <span className="text-xs text-muted-foreground">
+            {GRADE_INPUT[kind].label}. {GRADE_INPUT[kind].hint}
+          </span>
+        </div>
+      )}
+      {draft && !answers.gradeBand && kind !== "alevel" && (
+        <p className="text-xs text-destructive">
+          Enter a number between {GRADE_INPUT[kind].min} and {GRADE_INPUT[kind].max}.
+        </p>
+      )}
+      <button
+        type="button"
+        onClick={() => setUseBand(true)}
+        className="text-xs font-semibold text-muted-foreground hover:text-primary"
+      >
+        Not sure yet? Pick a range instead
+      </button>
+    </div>
+  );
 }
