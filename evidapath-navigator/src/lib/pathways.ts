@@ -1,5 +1,5 @@
 import { BUDGET_MAX } from "./budget";
-import { analyze, type DecisionAnalysis, type StudentInput } from "./decision-engine";
+import { analyze, gradeMatch, type DecisionAnalysis, type StudentInput } from "./decision-engine";
 import type { FxRates } from "./fx.functions";
 import type { Scholarship, University } from "./mock-data";
 
@@ -33,8 +33,19 @@ export interface PathwayResult {
   regionLimited: boolean;
 }
 
-const FIT_RANK = { strong: 0, unknown: 1, edge: 2, gap: 3 } as const;
+// Grade fit, best first: meets a published requirement close to the student's
+// level; can't compare (holistic, test-based, not yet in our data); meets it with
+// a wide margin (a safety, not a match for these grades); borderline; below.
+function fitRank(a: DecisionAnalysis): number {
+  const m = gradeMatch(a.academic);
+  if (m === "match") return 0;
+  if (a.academic.level === "unknown") return 1;
+  if (m === "safety") return 2;
+  return a.academic.level === "edge" ? 3 : 4;
+}
 const OUTSIDE_REGION_LIMIT = 6;
+/** Fewer suggestions from other countries when the chosen country has something. */
+const OUTSIDE_REGION_LIMIT_SOME = 3;
 
 function issueFor(
   a: DecisionAnalysis,
@@ -55,6 +66,8 @@ function issueFor(
     return { text: "This year's deadlines have passed", tone: "warn" };
   if (a.academic.level === "edge")
     return { text: "Grades borderline for the published requirement", tone: "warn" };
+  if (gradeMatch(a.academic) === "safety")
+    return { text: "Your grades are well above its published requirement", tone: "ok" };
   if (group === "unpriced")
     return { text: "Living costs not published — confirm before relying on it", tone: "warn" };
   if (a.academic.aLevelTermsOnly)
@@ -115,26 +128,28 @@ export function buildPathways({
     });
   }
 
-  // English-taught first (most international students need it), then the best
-  // academic fit, then the lowest net cost.
-  // With no budget limit, the most demanding requirement the student still meets
-  // ranks first (cost no longer decides).
+  // Taught in a language the student has first, then the closest grade match
+  // (the most demanding published requirement the student still meets ranks
+  // first, so a strong student isn't shown the easiest entry first), then the
+  // lowest net cost.
   const byFitThenCost = (x: PathwayRow, y: PathwayRow) =>
     Number(!!x.a.taughtIn) - Number(!!y.a.taughtIn) ||
-    FIT_RANK[x.a.academic.level] - FIT_RANK[y.a.academic.level] ||
-    (noLimit ? (y.a.academic.reqLevel ?? 0) - (x.a.academic.reqLevel ?? 0) : 0) ||
+    fitRank(x.a) - fitRank(y.a) ||
+    // Truly within budget before "just over".
     Number(x.nearMiss) - Number(y.nearMiss) ||
+    (y.a.academic.reqLevel ?? 0) - (x.a.academic.reqLevel ?? 0) ||
     (x.netAnnualUsd ?? Infinity) - (y.netAnnualUsd ?? Infinity);
 
   const withinIn = rows.filter((r) => r.group === "within" && r.inRegion).sort(byFitThenCost);
   // Only look abroad when the chosen country has little that fits.
   const unpricedIn = rows.filter((r) => r.group === "unpriced" && r.inRegion);
   const fewAtHome = withinIn.length + unpricedIn.length < 3;
+  const anyAtHome = rows.some((r) => r.inRegion);
   const withinOut = fewAtHome
     ? rows
         .filter((r) => r.group === "within" && !r.inRegion)
         .sort(byFitThenCost)
-        .slice(0, OUTSIDE_REGION_LIMIT)
+        .slice(0, anyAtHome ? OUTSIDE_REGION_LIMIT_SOME : OUTSIDE_REGION_LIMIT)
     : [];
 
   return {

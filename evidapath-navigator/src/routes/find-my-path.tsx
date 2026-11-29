@@ -3,8 +3,8 @@ import { buildPathways } from "../lib/pathways";
 import {
   CURRICULA,
   GRADE_BANDS,
-  STUDY_LANGUAGES,
   bandPercent,
+  studyLanguages,
   currentCurriculum,
   parseLangs,
   withCurrent,
@@ -32,6 +32,7 @@ import { submitGhlForm } from "../lib/ghl";
 import { AiFitPanel } from "../components/AiFitPanel";
 import { addPendingSaves, useSaveUniversity } from "../lib/use-save-university";
 import { Button } from "../components/ui/button";
+import { SearchSelect } from "../components/SearchSelect";
 import { type FxRates } from "../lib/fx.functions";
 import { BUDGET_MAX, BUDGET_MIN } from "../lib/budget";
 import { getProfile, upsertProfile } from "../lib/profile.functions";
@@ -291,6 +292,8 @@ function FindMyPathPage() {
   }, [answers, showResults, user]);
 
   const countries = Array.from(new Set(universities.map((u) => u.country))).sort();
+  // Every language a programme in our data is taught in, so a student can say so.
+  const languageOptions = studyLanguages(universities);
 
   // Results grouped the way a student reads them (see lib/pathways.ts): what fits
   // the budget first, then good matches that cost more with ways to close the gap.
@@ -351,6 +354,7 @@ function FindMyPathPage() {
           answers={answers}
           set={set}
           countries={countries}
+          languageOptions={languageOptions}
           onEditAll={() => {
             setShowResults(false);
             setQuick(false);
@@ -474,7 +478,7 @@ function FindMyPathPage() {
               </div>
             );
           })}
-          <LanguageChips value={answers.languages} set={set} />
+          <LanguageChips value={answers.languages} set={set} options={languageOptions} />
           <Button
             type="submit"
             className="w-full h-11 bg-primary hover:bg-primary/90 text-primary-foreground font-semibold"
@@ -581,7 +585,10 @@ type SetAnswer = (k: keyof IntakeAnswers, v: string) => void;
 const inputCls =
   "w-full h-10 px-3 rounded-lg border border-input bg-background text-sm text-foreground focus:outline-hidden focus:ring-2 focus:ring-primary";
 
-// Countries come from the live university data, so every country we cover is offered.
+const ANYWHERE = "Open to anywhere";
+
+// Countries come from the live university data, so every country we cover is
+// offered. Type to filter, then pick.
 function RegionSelect({
   value,
   set,
@@ -591,15 +598,16 @@ function RegionSelect({
   set: SetAnswer;
   countries: string[];
 }) {
-  const options =
-    value === "Open to anywhere" || countries.includes(value) ? countries : [...countries, value];
+  const list = value === ANYWHERE || countries.includes(value) ? countries : [...countries, value];
   return (
-    <select value={value} onChange={(e) => set("region", e.target.value)} className={inputCls}>
-      <option>Open to anywhere</option>
-      {options.map((c) => (
-        <option key={c}>{c}</option>
-      ))}
-    </select>
+    <SearchSelect
+      aria-label="Country"
+      options={[ANYWHERE, ...list].map((c) => ({ value: c, label: c, keywords: [c] }))}
+      value={value || ANYWHERE}
+      onChange={(v) => set("region", v)}
+      searchPlaceholder="Type a country…"
+      className={inputCls}
+    />
   );
 }
 
@@ -613,11 +621,13 @@ function ResultsFilters({
   answers,
   set,
   countries,
+  languageOptions,
   onEditAll,
 }: {
   answers: IntakeAnswers;
   set: SetAnswer;
   countries: string[];
+  languageOptions: [string, string][];
   onEditAll: () => void;
 }) {
   // On phones the filters fold into one line so the results start on screen one.
@@ -660,7 +670,7 @@ function ResultsFilters({
           </div>
           <BudgetSlider value={answers.budget} set={set} />
         </div>
-        <LanguageChips value={answers.languages} set={set} />
+        <LanguageChips value={answers.languages} set={set} options={languageOptions} />
         <button onClick={onEditAll} className="text-xs font-semibold text-primary hover:underline">
           Edit all my answers (curriculum, grades, citizenship…)
         </button>
@@ -669,7 +679,15 @@ function ResultsFilters({
   );
 }
 
-function LanguageChips({ value, set }: { value: string; set: SetAnswer }) {
+function LanguageChips({
+  value,
+  set,
+  options,
+}: {
+  value: string;
+  set: SetAnswer;
+  options: [string, string][];
+}) {
   const chosen = parseLangs(value);
   const toggle = (code: string) => {
     if (code === "en") return; // English is always assumed
@@ -680,7 +698,7 @@ function LanguageChips({ value, set }: { value: string; set: SetAnswer }) {
     <div className="space-y-1.5">
       <p className="text-xs font-semibold uppercase text-muted-foreground">I can study in</p>
       <div className="flex flex-wrap gap-1.5">
-        {STUDY_LANGUAGES.map(([code, label]) => {
+        {options.map(([code, label]) => {
           const on = code === "en" || chosen.includes(code);
           return (
             <button

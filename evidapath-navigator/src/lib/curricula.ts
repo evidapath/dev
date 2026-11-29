@@ -32,6 +32,43 @@ export function currentCurriculum<T extends string | null | undefined>(v: T): T 
   return (v && LEGACY_CURRICULA[v]) || v;
 }
 
+const LANGUAGE_NAMES: Record<string, string> = {
+  en: "English",
+  de: "German",
+  nl: "Dutch",
+  fr: "French",
+  ar: "Arabic",
+  ms: "Malay",
+  zh: "Chinese",
+  ja: "Japanese",
+  ko: "Korean",
+  es: "Spanish",
+  it: "Italian",
+  el: "Greek",
+  fi: "Finnish",
+  sv: "Swedish",
+  no: "Norwegian",
+  da: "Danish",
+  cs: "Czech",
+  hu: "Hungarian",
+  tr: "Turkish",
+  he: "Hebrew",
+  pt: "Portuguese",
+  ru: "Russian",
+  pl: "Polish",
+};
+
+/** English name of a language from its ISO code ("zh" -> "Chinese"). */
+export function languageName(code: string): string {
+  const c = code.toLowerCase();
+  if (LANGUAGE_NAMES[c]) return LANGUAGE_NAMES[c]!;
+  try {
+    return new Intl.DisplayNames(["en"], { type: "language" }).of(c) ?? c.toUpperCase();
+  } catch {
+    return c.toUpperCase();
+  }
+}
+
 /** Languages a student can say they're able to study in (ISO code, label). */
 export const STUDY_LANGUAGES: [string, string][] = [
   ["en", "English"],
@@ -40,6 +77,27 @@ export const STUDY_LANGUAGES: [string, string][] = [
   ["fr", "French"],
   ["ar", "Arabic"],
 ];
+
+/**
+ * Every language a programme in our data is taught in (plus the usual ones),
+ * English first, then by how many programmes use it, so the student can say
+ * which they can study in.
+ */
+export function studyLanguages(
+  universities: { programDetails?: { languages?: string[] }[] }[],
+): [string, string][] {
+  const count = new Map<string, number>();
+  for (const u of universities)
+    for (const p of u.programDetails ?? [])
+      for (const l of p.languages ?? []) {
+        const c = l.toLowerCase();
+        count.set(c, (count.get(c) ?? 0) + 1);
+      }
+  for (const [c] of STUDY_LANGUAGES) if (!count.has(c)) count.set(c, 0);
+  return [...count]
+    .sort((a, b) => Number(b[0] === "en") - Number(a[0] === "en") || b[1] - a[1])
+    .map(([c]) => [c, languageName(c)]);
+}
 
 /** Sensible default: English, plus German for Abitur students. */
 export function defaultLanguages(curriculum: string): string[] {

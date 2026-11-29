@@ -1,4 +1,4 @@
-import type { DecisionAnalysis } from "./decision-engine";
+import { gradeMatch, type DecisionAnalysis } from "./decision-engine";
 
 // One-glance verdicts. Same numbers as the detailed analysis, said in a line a
 // student can read in two seconds. Detail stays one tap away.
@@ -65,11 +65,19 @@ export function verdictFor(a: DecisionAnalysis, budgetUsd: number, noLimit: bool
   else tags.push({ text: "Living cost unknown", tone: "warn" });
   // Grades
   const g = a.academic;
-  if (g.level === "strong") tags.push({ text: "Meets grades", tone: "good" });
+  if (g.level === "strong")
+    tags.push({
+      text: gradeMatch(g) === "safety" ? "Grades well above requirement" : "Meets grades",
+      tone: "good",
+    });
   else if (g.level === "edge") tags.push({ text: "Grades borderline", tone: "warn" });
   else if (g.level === "gap") tags.push({ text: "Grades below", tone: "bad" });
   else if (g.aLevelTermsOnly) tags.push({ text: "Ask for your grade equivalent", tone: "neutral" });
-  else tags.push({ text: "Holistic review", tone: "neutral" });
+  else if (!g.requirement) tags.push({ text: "Entry grades not in our data yet", tone: "neutral" });
+  else if (/entrance-test/.test(g.headline))
+    tags.push({ text: "Entrance-test ranking", tone: "neutral" });
+  else if (/^Holistic/.test(g.headline)) tags.push({ text: "Holistic review", tone: "neutral" });
+  else tags.push({ text: "Grades not directly comparable", tone: "neutral" });
   // Blockers and boosts
   if (a.taughtIn) tags.push({ text: `Needs ${a.taughtIn}`, tone: "bad" });
   if (!a.admissions.nextDeadline && a.admissions.pastDeadlines > 0)

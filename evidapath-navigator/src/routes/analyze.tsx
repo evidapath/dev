@@ -18,10 +18,10 @@ import { BUDGET_MAX, BUDGET_MIN } from "../lib/budget";
 import {
   CURRICULA,
   GRADE_BANDS,
-  STUDY_LANGUAGES,
   currentCurriculum,
   defaultLanguages,
   parseLangs,
+  studyLanguages,
   withCurrent,
 } from "../lib/curricula";
 
@@ -318,7 +318,7 @@ function AnalyzePage() {
             <div className="sm:col-span-2 lg:col-span-3">
               <p className={label}>I can study in</p>
               <div className="flex flex-wrap gap-1.5">
-                {STUDY_LANGUAGES.map(([code, name]) => {
+                {studyLanguages(unis).map(([code, name]) => {
                   const langs = input.languages ?? ["en"];
                   const on = code === "en" || langs.includes(code);
                   return (

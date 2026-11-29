@@ -15,7 +15,7 @@ import {
   Wallet,
 } from "lucide-react";
 import type { PathwayGroup, PathwayResult, PathwayRow } from "../lib/pathways";
-import { fmtDate, type DecisionAnalysis } from "../lib/decision-engine";
+import { fmtDate, gradeMatch as gradeMatchOf, type DecisionAnalysis } from "../lib/decision-engine";
 import { LocalAmount } from "./LocalAmount";
 import { money, TONE_CLASS, verdictFor, type Tone } from "../lib/verdict";
 import type { University } from "../lib/mock-data";
@@ -61,7 +61,9 @@ function pickTop3(
     return { label, icon, row };
   };
   const free = (x: PathwayRow) => !used.has(x.u.id);
-  const strong = (x: PathwayRow) => x.a.academic.level === "strong";
+  // A grade match meets a published requirement close to the student's level;
+  // one they clear by a wide margin is a safety, not a match for these grades.
+  const strong = (x: PathwayRow) => gradeMatchOf(x.a.academic) === "match";
   const byDemand = (x: PathwayRow, y: PathwayRow) =>
     (y.a.academic.reqLevel ?? 0) - (x.a.academic.reqLevel ?? 0);
   const byNet = (x: PathwayRow, y: PathwayRow) =>
@@ -120,11 +122,17 @@ function pickTop3(
   const affordable =
     within.filter(home).find((x) => !x.nearMiss && fine(x)) ??
     within.filter(home).find(fine) ??
-    within.filter((x) => ok(x) && !x.inRegion && reach(x))[0] ??
-    unpriced.filter((x) => home(x) && fine(x))[0];
+    // In the chosen country with tuition that fits (living cost unpublished)
+    // before anything abroad.
+    unpriced.filter((x) => home(x) && fine(x))[0] ??
+    within.filter((x) => ok(x) && !x.inRegion && reach(x))[0];
   const out = [
     take(
-      affordable && !affordable.inRegion ? "Best you can afford elsewhere" : "Best you can afford",
+      affordable?.group === "unpriced"
+        ? "Tuition fits your budget"
+        : affordable && !affordable.inRegion
+          ? "Best you can afford elsewhere"
+          : "Best you can afford",
       Wallet,
       affordable,
     ),
@@ -221,6 +229,19 @@ export function PathwayResults({
   const needLang = fitsIn.find((x) => x.a.taughtIn)?.a.taughtIn;
   const fitsOther = fitsIn.length - fitsOk;
   const where = result.regionLimited ? ` in ${region}` : "";
+  // When nothing in the chosen country is fully priced within budget, its
+  // tuition-fits options come before the fits from other countries.
+  const unpricedFirst =
+    result.regionLimited && result.withinInRegion === 0 && groups.unpriced.some((x) => x.inRegion);
+  const unpricedGroup = (
+    <Group
+      id="unpriced"
+      title="Tuition fits — living cost unknown"
+      note="Budget a margin before relying on these."
+      rows={groups.unpriced}
+      ctx={ctx}
+    />
+  );
 
   if (total === 0)
     return (
@@ -297,6 +318,7 @@ export function PathwayResults({
         </section>
       )}
 
+      {unpricedFirst && unpricedGroup}
       <Group
         id="within"
         title={noBudgetLimit ? "Fully priced" : "Fits your budget"}
@@ -312,13 +334,7 @@ export function PathwayResults({
         rows={groups.stretch}
         ctx={{ ...ctx, regionLabel: null }}
       />
-      <Group
-        id="unpriced"
-        title="Tuition fits — living cost unknown"
-        note="Budget a margin before relying on these."
-        rows={groups.unpriced}
-        ctx={ctx}
-      />
+      {!unpricedFirst && unpricedGroup}
       <Group
         id="reach"
         title={`Reach options${where}`}

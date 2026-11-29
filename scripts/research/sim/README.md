@@ -12,3 +12,5 @@ pending file changes. Nothing is written anywhere.
 
 Student example:
     '{"curriculum":"IB Diploma","gradeBand":"Top Tier: IB 40+ / A*A*A / GPA 4.0 / 95%+ / Abitur 1.0-1.3","subject":"Psychology","budgetUsd":100000,"citizenship":"India","languages":["en"]}'
+
+`fmp.ts [students.json]`: runs Find My Path (buildPathways) on live Sanity data for several students (default: every grade band, IB, Computer Science, $30k) and prints each result group.

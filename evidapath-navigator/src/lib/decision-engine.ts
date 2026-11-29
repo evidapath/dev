@@ -2,7 +2,9 @@ import { annualCostUsd, budgetFit, matchesSubject, BUDGET_MAX, type BudgetFit } 
 import type { FxRates } from "./fx.functions";
 import { toUsd } from "./fx.functions";
 import type { CostTier, ProgramView, Scholarship, University } from "./mock-data";
-import { bandPercent } from "./curricula";
+import { bandPercent, languageName } from "./curricula";
+
+export { languageName };
 
 // EvidaPath decision engine: compares ONE student's stated profile with ONE
 // university's verified data. Every output is traceable to a published figure;
@@ -33,6 +35,22 @@ export interface AcademicFit {
   aLevelTermsOnly: boolean;
   /** How demanding the published requirement is, 0–1 (null when not comparable). */
   reqLevel: number | null;
+  /** The student's band (lower end) on the same 0–1 scale as reqLevel. */
+  studentLevel: number | null;
+}
+
+/** How far the student's grades sit above a published cut-off they meet, on the 0–1 scale. */
+const SAFETY_MARGIN = 0.15;
+
+/**
+ * "match" when the grades meet a published requirement close to the student's
+ * level; "safety" when they meet it with a wide margin (the requirement is much
+ * lower than the student's grades). Null when it can't be compared.
+ */
+export function gradeMatch(a: AcademicFit): "match" | "safety" | null {
+  if (a.level !== "strong") return null;
+  if (a.reqLevel == null || a.studentLevel == null) return "match";
+  return a.studentLevel - a.reqLevel > SAFETY_MARGIN ? "safety" : "match";
 }
 
 export interface FundingItem {
@@ -87,14 +105,6 @@ export interface Alternative {
   complete: boolean;
 }
 
-const LANGUAGE_NAMES: Record<string, string> = {
-  de: "German",
-  nl: "Dutch",
-  fr: "French",
-  ar: "Arabic",
-  ms: "Malay",
-};
-
 const GERMAN_REQUIRED = /German (?:B2|C1)|TestDaF|DSH/i;
 
 /** Language a programme requires (ISO code), or undefined when English is enough. */
@@ -118,7 +128,7 @@ export function teachingLanguage(
 ): string | undefined {
   const need = requiredLanguage(p);
   if (!need || studentLangs.includes(need)) return undefined;
-  return LANGUAGE_NAMES[need] ?? need.toUpperCase();
+  return languageName(need);
 }
 
 export interface Lever {
@@ -223,6 +233,7 @@ function academicFit(
     subjects: row?.subjects ?? [],
     aLevelTermsOnly: false,
     reqLevel: null as number | null,
+    studentLevel: null as number | null,
   };
   // A German Abitur is itself the university entrance qualification in Germany.
   if (sys === "abitur" && /germany/i.test(country)) {
@@ -238,7 +249,7 @@ function academicFit(
       level: "unknown",
       headline: row
         ? "No published grade requirement for your curriculum"
-        : "This university publishes no requirement for your curriculum in our data",
+        : "Entry grades for your curriculum aren't in EvidaPath yet — check the university's page",
     };
   }
   const s = studentRanges(student.gradeBand);
@@ -262,6 +273,7 @@ function academicFit(
         ...base,
         level,
         reqLevel: req / 15,
+        studentLevel: Math.min(a, b) / 15,
         headline: headlineFor(level, `A Level score ${req}`, "your A-level band"),
       };
     }
@@ -280,7 +292,13 @@ function academicFit(
   const gpaReq = text.match(
     /(\d\.\d{1,2})\s*(?:\/\s*4(?:\.0)?)?\s*GPA|GPA[^0-9]{0,12}(\d\.\d{1,2})/i,
   );
-  const holistic = /holistic|no fixed|no minimum|not published/i.test(text);
+  const holistic =
+    /holistic|no fixed|no minimum|not published|no (?:school-)?grade cut-off|no published grade|reviewed as a whole/i.test(
+      text,
+    );
+  const byTest =
+    /no (?:school-)?grade cut-off/i.test(text) &&
+    /entrance test|\bSAT\b|CEnT-S|TOLC|\bTOL\b|admission test/i.test(text);
 
   if (sys === "ib" && ibReq && s.ib) {
     const req = Number(ibReq[1] ?? ibReq[2]);
@@ -289,6 +307,7 @@ function academicFit(
       ...base,
       level,
       reqLevel: req / 45,
+      studentLevel: s.ib.lo / 45,
       headline: headlineFor(level, `IB ${req}`, `IB ${s.ib.lo}–${s.ib.hi}`),
     };
   }
@@ -299,6 +318,7 @@ function academicFit(
       ...base,
       level,
       reqLevel: req / 18,
+      studentLevel: s.alevel.lo / 18,
       headline: headlineFor(level, alReq[1]!, "your A-level band"),
     };
   }
@@ -313,6 +333,7 @@ function academicFit(
       ...base,
       level,
       reqLevel: req / 100,
+      studentLevel: pct.lo / 100,
       headline: headlineFor(level, `${req}%`, `${pct.lo}–${pct.hi}%`),
     };
   }
@@ -323,6 +344,7 @@ function academicFit(
       ...base,
       level,
       reqLevel: req / 4,
+      studentLevel: s.gpa.lo / 4,
       headline: headlineFor(level, `GPA ${req}`, "your GPA band"),
     };
   }
@@ -343,9 +365,11 @@ function academicFit(
   return {
     ...base,
     level: "unknown",
-    headline: holistic
-      ? "Holistic review — no fixed grade cut-off is published"
-      : "Requirement published, but not as a grade we can compare",
+    headline: byTest
+      ? "No school-grade cut-off — places go by entrance-test ranking"
+      : holistic
+        ? "Holistic review — no fixed grade cut-off is published"
+        : "Requirement published, but not as a grade we can compare",
   };
 }
 
@@ -473,7 +497,15 @@ const RELATED: [RegExp, string[]][] = [
   [/business|management|commerce|finance/i, ["Business", "Commerce", "Management", "Economics"]],
   [
     /computer|computing|software|informatic|\bcs\b/i,
-    ["Computer Science", "Computing", "Informatics", "Software"],
+    [
+      "Computer Science",
+      "Computing",
+      "Informatics",
+      "Software",
+      "Computer Engineering",
+      "Data Science",
+      "Artificial Intelligence",
+    ],
   ],
   [/electr/i, ["Electrical", "Electronic", "Engineering"]],
   [/engineer/i, ["Engineering"]],
