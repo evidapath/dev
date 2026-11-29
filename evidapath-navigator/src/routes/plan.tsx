@@ -19,7 +19,7 @@ import { DeadlineTimeline } from "../components/DeadlineTimeline";
 import { Illustration } from "../components/Illustration";
 import { canonicalLink, ogUrlMeta } from "../lib/seo";
 import { getProfile, listSavedUniversities } from "../lib/profile.functions";
-import { useLiveData } from "../lib/use-live-data";
+import { useLiveData, warmData } from "../lib/use-live-data";
 import { analyze, deadlinesFor, fmtDate, type StudentInput } from "../lib/decision-engine";
 import { currentCurriculum } from "../lib/curricula";
 import { storedUkHome } from "../lib/residence";
@@ -27,6 +27,8 @@ import { PageHeader } from "../components/PageHeader";
 import { DeadlineReminders } from "../components/DeadlineReminders";
 
 export const Route = createFileRoute("/plan")({
+  // Hovering a link here starts loading the data (see warmData).
+  loader: () => warmData(),
   head: () => ({
     meta: [
       { title: "Your Plan — EvidaPath" },

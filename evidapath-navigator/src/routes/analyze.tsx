@@ -1,4 +1,4 @@
-import { useUniversitiesFn, useScholarshipsFn, useFxRatesFn } from "../lib/use-live-data";
+import { useUniversitiesFn, useScholarshipsFn, useFxRatesFn, warmData } from "../lib/use-live-data";
 import { PageGuide } from "../components/PageGuide";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
@@ -45,6 +45,8 @@ import { PageHeader } from "../components/PageHeader";
 import { BudgetInput } from "../components/BudgetInput";
 
 export const Route = createFileRoute("/analyze")({
+  // Hovering a link here starts loading the data (see warmData).
+  loader: () => warmData(),
   head: () => ({
     meta: [
       { title: "Analyze Your Fit — EvidaPath" },

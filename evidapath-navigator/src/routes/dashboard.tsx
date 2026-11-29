@@ -25,7 +25,7 @@ import { useAuth } from "../components/AuthContext";
 import { requireAuth } from "../lib/route-guard";
 import { DataStatus } from "../components/DataStatus";
 import { CounselingWaitlist } from "../components/CounselingWaitlist";
-import { useUniversitiesFn } from "../lib/use-live-data";
+import { useUniversitiesFn, warmData } from "../lib/use-live-data";
 import { formatCost } from "../lib/format";
 import type { University } from "../lib/mock-data";
 import {
@@ -38,6 +38,8 @@ import type { SavedUniversity } from "../lib/profile.types";
 import { listApplications, listOfferComposites } from "../lib/offer-vault.functions";
 
 export const Route = createFileRoute("/dashboard")({
+  // Hovering a link here starts loading the data (see warmData).
+  loader: () => warmData(),
   beforeLoad: ({ context, location }) => requireAuth(context, location.pathname),
   head: () => ({
     meta: [

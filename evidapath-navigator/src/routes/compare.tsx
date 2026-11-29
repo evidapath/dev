@@ -1,3 +1,4 @@
+import { warmData } from "../lib/use-live-data";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Columns3, X } from "lucide-react";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
@@ -17,6 +18,8 @@ import { canonicalLink, ogUrlMeta } from "../lib/seo";
 const MAX = 3;
 
 export const Route = createFileRoute("/compare")({
+  // Hovering a link here starts loading the data (see warmData).
+  loader: () => warmData(),
   validateSearch: (s: Record<string, unknown>): { u?: string } =>
     typeof s["u"] === "string" && s["u"] ? { u: s["u"] } : {},
   head: () => ({

@@ -1,4 +1,4 @@
-import { useUniversitiesFn, useFxRatesFn, useScholarshipsFn } from "../lib/use-live-data";
+import { useUniversitiesFn, useFxRatesFn, useScholarshipsFn, warmData } from "../lib/use-live-data";
 import { buildPathways } from "../lib/pathways";
 import {
   CURRICULA,
@@ -51,6 +51,8 @@ import { canonicalLink, ogUrlMeta } from "../lib/seo";
 import { BudgetInput } from "../components/BudgetInput";
 
 export const Route = createFileRoute("/find-my-path")({
+  // Hovering a link here starts loading the data (see warmData).
+  loader: () => warmData(),
   head: () => ({
     meta: [
       { title: "Which Universities Fit My Grades and Budget? | EvidaPath" },

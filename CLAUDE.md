@@ -98,7 +98,7 @@ What they mean in practice here:
   "preview and publish in AI Studio". Never "same as before". Template:
 
   ```
-  cd ~/Desktop/evidapath && scripts/apply-sanity-mutations.sh fact-checks/pending/<file>.ndjson && cd ~/Desktop/evidapath/evidapath-navigator && bun install && bun run build && cd ../deploy/cloudflare && npx wrangler@4 deploy && cd ~/Desktop/evidapath && scripts/sync-ghl.sh && scripts/sync-ghl.sh --push
+  cd ~/Desktop/evidapath && scripts/apply-sanity-mutations.sh fact-checks/pending/<file>.ndjson && cd ~/Desktop/evidapath/evidapath-navigator && bun install && bun run build:cf && cd ../deploy/cloudflare && npx wrangler@4 deploy && cd ~/Desktop/evidapath && scripts/sync-ghl.sh && scripts/sync-ghl.sh --push
   ```
 
 ## How data gets in (the verified workflow)

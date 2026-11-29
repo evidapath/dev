@@ -12,7 +12,7 @@ identical to the dev server, no console errors.
 1. Log in to Cloudflare (opens a browser):
    `cd ~/Desktop/evidapath/deploy/cloudflare && npx wrangler@4 login`
 2. Build and deploy the first time (this creates the Worker `evidapath-staging`):
-   `(cd ../../evidapath-navigator && bun run build) && npx wrangler@4 deploy`
+   `(cd ../../evidapath-navigator && bun run build:cf) && npx wrangler@4 deploy`
    It prints the URL, `https://evidapath-staging.evidapath.workers.dev`.
 3. Add the Sanity **Viewer** token as a secret (paste it when asked; it is never stored in git):
    `npx wrangler@4 secret put SANITY_READ_TOKEN`
@@ -21,7 +21,12 @@ identical to the dev server, no console errors.
    `https://evidapath-staging.evidapath.workers.dev/**` (otherwise sign-in bounces to evidapath.com).
 
 ## Every later deploy
-`cd ~/Desktop/evidapath/evidapath-navigator && bun run build && cd ../deploy/cloudflare && npx wrangler@4 deploy`
+`cd ~/Desktop/evidapath/evidapath-navigator && bun run build:cf && cd ../deploy/cloudflare && npx wrangler@4 deploy`
+
+`bun run build:cf` first writes a data snapshot (`evidapath-navigator/scripts/snapshot.ts`, reads the token
+from `.env.local`) to `public/data/`: browsers and cold workers read it instead of waiting for Sanity. Plain
+`bun run build` (other hosts, e.g. GHL) skips it and reads Sanity live. Data changes reach the snapshot on the
+next deploy, so always deploy after applying a pending file (the standard command block does).
 
 ## Moving evidapath.com (after the Squarespace lock, ~2026-12-28)
 1. Move DNS for evidapath.com to Cloudflare (or transfer the domain).

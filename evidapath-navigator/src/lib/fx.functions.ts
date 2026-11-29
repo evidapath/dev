@@ -33,7 +33,8 @@ export async function loadFxRates(): Promise<FxRates | null> {
       rates: { ...body.rates, USD: 1, AED: AED_PER_USD, ...(bdt ? { BDT: bdt.rate } : {}) },
       ...(bdt ? { bdtDate: bdt.date } : {}),
     };
-    cache = { at: Date.now(), value };
+    // Without BDT (its page was slow or down), try again in 10 minutes rather than 12 hours.
+    cache = { at: bdt ? Date.now() : Date.now() - TTL_MS + 10 * 60_000, value };
     return value;
   } catch (err) {
     console.error("[fx] rates unavailable, budget comparison disabled:", err);
@@ -47,7 +48,10 @@ export async function loadFxRates(): Promise<FxRates | null> {
  */
 async function loadBdt(): Promise<{ rate: number; date: string } | null> {
   try {
-    const res = await fetch("https://www.bb.org.bd/en/index.php/econdata/exchangerate");
+    // A slow Bangladesh Bank page mustn't hold up every other currency: give it 1.5 s.
+    const res = await fetch("https://www.bb.org.bd/en/index.php/econdata/exchangerate", {
+      signal: AbortSignal.timeout(1500),
+    });
     if (!res.ok) return null;
     const text = (await res.text())
       .replace(/<[^>]+>/g, " ")

@@ -72,13 +72,54 @@ function finalHeaders(request: Request, response: Response): Response {
   return out;
 }
 
+// ── Page cache for signed-out visitors ──────────────────────────────────────────
+// A page rendered for a visitor without a Supabase session cookie is the same for everyone
+// (the session is the only per-visitor input to server rendering), so this worker keeps it
+// for a minute and answers repeat visits without rendering again. Signed-in visitors, server
+// functions and non-GET requests are never cached. Each worker runs one deploy, so a cached
+// page always matches the deployed scripts.
+const PAGE_TTL_MS = 60_000;
+const PAGE_CACHE_MAX = 100;
+const pageCache = new Map<
+  string,
+  { at: number; status: number; headers: [string, string][]; body: string }
+>();
+
+function pageCacheKey(request: Request): string | null {
+  if (request.method !== "GET") return null;
+  const url = new URL(request.url);
+  if (url.pathname.startsWith("/_serverFn/") || url.pathname.startsWith("/api/")) return null;
+  const cookie = request.headers.get("cookie") ?? "";
+  if (/(?:^|;\s*)sb-[^=]*=/.test(cookie)) return null;
+  return url.pathname + url.search;
+}
+
+async function rememberPage(key: string, response: Response): Promise<Response> {
+  const type = response.headers.get("content-type") ?? "";
+  if (response.status !== 200 || !type.includes("text/html") || response.headers.has("set-cookie"))
+    return response;
+  const body = await response.text();
+  const headers = [...response.headers.entries()];
+  if (pageCache.size >= PAGE_CACHE_MAX) pageCache.delete(pageCache.keys().next().value!);
+  pageCache.set(key, { at: Date.now(), status: response.status, headers, body });
+  return new Response(body, { status: response.status, headers });
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
+      const key = pageCacheKey(request);
+      const hit = key ? pageCache.get(key) : undefined;
+      if (hit && Date.now() - hit.at < PAGE_TTL_MS) {
+        const res = new Response(hit.body, { status: hit.status, headers: hit.headers });
+        res.headers.set("x-page-cache", "hit");
+        return finalHeaders(request, res);
+      }
       const handler = await getServerEntry();
       const req = acceptHtml(request);
       const response = await handler.fetch(req, env, ctx);
-      return finalHeaders(req, await normalizeCatastrophicSsrResponse(response));
+      const out = await normalizeCatastrophicSsrResponse(response);
+      return finalHeaders(req, key ? await rememberPage(key, out) : out);
     } catch (error) {
       console.error(error);
       return new Response(renderErrorPage(), {

@@ -6,12 +6,22 @@
 //     (secure host allowlist, port/strictPort, watch ignores, and HMR overlay policy).
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@leadconnector/vite-tanstack-config";
+import { existsSync, readFileSync } from "node:fs";
+
+// Path of the build-time data snapshot (scripts/snapshot.ts), only for `bun run build:cf`
+// (DATA_SNAPSHOT=1). Other builds and dev get null and read Sanity live.
+const snapshotManifest = new URL("./public/data/manifest.json", import.meta.url);
+const DATA_SNAPSHOT =
+  process.env["DATA_SNAPSHOT"] === "1" && existsSync(snapshotManifest)
+    ? (JSON.parse(readFileSync(snapshotManifest, "utf8")) as { file: string }).file
+    : null;
 
 export default defineConfig({
   // Browser errors stay in the trusted parent-frame console-log flow;
   // do not expose the bridge collector on the public sandbox tunnel.
   devServerBridge: { errorCollector: false },
   vite: {
+    define: { __DATA_SNAPSHOT__: JSON.stringify(DATA_SNAPSHOT) },
     // The TanStack Start plugin resolves the `#tanstack-router-entry` and
     // `#tanstack-start-entry` virtual imports (used by the legacy
     // createStartHandler path inside @tanstack/start-server-core) at request

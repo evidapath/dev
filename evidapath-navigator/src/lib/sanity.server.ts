@@ -14,6 +14,7 @@
 //     otherwise it stays null ("pending") rather than showing a partial total.
 //   - any field with no verified value stays null / "Pending verified data".
 
+import { getRequestUrl } from "@tanstack/start-server-core";
 import type { CostTier, CostView, University, Scholarship, ProgramView } from "./mock-data";
 
 const PROJECT =
@@ -747,6 +748,19 @@ function adapt(u: SanityUniversity): University {
 // instead of re-mapping thousands of programmes on every request.
 let adapted: { flat: FlatResult; value: University[] } | null = null;
 export async function getUniversitiesFromSanity(): Promise<University[]> {
+  // A worker with no Sanity result yet answers from the deploy-time snapshot while the live
+  // query runs in the background; once it has landed, live data is used.
+  if (!adapted && SNAPSHOT) {
+    const live = liveUniversities();
+    live.catch(() => {});
+    const snap = await loadSnapshot();
+    if (snap && !adapted) return snap.universities;
+    return live;
+  }
+  return liveUniversities();
+}
+
+async function liveUniversities(): Promise<University[]> {
   const flat = await sanityQuery<FlatResult>(UNIVERSITIES_FLAT_QUERY);
   if (adapted?.flat === flat) return adapted.value;
   const rows = flat ? joinFlat(flat) : [];
@@ -875,7 +889,51 @@ function adaptScholarship(s: SanityScholarship): Scholarship {
 }
 
 /** Fetch scholarships from Sanity and adapt to the app's Scholarship shape. */
+let scholarshipsLive = false;
 export async function getScholarshipsFromSanity(): Promise<Scholarship[]> {
+  if (!scholarshipsLive && SNAPSHOT) {
+    const live = liveScholarships();
+    live.catch(() => {});
+    const snap = await loadSnapshot();
+    if (snap && !scholarshipsLive) return snap.scholarships;
+    return live;
+  }
+  return liveScholarships();
+}
+
+async function liveScholarships(): Promise<Scholarship[]> {
   const rows = await sanityQuery<SanityScholarship[]>(SCHOLARSHIPS_QUERY);
+  scholarshipsLive = true;
   return (rows || []).map(adaptScholarship);
+}
+
+// ── Deploy-time snapshot ─────────────────────────────────────────────────────
+// `bun run build:cf` (scripts/snapshot.ts) publishes the same data as a static file. A cold
+// worker reads it from Cloudflare's static assets (same edge, no Sanity round trip) so its first
+// visitors don't wait for the full Sanity query. It is the data as of the deploy; every apply is
+// followed by a deploy, and the live query replaces it within seconds anyway.
+const SNAPSHOT = typeof __DATA_SNAPSHOT__ === "string" ? __DATA_SNAPSHOT__ : null;
+let snapshotP: Promise<{ universities: University[]; scholarships: Scholarship[] } | null> | null =
+  null;
+function loadSnapshot() {
+  return (snapshotP ??= (async () => {
+    try {
+      const res = await fetch(new URL(SNAPSHOT!, getRequestUrl()).toString());
+      if (!res.ok) return null;
+      const d = (await res.json()) as { universities: University[]; scholarships: Scholarship[] };
+      if (!d.universities?.length) return null;
+      // Share identical rows again (the JSON file has separate copies), as the live path does.
+      internTable = new Map();
+      for (const u of d.universities)
+        for (const p of u.programDetails ?? []) {
+          p.admissionsByCurriculum = shared(p.admissionsByCurriculum.map((r) => shared(r)));
+          if (p.costTiers) p.costTiers = shared(p.costTiers);
+        }
+      internTable = new Map();
+      return d;
+    } catch (err) {
+      console.error("[sanity] snapshot unavailable, reading Sanity live:", err);
+      return null;
+    }
+  })());
 }

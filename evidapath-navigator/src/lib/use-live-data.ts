@@ -12,6 +12,32 @@ import { slugify } from "./paths";
 
 const TTL_MS = 10 * 60 * 1000;
 
+// In Cloudflare builds the published data is also a static file made at deploy time
+// (scripts/snapshot.ts), served from Cloudflare's edge: the browser loads it directly instead
+// of waiting for the worker and Sanity. Any failure falls back to the server function.
+const SNAPSHOT = typeof __DATA_SNAPSHOT__ === "string" ? __DATA_SNAPSHOT__ : null;
+type Snapshot = { universities: University[]; scholarships: Scholarship[] };
+let snapshotP: Promise<Snapshot | null> | null = null;
+function snapshot(): Promise<Snapshot | null> {
+  if (!SNAPSHOT || typeof window === "undefined") return Promise.resolve(null);
+  return (snapshotP ??= fetch(SNAPSHOT)
+    .then((r) => (r.ok ? (r.json() as Promise<Snapshot>) : null))
+    .then((d) => (d?.universities?.length ? d : null))
+    .catch(() => null));
+}
+const uniFrom =
+  <T>(server: () => Promise<T>) =>
+  async (): Promise<T> => {
+    const d = await snapshot();
+    return d ? ({ universities: d.universities, source: "sanity" } as T) : server();
+  };
+const scholFrom =
+  <T>(server: () => Promise<T>) =>
+  async (): Promise<T> => {
+    const d = await snapshot();
+    return d ? ({ scholarships: d.scholarships, source: "sanity" } as T) : server();
+  };
+
 function cached<T>(load: () => Promise<T>) {
   let entry: { at: number; p: Promise<T> } | null = null;
   return () => {
@@ -36,7 +62,7 @@ let fxCache: ReturnType<typeof cached<FxRates | null>> | null = null;
 /** Drop-in for useServerFn(getUniversities), served from the shared cache. */
 export function useUniversitiesFn() {
   const fn = useServerFn(getUniversities);
-  return useCallback(() => (uniLoaded = (uniCache ??= cached(() => fn()))()), [fn]);
+  return useCallback(() => (uniLoaded = (uniCache ??= cached(uniFrom(() => fn())))()), [fn]);
 }
 
 /**
@@ -46,7 +72,7 @@ export function useUniversitiesFn() {
  */
 export function loadUniversities() {
   if (typeof window === "undefined") return getUniversities();
-  return (uniLoaded = (uniCache ??= cached(() => getUniversities()))());
+  return (uniLoaded = (uniCache ??= cached(uniFrom(() => getUniversities())))());
 }
 
 /**
@@ -67,23 +93,57 @@ export async function loadUniversity(slug: string): Promise<University | null> {
 /** Drop-in for useServerFn(getScholarships), served from the shared cache. */
 export function useScholarshipsFn() {
   const fn = useServerFn(getScholarships);
-  return useCallback(() => (scholCache ??= cached(() => fn()))(), [fn]);
+  return useCallback(() => (scholCache ??= cached(scholFrom(() => fn())))(), [fn]);
 }
+
+// Exchange rates are kept on this device for 6 hours (the ECB publishes once a day), so a
+// returning visitor doesn't wait for the rate sources. Shown with their date as before.
+const FX_KEY = "evidapath.fx";
+const FX_KEEP_MS = 6 * 60 * 60 * 1000;
+const fxFrom = (server: () => Promise<FxRates | null>) => async (): Promise<FxRates | null> => {
+  try {
+    const saved = JSON.parse(localStorage.getItem(FX_KEY) ?? "null") as {
+      at: number;
+      value: FxRates;
+    } | null;
+    if (saved?.value?.rates && Date.now() - saved.at < FX_KEEP_MS) return saved.value;
+  } catch {
+    /* storage unavailable */
+  }
+  const value = await server();
+  try {
+    if (value?.rates) localStorage.setItem(FX_KEY, JSON.stringify({ at: Date.now(), value }));
+  } catch {
+    /* storage unavailable */
+  }
+  return value;
+};
 
 /** Drop-in for useServerFn(getFxRates), served from the shared cache. */
 export function useFxRatesFn() {
   const fn = useServerFn(getFxRates);
-  return useCallback(() => (fxCache ??= cached(() => fn()))(), [fn]);
+  return useCallback(() => (fxCache ??= cached(fxFrom(() => fn())))(), [fn]);
+}
+
+/**
+ * Start loading the data a tool page needs, without waiting (route loaders call this, so
+ * hovering a link to the page starts the download before the click).
+ */
+export function warmData() {
+  if (typeof window === "undefined") return;
+  void loadUniversities().catch(() => {});
+  void loadScholarships().catch(() => {});
+  void loadFx();
 }
 
 /** Route-loader twins of the hooks above: data rendered into the server HTML. */
 export function loadScholarships() {
   if (typeof window === "undefined") return getScholarships();
-  return (scholCache ??= cached(() => getScholarships()))();
+  return (scholCache ??= cached(scholFrom(() => getScholarships())))();
 }
 export function loadFx(): Promise<FxRates | null> {
   if (typeof window === "undefined") return getFxRates().catch(() => null);
-  return (fxCache ??= cached(() => getFxRates()))().catch(() => null);
+  return (fxCache ??= cached(fxFrom(() => getFxRates())))().catch(() => null);
 }
 export async function loadLive(): Promise<LiveData> {
   const [u, s, fx] = await Promise.all([loadUniversities(), loadScholarships(), loadFx()]);
