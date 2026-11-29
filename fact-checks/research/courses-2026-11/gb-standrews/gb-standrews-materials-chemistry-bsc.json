@@ -1,0 +1,85 @@
+{
+  "uni": "gb-standrews",
+  "slug": "materials-chemistry-bsc",
+  "sources": {
+    "course": {
+      "url": "https://www.st-andrews.ac.uk/subjects/chemistry/materials-chemistry-bsc/",
+      "page": "006bae019be7",
+      "title": "Materials Chemistry BSc | University of St Andrews",
+      "organization": "University of St Andrews",
+      "quotes": [
+        "Materials Chemistry BSc - Subjects - University of St Andrews",
+        "Duration Four years full time",
+        "EU and overseas : £34,910",
+        "2027 entry",
+        "GCE A-Levels Standard entry grades: AAA, including A in Chemistry.",
+        "Minimum entry grades: ABB, including A in Chemistry.",
+        "IB points Standard entry grades: 38 (HL 6,6,6), including HL6 in Chemistry and HL6 in one of the following subjects: Biology Computer Science Economics Geography Mathematics Physics.",
+        "Minimum entry grades: 36 (HL 6,5,5)"
+      ]
+    }
+  },
+  "program": {
+    "name": "Materials Chemistry",
+    "degree_type": "BSc",
+    "field": "Chemistry",
+    "faculty": "",
+    "duration_years": 4,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-28",
+    "platform": "UCAS",
+    "source": "course",
+    "summary": "Materials Chemistry BSc, University of St Andrews; four years full time.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "international",
+      "currency": "GBP",
+      "tuition_annual": 34910,
+      "academic_year": "2027-28",
+      "source": "course",
+      "note": "EU and overseas: £34,910 (2027 entry course page)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "a-level",
+      "source": "course",
+      "threshold": "Materials Chemistry BSc: A-Levels AAA standard entry grades; minimum ABB. Subject conditions:, including A in Chemistry.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "ib",
+      "source": "course",
+      "threshold": "Materials Chemistry BSc: IB 38 points (HL 6,6,6) standard entry grades; minimum 36 (HL 6,5,5). Subject conditions:, including HL6 in Chemistry and HL6 in one of the following subjects: Biology Computer Science Economics Geography Mathematics Physics.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "course",
+      "threshold": "Materials Chemistry BSc: St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "course",
+      "threshold": "Materials Chemistry BSc: St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "course",
+      "threshold": "Materials Chemistry BSc: St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

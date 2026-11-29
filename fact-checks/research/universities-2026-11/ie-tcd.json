@@ -1,0 +1,49 @@
+{
+  "uni": "ie-tcd",
+  "name": "Trinity College Dublin",
+  "aliases": [
+    "Trinity",
+    "TCD",
+    "The University of Dublin"
+  ],
+  "type": "public",
+  "website": "https://www.tcd.ie",
+  "country": {
+    "cc": "ie",
+    "name": "Ireland",
+    "currency": "EUR"
+  },
+  "city": {
+    "slug": "ie-dublin",
+    "name": "Dublin"
+  },
+  "sources": {
+    "main": {
+      "url": "https://www.tcd.ie/courses/undergraduate/courses/ancient-and-medieval-history-and-culture/",
+      "page": "6f4a5be59911",
+      "title": "Ancient and Medieval History and Culture - Courses | Trinity College Dublin",
+      "organization": "Trinity College Dublin",
+      "quotes": [
+        "Ancient and Medieval History and Culture - Courses | Trinity College Dublin",
+        "Non-EU Applicants Ancient and Medieval History and Culture - 4 Years - Full-Time",
+        "Applicants to this course are required to meet Band B (Standard Entry) English language requirements.",
+        "College Green, Dublin 2, Ireland"
+      ]
+    }
+  },
+  "main_source": "main",
+  "residency": [
+    {
+      "key": "non-eu",
+      "label": "Non-EU students",
+      "description": "Non-EU Student Total Fee - Year 1.",
+      "source": "main"
+    },
+    {
+      "key": "eu",
+      "label": "EU students",
+      "description": "EU tuition plus student contribution, year 1.",
+      "source": "main"
+    }
+  ]
+}

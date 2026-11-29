@@ -1,0 +1,130 @@
+{
+  "uni": "ie-tcd",
+  "slug": "deaf-studies",
+  "sources": {
+    "course": {
+      "url": "https://www.tcd.ie/courses/undergraduate/courses/deaf-studies/",
+      "page": "2bffd7462af9",
+      "title": "Deaf Studies - Courses | Trinity College Dublin",
+      "organization": "Trinity College Dublin",
+      "quotes": [
+        "Deaf Studies - Courses | Trinity College Dublin",
+        "Non-EU Applicants Deaf Studies - 4 Years - Full-Time",
+        "Advanced GCE (A Level): Grade C English Literature (A or B) or English Language (A or B) GCSE: Grade C in a language other than English",
+        "International Baccalaureate: HL Grade 5 English SL Grade 5 in a language other than English Students will be required to undergo Garda Vetting, you can learn more here.",
+        "Applicants to this course are required to meet Band B (Standard Entry) English language requirements."
+      ]
+    },
+    "fees": {
+      "url": "https://www.tcd.ie/courses/undergraduate/fees/",
+      "page": "f5849830cb91",
+      "title": "Fees - Courses | Trinity College Dublin",
+      "organization": "Trinity College Dublin",
+      "quotes": [
+        "Academic Year School Course Name EU Tuition EU Student Contribution EU Student Total Fee - Year 1 Non-EU Student Total Fee - Year 1",
+        "2027/28 School of Linguistic, Speech and Communication Sciences Deaf Studies €3,331.00 €2,350.00 €5,681.00 €23,250.00"
+      ]
+    }
+  },
+  "program": {
+    "name": "Deaf Studies",
+    "degree_type": "Bachelor",
+    "field": "Deaf Studies",
+    "faculty": "",
+    "duration_years": 4,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-28",
+    "platform": "Trinity online application (non-EU)",
+    "source": "course",
+    "summary": "Deaf Studies, Trinity College Dublin.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eu",
+      "currency": "EUR",
+      "tuition_annual": 23250,
+      "academic_year": "2027-28",
+      "source": "fees",
+      "note": "Non-EU Student Total Fee - Year 1: €23,250.00 (2027/28)."
+    },
+    {
+      "residency": "eu",
+      "currency": "EUR",
+      "tuition_annual": 5681,
+      "academic_year": "2027-28",
+      "source": "fees",
+      "note": "EU Student Total Fee - Year 1: €5,681.00 (2027/28), tuition plus student contribution."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "a-level",
+      "source": "course",
+      "threshold": "Deaf Studies: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page). A Level: Grade C English Literature (A or B) or English Language (A or B) GCSE: Grade C in a language other than English.",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "ib",
+      "source": "course",
+      "threshold": "Deaf Studies: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page). International Baccalaureate: HL Grade 5 English SL Grade 5 in a language other than English Students will be required to undergo Garda Vetting, you can learn more here..",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "course",
+      "threshold": "Deaf Studies: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "cbse",
+      "source": "course",
+      "threshold": "Deaf Studies: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "international-other",
+      "source": "course",
+      "threshold": "Deaf Studies: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    }
+  ]
+}

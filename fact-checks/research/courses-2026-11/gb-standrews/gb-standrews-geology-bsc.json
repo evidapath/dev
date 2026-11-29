@@ -1,0 +1,85 @@
+{
+  "uni": "gb-standrews",
+  "slug": "geology-bsc",
+  "sources": {
+    "course": {
+      "url": "https://www.st-andrews.ac.uk/subjects/earth-environmental-sciences/geology-bsc/",
+      "page": "9527002e13e9",
+      "title": "Geology BSc | University of St Andrews",
+      "organization": "University of St Andrews",
+      "quotes": [
+        "Geology BSc - Subjects - University of St Andrews",
+        "Duration Four years full time",
+        "EU and overseas : £34,910",
+        "2027 entry",
+        "GCE A-Levels Standard entry grades: AAB, including two of the following subjects: Biology Chemistry Environmental Science Geography Geology Mathematics Physics.",
+        "Minimum entry grades: ABB, including two of the following subjects: Biology Chemistry Environmental Science Geography Geology Mathematics Physics.",
+        "IB points Standard entry grades: 36 (HL 6,6,5), including HL6 in two of the following subjects: Biology Chemistry Environmental systems societies (ES&S) Geography Mathematics Physics.",
+        "Minimum entry grades: 36 (HL 6,5,5)"
+      ]
+    }
+  },
+  "program": {
+    "name": "Geology",
+    "degree_type": "BSc",
+    "field": "Earth Sciences",
+    "faculty": "",
+    "duration_years": 4,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-28",
+    "platform": "UCAS",
+    "source": "course",
+    "summary": "Geology BSc, University of St Andrews; four years full time.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "international",
+      "currency": "GBP",
+      "tuition_annual": 34910,
+      "academic_year": "2027-28",
+      "source": "course",
+      "note": "EU and overseas: £34,910 (2027 entry course page)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "a-level",
+      "source": "course",
+      "threshold": "Geology BSc: A-Levels AAB standard entry grades; minimum ABB. Subject conditions:, including two of the following subjects: Biology Chemistry Environmental Science Geography Geology Mathematics Physics.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "ib",
+      "source": "course",
+      "threshold": "Geology BSc: IB 36 points (HL 6,6,5) standard entry grades; minimum 36 (HL 6,5,5). Subject conditions:, including HL6 in two of the following subjects: Biology Chemistry Environmental systems societies (ES&S) Geography Mathematics Physics.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "course",
+      "threshold": "Geology BSc: St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "course",
+      "threshold": "Geology BSc: St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "course",
+      "threshold": "Geology BSc: St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

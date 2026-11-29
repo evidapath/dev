@@ -1,0 +1,85 @@
+{
+  "uni": "gb-standrews",
+  "slug": "earth-sciences-mgeol",
+  "sources": {
+    "course": {
+      "url": "https://www.st-andrews.ac.uk/subjects/earth-environmental-sciences/earth-sciences-mgeol/",
+      "page": "a18b28d0b05e",
+      "title": "Earth Sciences MGeol | University of St Andrews",
+      "organization": "University of St Andrews",
+      "quotes": [
+        "Earth Sciences MGeol - Subjects - University of St Andrews",
+        "Duration Five years full time",
+        "EU and overseas : £34,910",
+        "2027 entry",
+        "GCE A-Levels Standard entry grades: AAB, including two of the following subjects: Biology Chemistry Environmental Science Geography Geology Mathematics Physics.",
+        "Minimum entry grades: ABB, including two of the following subjects: Biology Chemistry Environmental Science Geography Geology Mathematics Physics.",
+        "IB points Standard entry grades: 36 (HL 6,6,5), including HL6 in two of the following subjects: Biology Chemistry Environmental systems societies (ES&S) Geography Mathematics Physics.",
+        "Minimum entry grades: 36 (HL 6,5,5)"
+      ]
+    }
+  },
+  "program": {
+    "name": "Earth Sciences MGeol",
+    "degree_type": "Bachelor",
+    "field": "Earth Sciences",
+    "faculty": "",
+    "duration_years": 5,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-28",
+    "platform": "UCAS",
+    "source": "course",
+    "summary": "Earth Sciences MGeol, University of St Andrews; five years full time.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "international",
+      "currency": "GBP",
+      "tuition_annual": 34910,
+      "academic_year": "2027-28",
+      "source": "course",
+      "note": "EU and overseas: £34,910 (2027 entry course page)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "a-level",
+      "source": "course",
+      "threshold": "Earth Sciences MGeol: A-Levels AAB standard entry grades; minimum ABB. Subject conditions:, including two of the following subjects: Biology Chemistry Environmental Science Geography Geology Mathematics Physics.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "ib",
+      "source": "course",
+      "threshold": "Earth Sciences MGeol: IB 36 points (HL 6,6,5) standard entry grades; minimum 36 (HL 6,5,5). Subject conditions:, including HL6 in two of the following subjects: Biology Chemistry Environmental systems societies (ES&S) Geography Mathematics Physics.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "course",
+      "threshold": "Earth Sciences MGeol: St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "course",
+      "threshold": "Earth Sciences MGeol: St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "course",
+      "threshold": "Earth Sciences MGeol: St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

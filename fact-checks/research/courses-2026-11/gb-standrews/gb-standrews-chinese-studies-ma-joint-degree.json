@@ -1,0 +1,67 @@
+{
+  "uni": "gb-standrews",
+  "slug": "chinese-studies-ma-joint-degree",
+  "sources": {
+    "course": {
+      "url": "https://www.st-andrews.ac.uk/subjects/chinese-studies/chinese-studies-ma/",
+      "page": "cbc21a738c28",
+      "title": "Chinese Studies MA (joint degree) | University of St Andrews",
+      "organization": "University of St Andrews",
+      "quotes": [
+        "Chinese Studies MA (joint degree) - Subjects - University of St Andrews",
+        "Duration Four years full time",
+        "EU and overseas : £34,910",
+        "2027 entry"
+      ]
+    }
+  },
+  "program": {
+    "name": "Chinese Studies MA (joint degree)",
+    "degree_type": "MA",
+    "field": "Chinese Studies MA (joint degree)",
+    "faculty": "",
+    "duration_years": 4,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-28",
+    "platform": "UCAS",
+    "source": "course",
+    "summary": "Chinese Studies MA (joint degree), University of St Andrews; four years full time.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "international",
+      "currency": "GBP",
+      "tuition_annual": 34910,
+      "academic_year": "2027-28",
+      "source": "course",
+      "note": "EU and overseas: £34,910 (2027 entry course page)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "us-hs",
+      "source": "course",
+      "threshold": "Chinese Studies MA (joint degree): St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "course",
+      "threshold": "Chinese Studies MA (joint degree): St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "course",
+      "threshold": "Chinese Studies MA (joint degree): St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "uni": "gb-standrews",
+  "slug": "medieval-history-and-archaeology-ma",
+  "sources": {
+    "course": {
+      "url": "https://www.st-andrews.ac.uk/subjects/archaeology/medieval-history-archaeology-ma/",
+      "page": "35193eda518b",
+      "title": "Medieval History and Archaeology MA | University of St Andrews",
+      "organization": "University of St Andrews",
+      "quotes": [
+        "Medieval History and Archaeology MA - Subjects - University of St Andrews",
+        "Duration Four years full time",
+        "EU and overseas : £34,910",
+        "2027 entry",
+        "GCE A-Levels Standard entry grades: AAA, including A in History.",
+        "Minimum entry grades: ABB, including B in History.",
+        "IB points Standard entry grades: 38 (HL 6,6,6), including HL6 in History.",
+        "Minimum entry grades: 36 (HL 6,5,5)"
+      ]
+    }
+  },
+  "program": {
+    "name": "Medieval History and Archaeology",
+    "degree_type": "MA",
+    "field": "History",
+    "faculty": "",
+    "duration_years": 4,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-28",
+    "platform": "UCAS",
+    "source": "course",
+    "summary": "Medieval History and Archaeology MA, University of St Andrews; four years full time.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "international",
+      "currency": "GBP",
+      "tuition_annual": 34910,
+      "academic_year": "2027-28",
+      "source": "course",
+      "note": "EU and overseas: £34,910 (2027 entry course page)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "a-level",
+      "source": "course",
+      "threshold": "Medieval History and Archaeology MA: A-Levels AAA standard entry grades; minimum ABB. Subject conditions:, including A in History.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "ib",
+      "source": "course",
+      "threshold": "Medieval History and Archaeology MA: IB 38 points (HL 6,6,6) standard entry grades; minimum 36 (HL 6,5,5). Subject conditions:, including HL6 in History.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "course",
+      "threshold": "Medieval History and Archaeology MA: St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "course",
+      "threshold": "Medieval History and Archaeology MA: St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "course",
+      "threshold": "Medieval History and Archaeology MA: St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

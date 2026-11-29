@@ -1,0 +1,83 @@
+{
+  "uni": "gb-standrews",
+  "slug": "economics-ma",
+  "sources": {
+    "course": {
+      "url": "https://www.st-andrews.ac.uk/subjects/economics/economics-ma/",
+      "page": "d8ab2a5a36a9",
+      "title": "Economics MA | University of St Andrews",
+      "organization": "University of St Andrews",
+      "quotes": [
+        "Economics MA - Subjects - University of St Andrews",
+        "Duration Four years full time",
+        "EU and overseas : £34,910",
+        "2027 entry",
+        "GCE A-Levels Standard entry grades: AAA Minimum entry grades: ABB IB points Standard entry grades: 38 (HL 6,6,6) Minimum entry grades: 36 (HL 6,5,5) General entry requirements All applicants must have attained the following qualifications, or equivalent, in",
+        "IB points Standard entry grades: 38 (HL 6,6,6) Minimum entry grades: 36 (HL 6,5,5) General entry requirements All applicants must have attained the following qualifications, or equivalent, in addition to the specific entry requirements for individual"
+      ]
+    }
+  },
+  "program": {
+    "name": "Economics",
+    "degree_type": "MA",
+    "field": "Economics",
+    "faculty": "",
+    "duration_years": 4,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-28",
+    "platform": "UCAS",
+    "source": "course",
+    "summary": "Economics MA, University of St Andrews; four years full time.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "international",
+      "currency": "GBP",
+      "tuition_annual": 34910,
+      "academic_year": "2027-28",
+      "source": "course",
+      "note": "EU and overseas: £34,910 (2027 entry course page)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "a-level",
+      "source": "course",
+      "threshold": "Economics MA: A-Levels AAA standard entry grades. Subject conditions: Minimum entry grades: ABB IB points Standard entry grades: 38 (HL 6,6,6) Minimum entry grades: 36 (HL 6,5,5) General entry requirements All applicants must have attained the following.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "ib",
+      "source": "course",
+      "threshold": "Economics MA: IB 38 points (HL 6,6,6) standard entry grades. Subject conditions: Minimum entry grades: 36 (HL 6,5,5) General entry requirements All applicants must have attained the following qualifications, or equivalent, in addition to the specific entry requirements for.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "course",
+      "threshold": "Economics MA: St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "course",
+      "threshold": "Economics MA: St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "course",
+      "threshold": "Economics MA: St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

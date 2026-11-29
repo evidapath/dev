@@ -1,0 +1,129 @@
+{
+  "uni": "ie-tcd",
+  "slug": "clinical-speech-and-language-studies",
+  "sources": {
+    "course": {
+      "url": "https://www.tcd.ie/courses/undergraduate/courses/clinical-speech-and-language-studies/",
+      "page": "889f9353f7d3",
+      "title": "Clinical Speech and Language Studies - Courses | Trinity College Dublin",
+      "organization": "Trinity College Dublin",
+      "quotes": [
+        "Clinical Speech and Language Studies - Courses | Trinity College Dublin",
+        "Non-EU Applicants Clinical Speech and Language Studies - 4 Years - Full-Time",
+        "International Baccalaureate: SL / HL Grade 4 in Mathematics In addition, either: HL Grade 5 in one of English, French, German, Irish, Italian, Russian, Spanish SL Grade 6 in one of Physics, Chemistry, Biology, Mathematics Or SL Grade 5 in one of Physics, Chemistry, Biology, Mathematics HL Grade 6 in one of English, French, German, Irish, Italian, Russian, Spanish Entrants will have to pass Trinity's health screening requirements, you can learn more here. Students will also be required to undergo Garda Vetting, you can learn more here. There may be additional costs for students related to travel and clinical materials during clinical placements.",
+        "Applicants to this course are required to meet Band C (Higher Entry ) English language requirements."
+      ]
+    },
+    "fees": {
+      "url": "https://www.tcd.ie/courses/undergraduate/fees/",
+      "page": "f5849830cb91",
+      "title": "Fees - Courses | Trinity College Dublin",
+      "organization": "Trinity College Dublin",
+      "quotes": [
+        "Academic Year School Course Name EU Tuition EU Student Contribution EU Student Total Fee - Year 1 Non-EU Student Total Fee - Year 1",
+        "2027/28 School of Linguistic, Speech and Communication Sciences Clinical Speech and Language Studies €6,021.00 €2,350.00 €8,371.00 €42,440.00"
+      ]
+    }
+  },
+  "program": {
+    "name": "Clinical Speech and Language Studies",
+    "degree_type": "Bachelor",
+    "field": "Clinical Speech and Language Studies",
+    "faculty": "",
+    "duration_years": 4,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-28",
+    "platform": "Trinity online application (non-EU)",
+    "source": "course",
+    "summary": "Clinical Speech and Language Studies, Trinity College Dublin.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eu",
+      "currency": "EUR",
+      "tuition_annual": 42440,
+      "academic_year": "2027-28",
+      "source": "fees",
+      "note": "Non-EU Student Total Fee - Year 1: €42,440.00 (2027/28)."
+    },
+    {
+      "residency": "eu",
+      "currency": "EUR",
+      "tuition_annual": 8371,
+      "academic_year": "2027-28",
+      "source": "fees",
+      "note": "EU Student Total Fee - Year 1: €8,371.00 (2027/28), tuition plus student contribution."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "a-level",
+      "source": "course",
+      "threshold": "Clinical Speech and Language Studies: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band C (Higher Entry ); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "ib",
+      "source": "course",
+      "threshold": "Clinical Speech and Language Studies: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page). International Baccalaureate: SL / HL Grade 4 in Mathematics In addition, either: HL Grade 5 in one of English, French, German, Irish, Italian, Russian, Spanish SL Grade 6 in one of Physics, Chemistry, Biology, Mathematics Or SL Grade 5 in one of Physics, Chemistry, Biology, Mathematics HL Grade 6 in one of English, French, German, Irish, Italian, Russian, Spanish Entrants will have to pass Trinity's health screening requirements, you can learn more here. Students will also be required to undergo Garda Vetting, you can learn more here. There may be additional costs for students related to travel and clinical materials during clinical placements..",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band C (Higher Entry ); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "course",
+      "threshold": "Clinical Speech and Language Studies: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band C (Higher Entry ); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "cbse",
+      "source": "course",
+      "threshold": "Clinical Speech and Language Studies: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band C (Higher Entry ); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "international-other",
+      "source": "course",
+      "threshold": "Clinical Speech and Language Studies: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band C (Higher Entry ); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    }
+  ]
+}

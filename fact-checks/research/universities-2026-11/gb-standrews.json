@@ -1,0 +1,44 @@
+{
+  "uni": "gb-standrews",
+  "name": "University of St Andrews",
+  "aliases": [
+    "St Andrews",
+    "University of St Andrews"
+  ],
+  "type": "public",
+  "website": "https://www.st-andrews.ac.uk",
+  "country": {
+    "cc": "gb",
+    "name": "United Kingdom",
+    "currency": "GBP"
+  },
+  "city": {
+    "slug": "gb-st-andrews",
+    "name": "St Andrews"
+  },
+  "sources": {
+    "main": {
+      "url": "https://www.st-andrews.ac.uk/subjects/ancient-history/ancient-history-ma/",
+      "page": "4fdb8053f2a0",
+      "title": "Ancient History MA | University of St Andrews",
+      "organization": "University of St Andrews",
+      "quotes": [
+        "Ancient History MA - Subjects - University of St Andrews",
+        "Duration Four years full time",
+        "EU and overseas : £34,910",
+        "2027 entry",
+        "GCE A-Levels Standard entry grades: AAA Minimum entry grades: ABB IB points Standard entry grades: 36 (HL 6,6,5) Minimum entry grades: 36 (HL 6,5,5) General entry requirements All applicants must have attained the following qualifications, or equivalent, in",
+        "IB points Standard entry grades: 36 (HL 6,6,5) Minimum entry grades: 36 (HL 6,5,5) General entry requirements All applicants must have attained the following qualifications, or equivalent, in addition to the specific entry requirements for individual"
+      ]
+    }
+  },
+  "main_source": "main",
+  "residency": [
+    {
+      "key": "international",
+      "label": "EU and overseas students",
+      "description": "The course page's fee for EU and overseas students.",
+      "source": "main"
+    }
+  ]
+}

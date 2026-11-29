@@ -1,0 +1,85 @@
+{
+  "uni": "gb-standrews",
+  "slug": "computer-science-msci",
+  "sources": {
+    "course": {
+      "url": "https://www.st-andrews.ac.uk/subjects/computer-science/computer-science-msci/",
+      "page": "b6b9c0a14900",
+      "title": "Computer Science MSci | University of St Andrews",
+      "organization": "University of St Andrews",
+      "quotes": [
+        "Computer Science MSci - Subjects - University of St Andrews",
+        "Duration Five years full time",
+        "EU and overseas : £34,910",
+        "2027 entry",
+        "GCE A-Levels Standard entry grades: AAA, including A in Mathematics and a pass in one of the following: Biology Chemistry Computing Science Further Mathematics Geology Geography Physics Psychology.",
+        "Minimum entry grades: ABB, including A in Mathematics and a pass in one of the following: Biology Chemistry Computing Science Further Mathematics Geology Geography Physics Psychology.",
+        "IB points Standard entry grades: 38 (HL 6,6,6), including HL6 in Mathematics and SL5 in one of the following subjects: Biology Chemistry Computer Science Geography Geology Physics Psychology.",
+        "Minimum entry grades: 36 (HL 6,5,5)"
+      ]
+    }
+  },
+  "program": {
+    "name": "Computer Science",
+    "degree_type": "MSci",
+    "field": "Computer Science",
+    "faculty": "",
+    "duration_years": 5,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-28",
+    "platform": "UCAS",
+    "source": "course",
+    "summary": "Computer Science MSci, University of St Andrews; five years full time.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "international",
+      "currency": "GBP",
+      "tuition_annual": 34910,
+      "academic_year": "2027-28",
+      "source": "course",
+      "note": "EU and overseas: £34,910 (2027 entry course page)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "a-level",
+      "source": "course",
+      "threshold": "Computer Science MSci: A-Levels AAA standard entry grades; minimum ABB. Subject conditions:, including A in Mathematics and a pass in one of the following: Biology Chemistry Computing Science Further Mathematics Geology Geography Physics Psychology.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "ib",
+      "source": "course",
+      "threshold": "Computer Science MSci: IB 38 points (HL 6,6,6) standard entry grades; minimum 36 (HL 6,5,5). Subject conditions:, including HL6 in Mathematics and SL5 in one of the following subjects: Biology Chemistry Computer Science Geography Geology Physics Psychology.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "course",
+      "threshold": "Computer Science MSci: St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "course",
+      "threshold": "Computer Science MSci: St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "course",
+      "threshold": "Computer Science MSci: St Andrews lists entry grades by country on its entry pages; none for this curriculum on the course page.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

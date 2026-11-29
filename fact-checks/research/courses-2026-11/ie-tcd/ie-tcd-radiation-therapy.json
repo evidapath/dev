@@ -1,0 +1,130 @@
+{
+  "uni": "ie-tcd",
+  "slug": "radiation-therapy",
+  "sources": {
+    "course": {
+      "url": "https://www.tcd.ie/courses/undergraduate/courses/radiation-therapy/",
+      "page": "175f78a81246",
+      "title": "Radiation Therapy - Courses | Trinity College Dublin",
+      "organization": "Trinity College Dublin",
+      "quotes": [
+        "Radiation Therapy - Courses | Trinity College Dublin",
+        "Non-EU Applicants Radiation Therapy - 4 Years - Full-Time",
+        "Advanced GCE (A Level): Grade C in one of Physics, Chemistry, or Biology",
+        "International Baccalaureate: HL Grade 5 in one of Physics, Chemistry, Biology, or Physics/Chemistry Entrants will have to pass Trinity's health screening requirements, you can learn more here . Students will also be required to undergo Garda Vetting, you can learn more here . All students undertake mandatory clinical placements and some of these placements may be located outside of the greater Dublin area. This may incur additional travel and accommodation costs that need to be borne by the student.",
+        "Applicants to this course are required to meet Band B (Standard Entry) English language requirements."
+      ]
+    },
+    "fees": {
+      "url": "https://www.tcd.ie/courses/undergraduate/fees/",
+      "page": "f5849830cb91",
+      "title": "Fees - Courses | Trinity College Dublin",
+      "organization": "Trinity College Dublin",
+      "quotes": [
+        "Academic Year School Course Name EU Tuition EU Student Contribution EU Student Total Fee - Year 1 Non-EU Student Total Fee - Year 1",
+        "2027/28 School of Medicine Radiation Therapy €6,021.00 €2,350.00 €8,371.00 €27,680.00"
+      ]
+    }
+  },
+  "program": {
+    "name": "Radiation Therapy",
+    "degree_type": "Bachelor",
+    "field": "Radiation Therapy",
+    "faculty": "",
+    "duration_years": 4,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-28",
+    "platform": "Trinity online application (non-EU)",
+    "source": "course",
+    "summary": "Radiation Therapy, Trinity College Dublin.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eu",
+      "currency": "EUR",
+      "tuition_annual": 27680,
+      "academic_year": "2027-28",
+      "source": "fees",
+      "note": "Non-EU Student Total Fee - Year 1: €27,680.00 (2027/28)."
+    },
+    {
+      "residency": "eu",
+      "currency": "EUR",
+      "tuition_annual": 8371,
+      "academic_year": "2027-28",
+      "source": "fees",
+      "note": "EU Student Total Fee - Year 1: €8,371.00 (2027/28), tuition plus student contribution."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "a-level",
+      "source": "course",
+      "threshold": "Radiation Therapy: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page). A Level: Grade C in one of Physics, Chemistry, or Biology.",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "ib",
+      "source": "course",
+      "threshold": "Radiation Therapy: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page). International Baccalaureate: HL Grade 5 in one of Physics, Chemistry, Biology, or Physics/Chemistry Entrants will have to pass Trinity's health screening requirements, you can learn more here . Students will also be required to undergo Garda Vetting, you can learn more here . All students undertake mandatory clinical placements and some of these placements may be located outside of the greater Dublin area. This may incur additional travel and accommodation costs that need to be borne by the student..",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "course",
+      "threshold": "Radiation Therapy: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "cbse",
+      "source": "course",
+      "threshold": "Radiation Therapy: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "international-other",
+      "source": "course",
+      "threshold": "Radiation Therapy: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    }
+  ]
+}

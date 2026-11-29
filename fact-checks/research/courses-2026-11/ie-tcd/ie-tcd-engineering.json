@@ -1,0 +1,129 @@
+{
+  "uni": "ie-tcd",
+  "slug": "engineering",
+  "sources": {
+    "course": {
+      "url": "https://www.tcd.ie/courses/undergraduate/courses/engineering/",
+      "page": "b8e14ee33a3a",
+      "title": "Engineering - Courses | Trinity College Dublin",
+      "organization": "Trinity College Dublin",
+      "quotes": [
+        "Engineering - Courses | Trinity College Dublin",
+        "Non-EU Applicants Engineering - 5 Years - Full-Time",
+        "International Baccalaureate: HL Grade 5 Mathematics",
+        "Applicants to this course are required to meet Band B (Standard Entry) English language requirements."
+      ]
+    },
+    "fees": {
+      "url": "https://www.tcd.ie/courses/undergraduate/fees/",
+      "page": "f5849830cb91",
+      "title": "Fees - Courses | Trinity College Dublin",
+      "organization": "Trinity College Dublin",
+      "quotes": [
+        "Academic Year School Course Name EU Tuition EU Student Contribution EU Student Total Fee - Year 1 Non-EU Student Total Fee - Year 1",
+        "2027/28 School of Engineering Engineering (Common entry - Year 5 is postgraduate), with specialisation in Biomedical Engineering €4,982.00 €2,350.00 €7,332.00 €30,450.00"
+      ]
+    }
+  },
+  "program": {
+    "name": "Engineering",
+    "degree_type": "Bachelor",
+    "field": "Engineering",
+    "faculty": "",
+    "duration_years": 5,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-28",
+    "platform": "Trinity online application (non-EU)",
+    "source": "course",
+    "summary": "Engineering, Trinity College Dublin.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eu",
+      "currency": "EUR",
+      "tuition_annual": 30450,
+      "academic_year": "2027-28",
+      "source": "fees",
+      "note": "Non-EU Student Total Fee - Year 1: €30,450.00 (2027/28)."
+    },
+    {
+      "residency": "eu",
+      "currency": "EUR",
+      "tuition_annual": 7332,
+      "academic_year": "2027-28",
+      "source": "fees",
+      "note": "EU Student Total Fee - Year 1: €7,332.00 (2027/28), tuition plus student contribution."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "a-level",
+      "source": "course",
+      "threshold": "Engineering: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "ib",
+      "source": "course",
+      "threshold": "Engineering: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page). International Baccalaureate: HL Grade 5 Mathematics.",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "course",
+      "threshold": "Engineering: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "cbse",
+      "source": "course",
+      "threshold": "Engineering: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "international-other",
+      "source": "course",
+      "threshold": "Engineering: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    }
+  ]
+}

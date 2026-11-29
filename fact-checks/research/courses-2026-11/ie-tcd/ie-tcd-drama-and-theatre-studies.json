@@ -1,0 +1,128 @@
+{
+  "uni": "ie-tcd",
+  "slug": "drama-and-theatre-studies",
+  "sources": {
+    "course": {
+      "url": "https://www.tcd.ie/courses/undergraduate/courses/drama-and-theatre-studies/",
+      "page": "173ebf483e90",
+      "title": "Drama and Theatre Studies - Courses | Trinity College Dublin",
+      "organization": "Trinity College Dublin",
+      "quotes": [
+        "Drama and Theatre Studies - Courses | Trinity College Dublin",
+        "Non-EU Applicants Drama and Theatre Studies - 4 Years - Full-Time",
+        "Applicants to this course are required to meet Band B (Standard Entry) English language requirements."
+      ]
+    },
+    "fees": {
+      "url": "https://www.tcd.ie/courses/undergraduate/fees/",
+      "page": "f5849830cb91",
+      "title": "Fees - Courses | Trinity College Dublin",
+      "organization": "Trinity College Dublin",
+      "quotes": [
+        "Academic Year School Course Name EU Tuition EU Student Contribution EU Student Total Fee - Year 1 Non-EU Student Total Fee - Year 1",
+        "2027/28 School of Creative Arts Drama and Theatre Studies €3,331.00 €2,350.00 €5,681.00 €23,250.00"
+      ]
+    }
+  },
+  "program": {
+    "name": "Drama and Theatre Studies",
+    "degree_type": "Bachelor",
+    "field": "Drama and Theatre Studies",
+    "faculty": "",
+    "duration_years": 4,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-28",
+    "platform": "Trinity online application (non-EU)",
+    "source": "course",
+    "summary": "Drama and Theatre Studies, Trinity College Dublin.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eu",
+      "currency": "EUR",
+      "tuition_annual": 23250,
+      "academic_year": "2027-28",
+      "source": "fees",
+      "note": "Non-EU Student Total Fee - Year 1: €23,250.00 (2027/28)."
+    },
+    {
+      "residency": "eu",
+      "currency": "EUR",
+      "tuition_annual": 5681,
+      "academic_year": "2027-28",
+      "source": "fees",
+      "note": "EU Student Total Fee - Year 1: €5,681.00 (2027/28), tuition plus student contribution."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "a-level",
+      "source": "course",
+      "threshold": "Drama and Theatre Studies: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "ib",
+      "source": "course",
+      "threshold": "Drama and Theatre Studies: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "course",
+      "threshold": "Drama and Theatre Studies: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "cbse",
+      "source": "course",
+      "threshold": "Drama and Theatre Studies: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "international-other",
+      "source": "course",
+      "threshold": "Drama and Theatre Studies: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    }
+  ]
+}

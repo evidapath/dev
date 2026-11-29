@@ -1,0 +1,130 @@
+{
+  "uni": "ie-tcd",
+  "slug": "medicine",
+  "sources": {
+    "course": {
+      "url": "https://www.tcd.ie/courses/undergraduate/courses/medicine/",
+      "page": "dd0939e3b683",
+      "title": "Medicine - Courses | Trinity College Dublin",
+      "organization": "Trinity College Dublin",
+      "quotes": [
+        "Medicine - Courses | Trinity College Dublin",
+        "Non-EU Applicants Medicine - 5 Years - Full-Time",
+        "Advanced GCE (A Level): Grade B + and Grade C in two of Physics, Chemistry, Biology If you do not have a qualification in Physics, you must present GCSE in Mathematics at Grade B or better",
+        "International Baccalaureate: HL Grade 5 and 6 in two of Physics, Chemistry, Biology. If you do not have a qualification in Physics, you must present Mathematics at IB SL Grade 5 or better. Excluded combinations Certain combinations of subjects not permitted, including: • Physics/Chemistry with Physics or Chemistry.",
+        "Applicants to this course are required to meet Band B (Standard Entry) English language requirements."
+      ]
+    },
+    "fees": {
+      "url": "https://www.tcd.ie/courses/undergraduate/fees/",
+      "page": "f5849830cb91",
+      "title": "Fees - Courses | Trinity College Dublin",
+      "organization": "Trinity College Dublin",
+      "quotes": [
+        "Academic Year School Course Name EU Tuition EU Student Contribution EU Student Total Fee - Year 1 Non-EU Student Total Fee - Year 1",
+        "2027/28 School of Natural Sciences Biology and Biomedical Sciences with specialisation in Molecular Medicine €4,982.00 €2,350.00 €7,332.00 €30,450.00"
+      ]
+    }
+  },
+  "program": {
+    "name": "Medicine",
+    "degree_type": "Bachelor",
+    "field": "Medicine",
+    "faculty": "",
+    "duration_years": 5,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-28",
+    "platform": "Trinity online application (non-EU)",
+    "source": "course",
+    "summary": "Medicine, Trinity College Dublin.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eu",
+      "currency": "EUR",
+      "tuition_annual": 30450,
+      "academic_year": "2027-28",
+      "source": "fees",
+      "note": "Non-EU Student Total Fee - Year 1: €30,450.00 (2027/28)."
+    },
+    {
+      "residency": "eu",
+      "currency": "EUR",
+      "tuition_annual": 7332,
+      "academic_year": "2027-28",
+      "source": "fees",
+      "note": "EU Student Total Fee - Year 1: €7,332.00 (2027/28), tuition plus student contribution."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "a-level",
+      "source": "course",
+      "threshold": "Medicine: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page). A Level: Grade B + and Grade C in two of Physics, Chemistry, Biology If you do not have a qualification in Physics, you must present GCSE in Mathematics at Grade B or better.",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "ib",
+      "source": "course",
+      "threshold": "Medicine: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page). International Baccalaureate: HL Grade 5 and 6 in two of Physics, Chemistry, Biology. If you do not have a qualification in Physics, you must present Mathematics at IB SL Grade 5 or better. Excluded combinations Certain combinations of subjects not permitted, including: • Physics/Chemistry with Physics or Chemistry..",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "course",
+      "threshold": "Medicine: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "cbse",
+      "source": "course",
+      "threshold": "Medicine: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    },
+    {
+      "curriculum": "international-other",
+      "source": "course",
+      "threshold": "Medicine: Trinity's course page lists subject requirements only (no overall grade for non-EU applicants on this page).",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "English language requirement",
+        "source": "course",
+        "min_score": "Band B (Standard Entry); the bands are set out on Trinity's English requirements page.",
+        "notes": ""
+      }
+    }
+  ]
+}
