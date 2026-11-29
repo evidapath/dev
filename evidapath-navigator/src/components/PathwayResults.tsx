@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import {
   ArrowRight,
@@ -6,6 +6,8 @@ import {
   CalendarDays,
   Check,
   ChevronDown,
+  LayoutGrid,
+  List,
   Gem,
   Globe2,
   GraduationCap,
@@ -17,7 +19,15 @@ import {
 import type { PathwayGroup, PathwayResult, PathwayRow } from "../lib/pathways";
 import { fmtDate, gradeMatch as gradeMatchOf, type DecisionAnalysis } from "../lib/decision-engine";
 import { LocalAmount } from "./LocalAmount";
-import { money, TONE_CLASS, verdictFor, type Tone } from "../lib/verdict";
+import {
+  costAnswer,
+  entryAnswer,
+  money,
+  TONE_CLASS,
+  verdictFor,
+  type Answer,
+  type Tone,
+} from "../lib/verdict";
 import type { University } from "../lib/mock-data";
 import { CostBar } from "./CostBar";
 import { CostSplit } from "./CostSplit";
@@ -34,6 +44,7 @@ const HEADLINE_TONE: Record<Tone, string> = {
 };
 
 interface Ctx {
+  view: ResultView;
   budgetUsd: number;
   noLimit: boolean;
   regionLabel: string | null;
@@ -215,7 +226,9 @@ export function PathwayResults({
   const { groups } = result;
   const total =
     groups.within.length + groups.stretch.length + groups.unpriced.length + groups.reach.length;
+  const [view, setView] = useResultView();
   const ctx: Ctx = {
+    view,
     budgetUsd,
     noLimit: noBudgetLimit,
     regionLabel: result.regionLimited ? region : null,
@@ -318,6 +331,62 @@ export function PathwayResults({
         </section>
       )}
 
+      {/* Jump to a section, and switch between cards and a compact list. */}
+      <div className="sticky top-16 z-10 -mx-1 px-1 py-2 bg-background/90 backdrop-blur supports-[backdrop-filter]:bg-background/75 flex flex-wrap items-center justify-between gap-2">
+        <nav aria-label="Result sections" className="flex flex-wrap gap-1.5">
+          {(
+            [
+              [
+                "within",
+                noBudgetLimit ? "Fully priced" : "Fits budget",
+                groups.within.length,
+                "good",
+              ],
+              ["stretch", "A bit over", groups.stretch.length, "warn"],
+              ["unpriced", "Tuition fits", groups.unpriced.length, "warn"],
+              ["reach", "Reach", groups.reach.length, "neutral"],
+            ] as const
+          )
+            .filter(([, , n]) => n > 0)
+            .map(([id, label, n, tone]) => (
+              <a
+                key={id}
+                href={`#group-${id}`}
+                className="inline-flex items-center gap-1.5 h-8 px-3 rounded-full border border-border bg-card text-xs font-semibold text-foreground hover:border-primary/50"
+              >
+                <span className={`w-2 h-2 rounded-full ${DOT[tone]}`} aria-hidden />
+                {label}
+                <span className="text-muted-foreground font-normal">{n}</span>
+              </a>
+            ))}
+        </nav>
+        <div
+          role="group"
+          aria-label="Show results as"
+          className="inline-flex rounded-lg border border-border bg-card p-0.5"
+        >
+          {(
+            [
+              ["cards", "Cards", LayoutGrid],
+              ["list", "List", List],
+            ] as const
+          ).map(([v, label, Icon]) => (
+            <button
+              key={v}
+              onClick={() => setView(v)}
+              aria-pressed={view === v}
+              className={`inline-flex items-center gap-1 h-7 px-2.5 rounded-md text-xs font-semibold transition-colors ${
+                view === v
+                  ? "bg-primary/15 text-primary"
+                  : "text-muted-foreground hover:text-foreground"
+              }`}
+            >
+              <Icon className="w-3.5 h-3.5" /> {label}
+            </button>
+          ))}
+        </div>
+      </div>
+
       {unpricedFirst && unpricedGroup}
       <Group
         id="within"
@@ -377,7 +446,14 @@ function TopCard({
         <p className="font-display font-bold text-foreground leading-snug">
           {row.u.flag} {row.u.name}
         </p>
-        <p className={`text-sm font-medium ${HEADLINE_TONE[v.tone]}`}>{v.headline}</p>
+      </div>
+      <div className="space-y-1 text-xs font-medium">
+        {[entryAnswer(row.a), costAnswer(row.a, ctx.budgetUsd, ctx.noLimit)].map((x) => (
+          <p key={x.text} className={`flex items-start gap-1.5 ${HEADLINE_TONE[x.tone]}`}>
+            <span className={`mt-1 w-2 h-2 rounded-full shrink-0 ${DOT[x.tone]}`} aria-hidden />
+            {x.text}
+          </p>
+        ))}
       </div>
       <CostBar
         cost={f.annualUsd}
@@ -419,9 +495,9 @@ function Group({
   const [open, setOpen] = useState(!collapsed);
   const [showAll, setShowAll] = useState(false);
   if (rows.length === 0 && !empty) return null;
-  const shown = showAll ? rows : rows.slice(0, 5);
+  const shown = showAll ? rows : rows.slice(0, ctx.view === "list" ? 12 : 5);
   return (
-    <section className="space-y-3" aria-labelledby={`g-${id}`}>
+    <section id={`group-${id}`} className="space-y-3 scroll-mt-24" aria-labelledby={`g-${id}`}>
       <button
         onClick={() => setOpen(!open)}
         aria-expanded={open}
@@ -443,10 +519,28 @@ function Group({
             {empty}
           </p>
         ) : (
-          <div className="space-y-2">
-            {shown.map((r) => (
-              <CompactCard key={r.u.id} row={r} ctx={ctx} />
-            ))}
+          <div
+            className={
+              ctx.view === "list"
+                ? "rounded-xl border border-border bg-card divide-y divide-border overflow-hidden"
+                : "space-y-2"
+            }
+          >
+            {ctx.view === "list" && (
+              <div className="hidden sm:grid grid-cols-[minmax(0,2.2fr)_minmax(0,1.6fr)_minmax(0,1.6fr)_auto] gap-x-4 px-4 py-2 bg-secondary/40 text-[10px] uppercase tracking-wider font-semibold text-muted-foreground">
+                <span>University</span>
+                <span>Entry</span>
+                <span>Cost</span>
+                <span className="text-right pr-10">Per year</span>
+              </div>
+            )}
+            {shown.map((r) =>
+              ctx.view === "list" ? (
+                <ListRow key={r.u.id} row={r} ctx={ctx} />
+              ) : (
+                <CompactCard key={r.u.id} row={r} ctx={ctx} />
+              ),
+            )}
             {rows.length > shown.length && (
               <button
                 onClick={() => setShowAll(true)}
@@ -470,6 +564,9 @@ function CompactCard({ row, ctx }: { row: PathwayRow; ctx: Ctx }) {
   const toApply = f.funding.filter((x) => x.basis !== "guaranteed");
   const guaranteed = f.funding.filter((x) => x.basis === "guaranteed" && x.eligible === "yes");
   const outside = ctx.regionLabel && !row.inRegion;
+  // Money and grade tags are shown as the two answers above; keep the rest (aid, language,
+  // deadline passed, scholarships to try).
+  const extras = v.tags.slice(2);
   const bar = (compact: boolean) => (
     <CostBar
       cost={f.annualUsd}
@@ -507,17 +604,29 @@ function CompactCard({ row, ctx }: { row: PathwayRow; ctx: Ctx }) {
         </div>
       </div>
 
-      <p className={`text-sm font-semibold ${HEADLINE_TONE[v.tone]}`}>{v.headline}</p>
-      <div className="flex flex-wrap gap-1.5">
-        {v.tags.map((t) => (
-          <span
-            key={t.text}
-            className={`text-[11px] font-medium px-2 py-0.5 rounded-full border ${TONE_CLASS[t.tone]}`}
-          >
-            {t.text}
-          </span>
-        ))}
+      {/* The two questions a student asks first, answered side by side. */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+        <AnswerTile Icon={GraduationCap} label="Entry" answer={entryAnswer(a)} />
+        <AnswerTile Icon={Wallet} label="Cost" answer={costAnswer(a, ctx.budgetUsd, ctx.noLimit)} />
       </div>
+      {(extras.length > 0 || a.admissions.nextDeadline) && (
+        <div className="flex flex-wrap gap-1.5">
+          {a.admissions.nextDeadline && (
+            <span className="inline-flex items-center gap-1 text-[11px] font-medium px-2 py-0.5 rounded-full border border-border text-muted-foreground">
+              <CalendarDays className="w-3 h-3" /> Apply by{" "}
+              {fmtDate(a.admissions.nextDeadline.date)}
+            </span>
+          )}
+          {extras.map((t) => (
+            <span
+              key={t.text}
+              className={`text-[11px] font-medium px-2 py-0.5 rounded-full border ${TONE_CLASS[t.tone]}`}
+            >
+              {t.text}
+            </span>
+          ))}
+        </div>
+      )}
       {bar(true)}
 
       <div className="flex flex-wrap items-center gap-2 pt-1">
@@ -685,4 +794,123 @@ function Tile({
       <div className="text-[11px] leading-snug">{children}</div>
     </div>
   );
+}
+
+const DOT: Record<Tone, string> = {
+  good: "bg-primary",
+  warn: "bg-bronze",
+  bad: "bg-destructive",
+  neutral: "bg-muted-foreground/50",
+};
+
+function AnswerTile({
+  Icon,
+  label,
+  answer,
+}: {
+  Icon: typeof Trophy;
+  label: string;
+  answer: Answer;
+}) {
+  return (
+    <div className="rounded-lg bg-secondary/40 px-3 py-2">
+      <p className="flex items-center gap-1 text-[10px] uppercase tracking-wider font-semibold text-muted-foreground">
+        <Icon className="w-3 h-3" /> {label}
+      </p>
+      <p
+        className={`mt-0.5 flex items-start gap-1.5 text-sm font-semibold ${HEADLINE_TONE[answer.tone]}`}
+      >
+        <span className={`mt-1.5 w-2 h-2 rounded-full shrink-0 ${DOT[answer.tone]}`} aria-hidden />
+        <span>{answer.text}</span>
+      </p>
+    </div>
+  );
+}
+
+// List view: one line per university, for scanning many options at once.
+function ListRow({ row, ctx }: { row: PathwayRow; ctx: Ctx }) {
+  const { u, a } = row;
+  const entry = entryAnswer(a);
+  const cost = costAnswer(a, ctx.budgetUsd, ctx.noLimit);
+  const saved = ctx.savedIds.has(u.id);
+  const f = a.financial;
+  return (
+    <div className="grid grid-cols-[1fr_auto] sm:grid-cols-[minmax(0,2.2fr)_minmax(0,1.6fr)_minmax(0,1.6fr)_auto] items-center gap-x-4 gap-y-1 px-4 py-3 hover:bg-secondary/30 transition-colors">
+      <div className="min-w-0">
+        <Link
+          to="/analyze"
+          search={{ uni: u.id }}
+          className="font-semibold text-sm text-foreground hover:text-primary truncate block"
+        >
+          {u.flag} {u.name}
+        </Link>
+        <p className="text-xs text-muted-foreground truncate">
+          {a.programName.split(" (")[0]} · {u.city}
+          {f.years ? ` · ${f.years} yrs` : ""}
+        </p>
+      </div>
+      <p
+        className={`hidden sm:flex items-start gap-1.5 text-xs font-medium ${HEADLINE_TONE[entry.tone]}`}
+      >
+        <span className={`mt-1 w-2 h-2 rounded-full shrink-0 ${DOT[entry.tone]}`} aria-hidden />
+        {entry.text}
+      </p>
+      <p
+        className={`hidden sm:flex items-start gap-1.5 text-xs font-medium ${HEADLINE_TONE[cost.tone]}`}
+      >
+        <span className={`mt-1 w-2 h-2 rounded-full shrink-0 ${DOT[cost.tone]}`} aria-hidden />
+        {cost.text}
+      </p>
+      <div className="flex items-center gap-2 justify-end">
+        <span className="text-right">
+          <span className="block font-mono font-bold text-sm text-foreground">
+            {money(row.netAnnualUsd)}
+          </span>
+          <span className="block text-[10px] text-muted-foreground">
+            {f.annualComplete ? "per year" : "tuition/yr"}
+          </span>
+        </span>
+        <button
+          onClick={() => ctx.onSave(u)}
+          disabled={saved}
+          aria-label={saved ? `${u.name} saved` : `Save ${u.name}`}
+          className="inline-flex items-center justify-center w-8 h-8 rounded-lg border border-border text-foreground hover:bg-secondary disabled:opacity-60"
+        >
+          {saved ? <Check className="w-3.5 h-3.5" /> : <Save className="w-3.5 h-3.5" />}
+        </button>
+      </div>
+      {/* Phones: the two answers under the name. */}
+      <div className="sm:hidden col-span-2 flex flex-wrap gap-x-3 gap-y-0.5 text-[11px] font-medium">
+        <span className={HEADLINE_TONE[entry.tone]}>{entry.text}</span>
+        <span className={HEADLINE_TONE[cost.tone]}>{cost.text}</span>
+      </div>
+    </div>
+  );
+}
+
+type ResultView = "cards" | "list";
+const VIEW_KEY = "evidapath.fmpView";
+
+/** Cards or list, remembered on this device. */
+function useResultView(): [ResultView, (v: ResultView) => void] {
+  const [view, setView] = useState<ResultView>("cards");
+  useEffect(() => {
+    try {
+      const v = localStorage.getItem(VIEW_KEY);
+      if (v === "list" || v === "cards") setView(v);
+    } catch {
+      /* storage unavailable */
+    }
+  }, []);
+  return [
+    view,
+    (v) => {
+      setView(v);
+      try {
+        localStorage.setItem(VIEW_KEY, v);
+      } catch {
+        /* storage unavailable */
+      }
+    },
+  ];
 }

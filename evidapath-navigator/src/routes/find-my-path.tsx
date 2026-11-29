@@ -7,6 +7,7 @@ import {
   cleanGrade,
   exactBand,
   gradeKindFor,
+  gradeLabel,
   isModestGrade,
   parseExact,
   studyLanguages,
@@ -677,25 +678,30 @@ function ResultsFilters({
   const [open, setOpen] = useState(false);
   const budget = Number(answers.budget);
   const summary = [
-    answers.region === "Open to anywhere" ? "Anywhere" : answers.region,
     answers.subject || "Any subject",
-    budget >= BUDGET_MAX ? "No limit" : `$${Math.round(budget / 1000)}k/yr`,
+    answers.gradeBand ? gradeLabel(answers.gradeBand) : "No grades yet",
+    budget >= BUDGET_MAX ? "No budget limit" : `$${Math.round(budget / 1000)}k/yr`,
+    answers.region === "Open to anywhere" ? "Anywhere" : answers.region,
   ].join(" · ");
   return (
     <div className="bg-card border border-border rounded-2xl shadow-xs">
+      {/* Folded to one line so the results start near the top; open to change answers. */}
       <button
         onClick={() => setOpen(!open)}
         aria-expanded={open}
-        className="sm:hidden w-full flex items-center justify-between gap-3 px-4 py-3 text-left"
+        className="w-full flex items-center justify-between gap-3 px-4 sm:px-5 py-3 text-left"
       >
-        <span className="text-sm font-semibold text-foreground truncate">{summary}</span>
-        <span className="text-xs font-semibold text-primary shrink-0">
+        <span className="min-w-0">
+          <span className="block text-[10px] uppercase tracking-wider font-semibold text-muted-foreground">
+            Your answers
+          </span>
+          <span className="block text-sm font-semibold text-foreground truncate">{summary}</span>
+        </span>
+        <span className="inline-flex items-center h-8 px-3 rounded-lg border border-border text-xs font-semibold text-primary shrink-0">
           {open ? "Done" : "Change"}
         </span>
       </button>
-      <div
-        className={`${open ? "block" : "hidden"} sm:block p-5 space-y-4 border-t border-border sm:border-0`}
-      >
+      <div className={`${open ? "block" : "hidden"} p-5 space-y-4 border-t border-border`}>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div className="space-y-2">
             <label className="text-xs font-semibold uppercase text-muted-foreground">Country</label>

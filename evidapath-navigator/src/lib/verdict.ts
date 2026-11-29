@@ -129,3 +129,60 @@ export const TONE_CLASS: Record<Tone, string> = {
   bad: "text-destructive bg-destructive/10 border-destructive/20",
   neutral: "text-muted-foreground bg-secondary border-border",
 };
+
+// ── Two answers per result: "Can I get in?" and "Can I afford it?" ───────────────
+// Short forms of the engine's own wording (no new facts), for cards and list rows.
+
+export interface Answer {
+  tone: Tone;
+  text: string;
+}
+
+/** Entry: whether the student's grades meet the published requirement, in a few words. */
+export function entryAnswer(a: DecisionAnalysis): Answer {
+  const g = a.academic;
+  const h = g.headline;
+  if (g.level === "strong")
+    return {
+      tone: "good",
+      text:
+        gradeMatch(g) === "safety"
+          ? h.replace(/^Your grades meet the published /, "Well above ")
+          : h.replace(/^Your grades meet the published /, "Meets "),
+    };
+  if (g.level === "edge") return { tone: "warn", text: "Borderline for the published grades" };
+  if (g.level === "gap") return { tone: "bad", text: h.replace(/^Below the published /, "Below ") };
+  if (!g.requirement) return { tone: "neutral", text: "Entry grades not in our data yet" };
+  if (g.aLevelTermsOnly) return { tone: "neutral", text: "Published in A-level terms only" };
+  if (/^Requirement published, but not as a grade/.test(h))
+    return { tone: "neutral", text: "Grades not directly comparable" };
+  return { tone: "neutral", text: h.split(" — ")[0]! };
+}
+
+/** Cost: how the yearly cost compares with the budget, using the engine's own fit and gap. */
+export function costAnswer(a: DecisionAnalysis, budgetUsd: number, noLimit: boolean): Answer {
+  const f = a.financial;
+  if (f.annualUsd == null) return { tone: "neutral", text: "Cost not published" };
+  const net = Math.max(0, f.annualUsd - f.guaranteedAnnualUsd);
+  if (noLimit)
+    return {
+      tone: "neutral",
+      text: `${money(net)} a year${f.annualComplete ? "" : " (tuition only)"}`,
+    };
+  if (f.fit === "unknown") return { tone: "warn", text: "Tuition fits; living cost not published" };
+  if (f.fit === "within") {
+    const room = budgetUsd - net;
+    const aid = f.guaranteedAnnualUsd > 0 ? ", after guaranteed aid" : "";
+    return {
+      tone: "good",
+      text:
+        (room < 1000 ? "Right at your budget" : `${money(room)} a year under your budget`) + aid,
+    };
+  }
+  const gapYr = f.gapDegreeUsd != null && f.years ? f.gapDegreeUsd / f.years : net - budgetUsd;
+  const near = gapYr <= Math.max(1000, budgetUsd * 0.05);
+  return {
+    tone: near ? "warn" : "bad",
+    text: `${f.annualComplete ? "" : "At least "}${money(gapYr)} a year over your budget`,
+  };
+}
