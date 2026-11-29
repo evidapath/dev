@@ -1,65 +1,168 @@
 {
-  "uni": "il-huji",
-  "slug": "ba-business-administration-and-liberal-arts",
-  "sources": {
-    "course": {
-      "url": "https://international.huji.ac.il/ba-degree",
-      "page": "d5f468c08f0f",
-      "title": "BA English Programs | Hebrew University",
-      "organization": "Hebrew University",
-      "quotes": [
-        "If you prefer to study in English, Hebrew University offers a 3-year international BA degree",
-        "choose 2 out of 3 fields of specialization – liberal arts, business, and English – and design the double-major degree",
-        "Immerse yourself in Jerusalem's captivating energy"
-      ]
-    },
-    "fees": {
-      "url": "https://overseas.huji.ac.il/welcome-to-the-hebrew-university-of-jerusalem/hebrew-university-students/money-matters/ba-degree-tuition/",
-      "page": "09a290847598",
-      "title": "BA Degree Tuition | Rothberg International School, Hebrew University",
-      "organization": "Hebrew University",
-      "quotes": [
-        "BA Degree Tuition 2025-26 2026-27",
-        "Business Administration & Liberal Arts Track US $120 US $15,500 US $7,330 US $770 US $23,720 Business Administration & English Track US $120 US $15,500 US $7,330 US $770 US $23,720 Liberal Arts & English Track US $120 US $15,500 US $7,330 US $770 US $23,720",
-        "RIS reserves the right to change fees at any time."
-      ]
-    }
+ "uni": "il-huji",
+ "slug": "ba-business-administration-and-liberal-arts",
+ "sources": {
+  "course": {
+   "url": "https://international.huji.ac.il/ba-degree",
+   "page": "d5f468c08f0f",
+   "title": "BA English Programs | Hebrew University",
+   "organization": "Hebrew University",
+   "quotes": [
+    "If you prefer to study in English, Hebrew University offers a 3-year international BA degree",
+    "choose 2 out of 3 fields of specialization – liberal arts, business, and English – and design the double-major degree",
+    "Immerse yourself in Jerusalem's captivating energy"
+   ]
   },
-  "program": {
-    "name": "Business Administration & Liberal Arts",
-    "degree_type": "BA (double major)",
-    "field": "Business",
-    "faculty": "",
-    "duration_years": 3,
-    "duration_source": "course",
-    "languages": [
-      "en"
-    ],
-    "entry_year": "",
-    "platform": "",
-    "source": "course",
-    "summary": "International BA, Business Administration & Liberal Arts track, Hebrew University of Jerusalem; a 3-year double-major degree taught in English.",
-    "application_requirements": []
+  "fees": {
+   "url": "https://overseas.huji.ac.il/welcome-to-the-hebrew-university-of-jerusalem/hebrew-university-students/money-matters/ba-degree-tuition/",
+   "page": "09a290847598",
+   "title": "BA Degree Tuition | Rothberg International School, Hebrew University",
+   "organization": "Hebrew University",
+   "quotes": [
+    "BA Degree Tuition 2025-26 2026-27",
+    "Business Administration & Liberal Arts Track US $120 US $15,500 US $7,330 US $770 US $23,720 Business Administration & English Track US $120 US $15,500 US $7,330 US $770 US $23,720 Liberal Arts & English Track US $120 US $15,500 US $7,330 US $770 US $23,720",
+    "RIS reserves the right to change fees at any time."
+   ]
   },
-  "costs": [
-    {
-      "residency": "international",
-      "currency": "USD",
-      "tuition_annual": 15500,
-      "academic_year": "2025-26 / 2026-27 (BA Degree Tuition page)",
-      "source": "fees",
-      "note": "Tuition US $15,500 a year; health insurance US $770; application fee US $120 (non-refundable). Fees may change.",
-      "living": {
-        "monthly": [],
-        "months": 12,
-        "yearly": [
-          7330
-        ],
-        "source": "fees",
-        "kind": "official_housing_only",
-        "note": "Housing US $7,330 a year (university figure; food and other costs not included)."
-      }
-    }
+  "b": {
+   "url": "https://overseas.huji.ac.il/academics/ba/",
+   "page": "5d7e0b38c7e1",
+   "title": "International Bachelor's Degree Program | Hebrew University Rothberg International School",
+   "organization": "The Hebrew University of Jerusalem",
+   "quotes": [
+    "Direct Admission : Applicants to this track must submit all application materials, including standardized test scores (SAT or ACT).",
+    "Students admitted through direct admission will complete their degree in 3 years.",
+    "Students admitted through the test-optional track will be offered conditional acceptance to the BA program and will need to complete an additional year of study in our first-year study abroad program , achieving an average of 80.",
+    "Students admitted via the test-optional track will complete their degree in 4 years."
+   ]
+  },
+  "a": {
+   "url": "https://overseas.huji.ac.il/admissions/apply-now/apply-now-ba/",
+   "page": "6381ba853dd2",
+   "title": "Online Application for BA Students | Hebrew University Rothberg International School",
+   "organization": "The Hebrew University of Jerusalem",
+   "quotes": [
+    "High school diploma/GED (for questions regarding acceptable high school matriculation exams please contact ronitla@savion.huji.ac.il ).",
+    "Official TOEFL scores of 80 or above on the internet-based test (RIS school code: 0206)."
+   ]
+  }
+ },
+ "program": {
+  "name": "Business Administration & Liberal Arts",
+  "degree_type": "BA (double major)",
+  "field": "Business",
+  "faculty": "",
+  "duration_years": 3,
+  "duration_source": "course",
+  "languages": [
+   "en"
   ],
-  "admissions": []
+  "entry_year": "",
+  "platform": "",
+  "source": "course",
+  "summary": "International BA, Business Administration & Liberal Arts track, Hebrew University of Jerusalem; a 3-year double-major degree taught in English.",
+  "application_requirements": []
+ },
+ "costs": [
+  {
+   "residency": "international",
+   "currency": "USD",
+   "tuition_annual": 15500,
+   "academic_year": "2025-26 / 2026-27 (BA Degree Tuition page)",
+   "source": "fees",
+   "note": "Tuition US $15,500 a year; health insurance US $770; application fee US $120 (non-refundable). Fees may change.",
+   "living": {
+    "monthly": [],
+    "months": 12,
+    "yearly": [
+     7330
+    ],
+    "source": "fees",
+    "kind": "official_housing_only",
+    "note": "Housing US $7,330 a year (university figure; food and other costs not included)."
+   }
+  }
+ ],
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": [
+    "b",
+    "a"
+   ],
+   "threshold": "Hebrew University publishes no minimum school grade: you need a high school diploma. Two tracks: direct admission with SAT or ACT scores (degree in 3 years), or test-optional with conditional acceptance and an extra first year in which you must average 80 (degree in 4 years).",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT",
+    "source": "a",
+    "min_score": "TOEFL iBT 80 or above.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": [
+    "b",
+    "a"
+   ],
+   "threshold": "Hebrew University publishes no minimum school grade: you need a high school diploma. Two tracks: direct admission with SAT or ACT scores (degree in 3 years), or test-optional with conditional acceptance and an extra first year in which you must average 80 (degree in 4 years).",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT",
+    "source": "a",
+    "min_score": "TOEFL iBT 80 or above.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": [
+    "b",
+    "a"
+   ],
+   "threshold": "Hebrew University publishes no minimum school grade: you need a high school diploma. Two tracks: direct admission with SAT or ACT scores (degree in 3 years), or test-optional with conditional acceptance and an extra first year in which you must average 80 (degree in 4 years).",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT",
+    "source": "a",
+    "min_score": "TOEFL iBT 80 or above.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": [
+    "b",
+    "a"
+   ],
+   "threshold": "Hebrew University publishes no minimum school grade: you need a high school diploma. Two tracks: direct admission with SAT or ACT scores (degree in 3 years), or test-optional with conditional acceptance and an extra first year in which you must average 80 (degree in 4 years).",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT",
+    "source": "a",
+    "min_score": "TOEFL iBT 80 or above.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": [
+    "b",
+    "a"
+   ],
+   "threshold": "Hebrew University publishes no minimum school grade: you need a high school diploma. Two tracks: direct admission with SAT or ACT scores (degree in 3 years), or test-optional with conditional acceptance and an extra first year in which you must average 80 (degree in 4 years).",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT",
+    "source": "a",
+    "min_score": "TOEFL iBT 80 or above.",
+    "notes": ""
+   }
+  }
+ ]
 }

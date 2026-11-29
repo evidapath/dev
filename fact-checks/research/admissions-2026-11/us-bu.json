@@ -1,0 +1,86 @@
+{
+ "uni": "us-bu",
+ "replace": true,
+ "sources": {
+  "b": {
+   "page": "42dc013822d9",
+   "title": "International Applicants | Boston University Admissions",
+   "organization": "Boston University",
+   "quotes": [
+    "Boston University is test optional for first-year applicants applying for admission through fall 2028 and spring 2029.",
+    "For students who are enrolled in examination-based curricula (IB, GCE, CBSE/ISC, for example), predicted results are also required.",
+    "If your first language is not English, you must take the Test of English as a Foreign Language Internet Based Test (TOEFL iBT) , International English Language Testing System (IELTS), or the Duolingo English Test (DET).",
+    "A total/overall score of 7 or higher will satisfy BU’s English Language proficiency requirement for all programs.",
+    "For the new TOEFL iBT score reports beginning January 21, 2026, students who are most competitive for admission will have a total/overall score of 5.0 or higher.",
+    "Applicants to the College of Engineering are required to have a year of calculus."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "b",
+   "threshold": "BU publishes no minimum grades: review is holistic, and BU is test optional for first-year applicants through fall 2028 and spring 2029. Students in exam-based curricula (IB, GCE, CBSE/ISC) must also send predicted results. Engineering applicants need a year of calculus.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS / Duolingo (if English isn't your first language)",
+    "source": "b",
+    "min_score": "IELTS 7 satisfies the requirement for all programmes; TOEFL iBT 5.0 or higher is most competitive (new scores from January 21, 2026).",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "b",
+   "threshold": "BU publishes no minimum grades: review is holistic, and BU is test optional for first-year applicants through fall 2028 and spring 2029. Students in exam-based curricula (IB, GCE, CBSE/ISC) must also send predicted results. Engineering applicants need a year of calculus.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS / Duolingo (if English isn't your first language)",
+    "source": "b",
+    "min_score": "IELTS 7 satisfies the requirement for all programmes; TOEFL iBT 5.0 or higher is most competitive (new scores from January 21, 2026).",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "b",
+   "threshold": "BU publishes no minimum grades: review is holistic, and BU is test optional for first-year applicants through fall 2028 and spring 2029. Students in exam-based curricula (IB, GCE, CBSE/ISC) must also send predicted results. Engineering applicants need a year of calculus.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS / Duolingo (if English isn't your first language)",
+    "source": "b",
+    "min_score": "IELTS 7 satisfies the requirement for all programmes; TOEFL iBT 5.0 or higher is most competitive (new scores from January 21, 2026).",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "b",
+   "threshold": "BU publishes no minimum grades: review is holistic, and BU is test optional for first-year applicants through fall 2028 and spring 2029. Students in exam-based curricula (IB, GCE, CBSE/ISC) must also send predicted results. Engineering applicants need a year of calculus.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS / Duolingo (if English isn't your first language)",
+    "source": "b",
+    "min_score": "IELTS 7 satisfies the requirement for all programmes; TOEFL iBT 5.0 or higher is most competitive (new scores from January 21, 2026).",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "b",
+   "threshold": "BU publishes no minimum grades: review is holistic, and BU is test optional for first-year applicants through fall 2028 and spring 2029. Students in exam-based curricula (IB, GCE, CBSE/ISC) must also send predicted results. Engineering applicants need a year of calculus.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS / Duolingo (if English isn't your first language)",
+    "source": "b",
+    "min_score": "IELTS 7 satisfies the requirement for all programmes; TOEFL iBT 5.0 or higher is most competitive (new scores from January 21, 2026).",
+    "notes": ""
+   }
+  }
+ ]
+}

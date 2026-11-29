@@ -1,147 +1,256 @@
 {
-  "uni": "us-ucsc",
-  "slug": "b-s-environmental-sciences",
-  "sources": {
-    "course": {
-      "url": "https://catalog.ucsc.edu/en/current/general-catalog/academic-programs/bachelors-degrees",
-      "page": "696f445ae743",
-      "title": "Bachelor's Degrees | University of California Santa Cruz",
-      "organization": "University of California Santa Cruz",
-      "quotes": [
-        "University of California Santa Cruz - Bachelor's Degrees",
-        "Agroecology B.A.",
-        "Ancient Studies B.A.",
-        "Anthropology B.A.",
-        "Applied Linguistics and Multilingualism B.A.",
-        "Applied Mathematics B.S.",
-        "Applied Physics B.S.",
-        "Art & Design: Games + Playable Media B.A.",
-        "Art B.A.",
-        "Biochemistry and Molecular Biology B.S.",
-        "Biology B.A.",
-        "Biology B.S.",
-        "Biomolecular Engineering and Bioinformatics B.S.",
-        "Biotechnology B.A.",
-        "Business Management Economics B.A.",
-        "Chemistry B.A.",
-        "Chemistry B.S.",
-        "Cognitive Science B.S.",
-        "Community Studies B.A.",
-        "Computer Engineering B.S.",
-        "Computer Science B.A.",
-        "Computer Science B.S.",
-        "Computer Science: Computer Game Design B.S.",
-        "Creative Technologies B.A.",
-        "Critical Race and Ethnic Studies B.A.",
-        "Earth Sciences B.S.",
-        "Earth Sciences/Anthropology Combined Major B.A.",
-        "Ecology and Evolution B.S.",
-        "Economics B.A.",
-        "Economics/Mathematics Combined B.A.",
-        "Education, Democracy, and Justice B.A.",
-        "Electrical Engineering B.S.",
-        "Environmental Sciences B.S.",
-        "Environmental Studies B.A.",
-        "Environmental Studies/Biology Combined Major B.A.",
-        "Environmental Studies/Earth Sciences Combined Major B.A.",
-        "Environmental Studies/Economics Combined Major B.A.",
-        "Feminist Studies B.A.",
-        "Film and Digital Media B.A.",
-        "Global and Community Health B.A.",
-        "Global and Community Health B.S.",
-        "Global Economics B.A.",
-        "History B.A.",
-        "History of Art and Visual Culture B.A.",
-        "Jewish Studies B.A.",
-        "Language Studies B.A.",
-        "Latin American and Latino Studies B.A.",
-        "Latin American and Latino Studies/Education, Democracy, and Justice B.A.",
-        "Latin American and Latino Studies/Politics Combined B.A.",
-        "Latin American and Latino Studies/Sociology Combined B.A.",
-        "Legal Studies B.A.",
-        "Linguistics B.A.",
-        "Literature B.A.",
-        "Marine Biology B.S.",
-        "Mathematics B.A.",
-        "Mathematics B.S.",
-        "Mathematics Education B.A.",
-        "Mathematics Theory and Computation B.S.",
-        "Microbiology B.S.",
-        "Molecular, Cell, and Developmental Biology B.S.",
-        "Music B.A.",
-        "Music B.M.",
-        "Network and Digital Technology B.A.",
-        "Neuroscience B.S.",
-        "Philosophy B.A.",
-        "Physics (Astrophysics) B.S.",
-        "Physics B.S.",
-        "Plant Sciences B.S.",
-        "Politics B.A.",
-        "Psychology B.A.",
-        "Robotics Engineering B.S.",
-        "Science Education B.S.",
-        "Sociology B.A.",
-        "Spanish Studies B.A.",
-        "Technology and Information Management B.S.",
-        "Theater Arts B.A."
-      ]
-    },
-    "y": {
-      "url": "https://catalog.ucsc.edu/en/current/general-catalog/undergraduate-information/undergraduate-academic-program/planning-your-academic-program",
-      "page": "d202bb918c57",
-      "title": "Planning Your Academic Program | University of California Santa Cruz",
-      "organization": "University of California Santa Cruz",
-      "quotes": [
-        "Students who enter as frosh are expected to graduate in four years."
-      ]
-    },
-    "coa": {
-      "url": "https://financialaid.ucsc.edu/managing-aid/budget-cost-to-attend/",
-      "page": "4f638e374cb6",
-      "title": "Cost to Attend UC Santa Cruz | Financial Aid",
-      "organization": "University of California Santa Cruz",
-      "quotes": [
-        "2026-27 Undergraduate Budgets for Entering Students (Fall, Winter, & Spring Terms ) Entering Students On-Campus Off-Campus Commuter Tuition and Fees 1 $17,439 $17,439 $17,439 Housing 2 $15,120 $15,614 $3,956 Food $6,837 $5,947 $4,834",
-        "Non-Resident Tuition $39,270 $39,270 $39,270 Total Non-California Resident Budget $87,807"
-      ]
-    }
+ "uni": "us-ucsc",
+ "slug": "b-s-environmental-sciences",
+ "sources": {
+  "course": {
+   "url": "https://catalog.ucsc.edu/en/current/general-catalog/academic-programs/bachelors-degrees",
+   "page": "696f445ae743",
+   "title": "Bachelor's Degrees | University of California Santa Cruz",
+   "organization": "University of California Santa Cruz",
+   "quotes": [
+    "University of California Santa Cruz - Bachelor's Degrees",
+    "Agroecology B.A.",
+    "Ancient Studies B.A.",
+    "Anthropology B.A.",
+    "Applied Linguistics and Multilingualism B.A.",
+    "Applied Mathematics B.S.",
+    "Applied Physics B.S.",
+    "Art & Design: Games + Playable Media B.A.",
+    "Art B.A.",
+    "Biochemistry and Molecular Biology B.S.",
+    "Biology B.A.",
+    "Biology B.S.",
+    "Biomolecular Engineering and Bioinformatics B.S.",
+    "Biotechnology B.A.",
+    "Business Management Economics B.A.",
+    "Chemistry B.A.",
+    "Chemistry B.S.",
+    "Cognitive Science B.S.",
+    "Community Studies B.A.",
+    "Computer Engineering B.S.",
+    "Computer Science B.A.",
+    "Computer Science B.S.",
+    "Computer Science: Computer Game Design B.S.",
+    "Creative Technologies B.A.",
+    "Critical Race and Ethnic Studies B.A.",
+    "Earth Sciences B.S.",
+    "Earth Sciences/Anthropology Combined Major B.A.",
+    "Ecology and Evolution B.S.",
+    "Economics B.A.",
+    "Economics/Mathematics Combined B.A.",
+    "Education, Democracy, and Justice B.A.",
+    "Electrical Engineering B.S.",
+    "Environmental Sciences B.S.",
+    "Environmental Studies B.A.",
+    "Environmental Studies/Biology Combined Major B.A.",
+    "Environmental Studies/Earth Sciences Combined Major B.A.",
+    "Environmental Studies/Economics Combined Major B.A.",
+    "Feminist Studies B.A.",
+    "Film and Digital Media B.A.",
+    "Global and Community Health B.A.",
+    "Global and Community Health B.S.",
+    "Global Economics B.A.",
+    "History B.A.",
+    "History of Art and Visual Culture B.A.",
+    "Jewish Studies B.A.",
+    "Language Studies B.A.",
+    "Latin American and Latino Studies B.A.",
+    "Latin American and Latino Studies/Education, Democracy, and Justice B.A.",
+    "Latin American and Latino Studies/Politics Combined B.A.",
+    "Latin American and Latino Studies/Sociology Combined B.A.",
+    "Legal Studies B.A.",
+    "Linguistics B.A.",
+    "Literature B.A.",
+    "Marine Biology B.S.",
+    "Mathematics B.A.",
+    "Mathematics B.S.",
+    "Mathematics Education B.A.",
+    "Mathematics Theory and Computation B.S.",
+    "Microbiology B.S.",
+    "Molecular, Cell, and Developmental Biology B.S.",
+    "Music B.A.",
+    "Music B.M.",
+    "Network and Digital Technology B.A.",
+    "Neuroscience B.S.",
+    "Philosophy B.A.",
+    "Physics (Astrophysics) B.S.",
+    "Physics B.S.",
+    "Plant Sciences B.S.",
+    "Politics B.A.",
+    "Psychology B.A.",
+    "Robotics Engineering B.S.",
+    "Science Education B.S.",
+    "Sociology B.A.",
+    "Spanish Studies B.A.",
+    "Technology and Information Management B.S.",
+    "Theater Arts B.A."
+   ]
   },
-  "program": {
-    "name": "Environmental Sciences",
-    "degree_type": "B.S.",
-    "field": "Environmental Science",
-    "faculty": "",
-    "duration_years": 4,
-    "duration_source": "y",
-    "languages": [
-      "en"
-    ],
-    "entry_year": "2026-27",
-    "platform": "",
-    "source": "course",
-    "summary": "Environmental Sciences, University of California Santa Cruz; students entering as first-years are expected to graduate in four years.",
-    "application_requirements": []
+  "y": {
+   "url": "https://catalog.ucsc.edu/en/current/general-catalog/undergraduate-information/undergraduate-academic-program/planning-your-academic-program",
+   "page": "d202bb918c57",
+   "title": "Planning Your Academic Program | University of California Santa Cruz",
+   "organization": "University of California Santa Cruz",
+   "quotes": [
+    "Students who enter as frosh are expected to graduate in four years."
+   ]
   },
-  "costs": [
-    {
-      "residency": "nonresident",
-      "currency": "USD",
-      "tuition_formula": "4*(17439+39270)/4",
-      "academic_year": "2026-27",
-      "source": "coa",
-      "note": "Entering students 2026-27: tuition and fees $17,439 + non-resident tuition $39,270 = $56,709 a year (our calculation); estimates, may not be final.",
-      "living": {
-        "monthly": [],
-        "months": 12,
-        "yearly": [
-          15120,
-          6837
-        ],
-        "source": "coa",
-        "kind": "genuine_cost_of_living_estimate",
-        "note": "On-campus 2026-27: housing $15,120 + food $6,837 = $21,957 (our calculation)."
-      }
-    }
+  "coa": {
+   "url": "https://financialaid.ucsc.edu/managing-aid/budget-cost-to-attend/",
+   "page": "4f638e374cb6",
+   "title": "Cost to Attend UC Santa Cruz | Financial Aid",
+   "organization": "University of California Santa Cruz",
+   "quotes": [
+    "2026-27 Undergraduate Budgets for Entering Students (Fall, Winter, & Spring Terms ) Entering Students On-Campus Off-Campus Commuter Tuition and Fees 1 $17,439 $17,439 $17,439 Housing 2 $15,120 $15,614 $3,956 Food $6,837 $5,947 $4,834",
+    "Non-Resident Tuition $39,270 $39,270 $39,270 Total Non-California Resident Budget $87,807"
+   ]
+  },
+  "uc_gpa": {
+   "url": "https://admission.universityofcalifornia.edu/admission-requirements/first-year-requirements/gpa-requirement.html",
+   "page": "cc0f8bd48e02",
+   "title": "GPA requirement | UC Admissions",
+   "organization": "University of California",
+   "quotes": [
+    "California applicants must earn at least a 3.0 GPA and nonresidents must earn a minimum 3.4 GPA in all A-G or college-preparatory courses to meet this requirement.",
+    "Convert the letter grades earned in all A-G courses completed between summer after 9th grade through summer after 11th grade to grade points"
+   ]
+  },
+  "uc_intl": {
+   "url": "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/applying-for-admission/index.html",
+   "page": "c5d56fbcf052",
+   "title": "Applying for admission: international applicants | UC Admissions",
+   "organization": "University of California",
+   "quotes": [
+    "Record all courses and marks/grades earned exactly as reported by the international school — whether as numbers, letters, percentages or words."
+   ]
+  },
+  "uc_eng": {
+   "url": "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/english-language-proficiency-toefl-ielts.html",
+   "page": "813d1057ae0f",
+   "title": "English language proficiency (TOEFL/IELTS) | UC Admissions",
+   "organization": "University of California",
+   "quotes": [
+    "Score 6.5 or higher on the International English Language Testing System (IELTS)*",
+    "Effective January 2026 a minimum score of 4.5 or better.",
+    "Duolingo English Test (DET): Minimum score of 115",
+    "A UC campus may require a score higher than the minimum for admission selection."
+   ]
+  }
+ },
+ "program": {
+  "name": "Environmental Sciences",
+  "degree_type": "B.S.",
+  "field": "Environmental Science",
+  "faculty": "",
+  "duration_years": 4,
+  "duration_source": "y",
+  "languages": [
+   "en"
   ],
-  "admissions": []
+  "entry_year": "2026-27",
+  "platform": "",
+  "source": "course",
+  "summary": "Environmental Sciences, University of California Santa Cruz; students entering as first-years are expected to graduate in four years.",
+  "application_requirements": []
+ },
+ "costs": [
+  {
+   "residency": "nonresident",
+   "currency": "USD",
+   "tuition_formula": "4*(17439+39270)/4",
+   "academic_year": "2026-27",
+   "source": "coa",
+   "note": "Entering students 2026-27: tuition and fees $17,439 + non-resident tuition $39,270 = $56,709 a year (our calculation); estimates, may not be final.",
+   "living": {
+    "monthly": [],
+    "months": 12,
+    "yearly": [
+     15120,
+     6837
+    ],
+    "source": "coa",
+    "kind": "genuine_cost_of_living_estimate",
+    "note": "On-campus 2026-27: housing $15,120 + food $6,837 = $21,957 (our calculation)."
+   }
+  }
+ ],
+ "admissions": [
+  {
+   "curriculum": "us-hs",
+   "source": "uc_gpa",
+   "threshold": "Minimum 3.4 GPA for nonresidents in all A-G (college-preparatory) courses, from the summer after 9th grade through the summer after 11th grade, as UC calculates it. Meeting it doesn't guarantee admission at UC Santa Cruz.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo",
+    "source": "uc_eng",
+    "min_score": "IELTS 6.5; TOEFL iBT 4.5 (score required from January 2026); Duolingo 115. A campus may ask for more.",
+    "notes": "UC system minimums."
+   }
+  },
+  {
+   "curriculum": "ib",
+   "source": [
+    "uc_gpa",
+    "uc_intl"
+   ],
+   "threshold": "UC requires nonresidents (international students included) to have a minimum 3.4 GPA in college-preparatory courses, as UC calculates it. Outside the US, report your marks exactly as your school records them; UC evaluates them, so don't convert them yourself. UC Santa Cruz publishes no IB, A-level or percentage cut-off.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo",
+    "source": "uc_eng",
+    "min_score": "IELTS 6.5; TOEFL iBT 4.5 (score required from January 2026); Duolingo 115. A campus may ask for more.",
+    "notes": "UC system minimums."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": [
+    "uc_gpa",
+    "uc_intl"
+   ],
+   "threshold": "UC requires nonresidents (international students included) to have a minimum 3.4 GPA in college-preparatory courses, as UC calculates it. Outside the US, report your marks exactly as your school records them; UC evaluates them, so don't convert them yourself. UC Santa Cruz publishes no IB, A-level or percentage cut-off.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo",
+    "source": "uc_eng",
+    "min_score": "IELTS 6.5; TOEFL iBT 4.5 (score required from January 2026); Duolingo 115. A campus may ask for more.",
+    "notes": "UC system minimums."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": [
+    "uc_gpa",
+    "uc_intl"
+   ],
+   "threshold": "UC requires nonresidents (international students included) to have a minimum 3.4 GPA in college-preparatory courses, as UC calculates it. Outside the US, report your marks exactly as your school records them; UC evaluates them, so don't convert them yourself. UC Santa Cruz publishes no IB, A-level or percentage cut-off.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo",
+    "source": "uc_eng",
+    "min_score": "IELTS 6.5; TOEFL iBT 4.5 (score required from January 2026); Duolingo 115. A campus may ask for more.",
+    "notes": "UC system minimums."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": [
+    "uc_gpa",
+    "uc_intl"
+   ],
+   "threshold": "UC requires nonresidents (international students included) to have a minimum 3.4 GPA in college-preparatory courses, as UC calculates it. Outside the US, report your marks exactly as your school records them; UC evaluates them, so don't convert them yourself. UC Santa Cruz publishes no IB, A-level or percentage cut-off.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo",
+    "source": "uc_eng",
+    "min_score": "IELTS 6.5; TOEFL iBT 4.5 (score required from January 2026); Duolingo 115. A campus may ask for more.",
+    "notes": "UC system minimums."
+   }
+  }
+ ]
 }

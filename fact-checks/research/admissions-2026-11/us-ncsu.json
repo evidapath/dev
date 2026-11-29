@@ -1,0 +1,86 @@
+{
+ "uni": "us-ncsu",
+ "replace": true,
+ "sources": {
+  "n": {
+   "page": "d7bd79927cd4",
+   "title": "International First-Year Applicants | NC State Undergraduate Admissions",
+   "organization": "North Carolina State University",
+   "quotes": [
+    "Official high school transcripts Proof of English Proficiency Proof of Financial Ability (for F-1 or J-1 students) Optional SAT, ACT or CLT scores",
+    "We look for strong grades and competitive courses beginning your first year of high school.",
+    "Schools offer a variety of curricula so we do not require specific courses.",
+    "If offered, we recommend taking AP, IB, and A or AS-level courses.",
+    "Pearson Test of English (PTE) Scores required for full undergraduate admission: PTE 58",
+    "If you meet the competitive academic requirements for undergraduate admission but do not meet the minimum English proficiency requirements, you may be considered for conditional admission through the NC State Intensive English Program ."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "n",
+   "threshold": "NC State publishes no minimum grades for international applicants: it looks for strong grades and competitive courses from the first year of high school, and recommends AP, IB, A or AS-level courses where offered. SAT, ACT or CLT scores are optional for international applicants.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS Academic / PTE / Duolingo",
+    "source": "n",
+    "min_score": "PTE 58 for full admission (other tests' minimums are on NC State's page). Below the minimum, conditional admission through the Intensive English Program may be possible.",
+    "notes": "Not required for nationals of listed English-speaking countries."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "n",
+   "threshold": "NC State publishes no minimum grades for international applicants: it looks for strong grades and competitive courses from the first year of high school, and recommends AP, IB, A or AS-level courses where offered. SAT, ACT or CLT scores are optional for international applicants.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS Academic / PTE / Duolingo",
+    "source": "n",
+    "min_score": "PTE 58 for full admission (other tests' minimums are on NC State's page). Below the minimum, conditional admission through the Intensive English Program may be possible.",
+    "notes": "Not required for nationals of listed English-speaking countries."
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "n",
+   "threshold": "NC State publishes no minimum grades for international applicants: it looks for strong grades and competitive courses from the first year of high school, and recommends AP, IB, A or AS-level courses where offered. SAT, ACT or CLT scores are optional for international applicants.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS Academic / PTE / Duolingo",
+    "source": "n",
+    "min_score": "PTE 58 for full admission (other tests' minimums are on NC State's page). Below the minimum, conditional admission through the Intensive English Program may be possible.",
+    "notes": "Not required for nationals of listed English-speaking countries."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "n",
+   "threshold": "NC State publishes no minimum grades for international applicants: it looks for strong grades and competitive courses from the first year of high school, and recommends AP, IB, A or AS-level courses where offered. SAT, ACT or CLT scores are optional for international applicants.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS Academic / PTE / Duolingo",
+    "source": "n",
+    "min_score": "PTE 58 for full admission (other tests' minimums are on NC State's page). Below the minimum, conditional admission through the Intensive English Program may be possible.",
+    "notes": "Not required for nationals of listed English-speaking countries."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "n",
+   "threshold": "NC State publishes no minimum grades for international applicants: it looks for strong grades and competitive courses from the first year of high school, and recommends AP, IB, A or AS-level courses where offered. SAT, ACT or CLT scores are optional for international applicants.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS Academic / PTE / Duolingo",
+    "source": "n",
+    "min_score": "PTE 58 for full admission (other tests' minimums are on NC State's page). Below the minimum, conditional admission through the Intensive English Program may be possible.",
+    "notes": "Not required for nationals of listed English-speaking countries."
+   }
+  }
+ ]
+}

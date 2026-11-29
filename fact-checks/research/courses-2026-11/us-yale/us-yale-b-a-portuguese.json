@@ -1,41 +1,169 @@
 {
-  "uni": "us-yale",
-  "slug": "b-a-portuguese",
-  "sources": {
-    "course": {
-      "url": "https://catalog.yale.edu/ycps/majors-in-yale-college/",
-      "page": "4499ee1af2d3",
-      "title": "Majors in Yale College < Yale University",
-      "organization": "Yale University",
-      "quotes": [
-        "Yale College Programs of Study 2026–2027",
-        "Majors in Yale College",
-        "Portuguese (B.A.)"
-      ]
+ "uni": "us-yale",
+ "slug": "b-a-portuguese",
+ "sources": {
+  "course": {
+   "url": "https://catalog.yale.edu/ycps/majors-in-yale-college/",
+   "page": "4499ee1af2d3",
+   "title": "Majors in Yale College < Yale University",
+   "organization": "Yale University",
+   "quotes": [
+    "Yale College Programs of Study 2026–2027",
+    "Majors in Yale College",
+    "Portuguese (B.A.)"
+   ]
+  },
+  "t": {
+   "url": "https://admissions.yale.edu/standardized-testing",
+   "page": "abaad9c33cfb",
+   "title": "Standardized Testing | Yale Admissions",
+   "organization": "Yale University",
+   "quotes": [
+    "All first-year and transfer applicants must include scores from the ACT or SAT.",
+    "Applicants may submit predicted IB scores, if available, but these are not required.",
+    "If you are a non-native English speaker without two or more years of enrollment in an English-medium school, you are required to submit scores from an English proficiency test, in addition to fulfilling Yale’s standardized testing requirement with ACT or SAT scores.",
+    "Yale’s most competitive applicants have IELTS scores of 7 or higher.",
+    "Yale’s most competitive applicants have DET scores of at least 120."
+   ]
+  },
+  "i": {
+   "url": "https://admissions.yale.edu/international",
+   "page": "9a49ae446373",
+   "title": "International Students | Yale Admissions",
+   "organization": "Yale University",
+   "quotes": [
+    "Scores from other exams, including international leaving exams or English proficiency exams will not fulfill Yale’s testing requirement."
+   ]
+  }
+ },
+ "program": {
+  "name": "Portuguese",
+  "degree_type": "B.A.",
+  "field": "Portuguese",
+  "faculty": "Yale College",
+  "duration_years": 4,
+  "languages": [
+   "en"
+  ],
+  "entry_year": "2026-27",
+  "platform": "",
+  "source": "course",
+  "summary": "Portuguese (B.A.), Yale College; same college fees as the university's other majors.",
+  "application_requirements": []
+ },
+ "college": {
+  "from": "program-us-yale-bs-computer-science",
+  "quote": "Majors in Yale College",
+  "copy": [
+   "costs"
+  ]
+ },
+ "costs": [],
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": [
+    "t",
+    "i"
+   ],
+   "threshold": "Yale publishes no minimum grades: review is holistic. Every first-year applicant must send SAT or ACT scores; international leaving exams (IB, A-levels, national exams) don't replace them. Predicted IB scores may be sent but aren't required.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
     }
+   ],
+   "english": {
+    "test_name": "English proficiency test (if not 2+ years in an English-medium school)",
+    "source": "t",
+    "min_score": "No minimum published. Yale's most competitive applicants have IELTS 7 or higher, or Duolingo 120 or higher.",
+    "notes": "Required for non-native speakers without two or more years in an English-medium school."
+   }
   },
-  "program": {
-    "name": "Portuguese",
-    "degree_type": "B.A.",
-    "field": "Portuguese",
-    "faculty": "Yale College",
-    "duration_years": 4,
-    "languages": [
-      "en"
-    ],
-    "entry_year": "2026-27",
-    "platform": "",
-    "source": "course",
-    "summary": "Portuguese (B.A.), Yale College; same college fees as the university's other majors.",
-    "application_requirements": []
+  {
+   "curriculum": "a-level",
+   "source": [
+    "t",
+    "i"
+   ],
+   "threshold": "Yale publishes no minimum grades: review is holistic. Every first-year applicant must send SAT or ACT scores; international leaving exams (IB, A-levels, national exams) don't replace them. Predicted IB scores may be sent but aren't required.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "English proficiency test (if not 2+ years in an English-medium school)",
+    "source": "t",
+    "min_score": "No minimum published. Yale's most competitive applicants have IELTS 7 or higher, or Duolingo 120 or higher.",
+    "notes": "Required for non-native speakers without two or more years in an English-medium school."
+   }
   },
-  "college": {
-    "from": "program-us-yale-bs-computer-science",
-    "quote": "Majors in Yale College",
-    "copy": [
-      "costs"
-    ]
+  {
+   "curriculum": "us-hs",
+   "source": [
+    "t",
+    "i"
+   ],
+   "threshold": "Yale publishes no minimum grades: review is holistic. Every first-year applicant must send SAT or ACT scores; international leaving exams (IB, A-levels, national exams) don't replace them. Predicted IB scores may be sent but aren't required.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "English proficiency test (if not 2+ years in an English-medium school)",
+    "source": "t",
+    "min_score": "No minimum published. Yale's most competitive applicants have IELTS 7 or higher, or Duolingo 120 or higher.",
+    "notes": "Required for non-native speakers without two or more years in an English-medium school."
+   }
   },
-  "costs": [],
-  "admissions": []
+  {
+   "curriculum": "cbse",
+   "source": [
+    "t",
+    "i"
+   ],
+   "threshold": "Yale publishes no minimum grades: review is holistic. Every first-year applicant must send SAT or ACT scores; international leaving exams (IB, A-levels, national exams) don't replace them. Predicted IB scores may be sent but aren't required.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "English proficiency test (if not 2+ years in an English-medium school)",
+    "source": "t",
+    "min_score": "No minimum published. Yale's most competitive applicants have IELTS 7 or higher, or Duolingo 120 or higher.",
+    "notes": "Required for non-native speakers without two or more years in an English-medium school."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": [
+    "t",
+    "i"
+   ],
+   "threshold": "Yale publishes no minimum grades: review is holistic. Every first-year applicant must send SAT or ACT scores; international leaving exams (IB, A-levels, national exams) don't replace them. Predicted IB scores may be sent but aren't required.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "English proficiency test (if not 2+ years in an English-medium school)",
+    "source": "t",
+    "min_score": "No minimum published. Yale's most competitive applicants have IELTS 7 or higher, or Duolingo 120 or higher.",
+    "notes": "Required for non-native speakers without two or more years in an English-medium school."
+   }
+  }
+ ]
 }

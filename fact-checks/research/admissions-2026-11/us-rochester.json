@@ -1,0 +1,92 @@
+{
+ "uni": "us-rochester",
+ "replace": true,
+ "sources": {
+  "t": {
+   "page": "0e82ecae500d",
+   "title": "Testing Policies | University of Rochester Undergraduate Admissions",
+   "organization": "University of Rochester",
+   "quotes": [
+    "At the University of Rochester test optional truly does mean test optional – for all applications through all phases of the application process.",
+    "We encourage you to choose which standardized tests (including, but not limited to, SAT, ACT, AP, IB, A-level exams) to include for admission, or elect to omit test scores altogether if you believe that other elements of your application represent you better.",
+    "At the University of Rochester, admission and scholarship consideration for Arts, Sciences & Engineering are based on a holistic review process that includes many academic and non-academic indicators."
+   ]
+  },
+  "i": {
+   "page": "f6ff8c79293f",
+   "title": "International Students | University of Rochester Undergraduate Admissions",
+   "organization": "University of Rochester",
+   "quotes": [
+    "Exam Recommended score Duolingo English Test 130 IELTS 7.5 TOEFL iBT (School Code: 2928) 100 (former scoring) | 5 (new scoring)",
+    "If your native language is not English and you are attending secondary or higher education institutions in a non-native English speaking country, you must take one of the following English language exams: Duolingo English Test (DET) IELTS TOEFL"
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "t",
+   "threshold": "Rochester publishes no minimum grades: review is holistic. It is test optional: you choose which tests to send (SAT, ACT, AP, IB, A-level exams) or send none.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Duolingo / IELTS / TOEFL iBT",
+    "source": "i",
+    "min_score": "Recommended: Duolingo 130; IELTS 7.5; TOEFL iBT 5 (new scoring) or 100 (former scoring).",
+    "notes": "Required if English isn't your native language and you study in a non-English-speaking country."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "t",
+   "threshold": "Rochester publishes no minimum grades: review is holistic. It is test optional: you choose which tests to send (SAT, ACT, AP, IB, A-level exams) or send none.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Duolingo / IELTS / TOEFL iBT",
+    "source": "i",
+    "min_score": "Recommended: Duolingo 130; IELTS 7.5; TOEFL iBT 5 (new scoring) or 100 (former scoring).",
+    "notes": "Required if English isn't your native language and you study in a non-English-speaking country."
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "t",
+   "threshold": "Rochester publishes no minimum grades: review is holistic. It is test optional: you choose which tests to send (SAT, ACT, AP, IB, A-level exams) or send none.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Duolingo / IELTS / TOEFL iBT",
+    "source": "i",
+    "min_score": "Recommended: Duolingo 130; IELTS 7.5; TOEFL iBT 5 (new scoring) or 100 (former scoring).",
+    "notes": "Required if English isn't your native language and you study in a non-English-speaking country."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "t",
+   "threshold": "Rochester publishes no minimum grades: review is holistic. It is test optional: you choose which tests to send (SAT, ACT, AP, IB, A-level exams) or send none.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Duolingo / IELTS / TOEFL iBT",
+    "source": "i",
+    "min_score": "Recommended: Duolingo 130; IELTS 7.5; TOEFL iBT 5 (new scoring) or 100 (former scoring).",
+    "notes": "Required if English isn't your native language and you study in a non-English-speaking country."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "t",
+   "threshold": "Rochester publishes no minimum grades: review is holistic. It is test optional: you choose which tests to send (SAT, ACT, AP, IB, A-level exams) or send none.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Duolingo / IELTS / TOEFL iBT",
+    "source": "i",
+    "min_score": "Recommended: Duolingo 130; IELTS 7.5; TOEFL iBT 5 (new scoring) or 100 (former scoring).",
+    "notes": "Required if English isn't your native language and you study in a non-English-speaking country."
+   }
+  }
+ ]
+}

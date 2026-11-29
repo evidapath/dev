@@ -1,0 +1,108 @@
+{
+ "uni": "il-huji",
+ "replace": true,
+ "sources": {
+  "b": {
+   "page": "5d7e0b38c7e1",
+   "title": "International Bachelor's Degree Program | Hebrew University Rothberg International School",
+   "organization": "The Hebrew University of Jerusalem",
+   "quotes": [
+    "Direct Admission : Applicants to this track must submit all application materials, including standardized test scores (SAT or ACT).",
+    "Students admitted through direct admission will complete their degree in 3 years.",
+    "Students admitted through the test-optional track will be offered conditional acceptance to the BA program and will need to complete an additional year of study in our first-year study abroad program , achieving an average of 80.",
+    "Students admitted via the test-optional track will complete their degree in 4 years."
+   ]
+  },
+  "a": {
+   "page": "6381ba853dd2",
+   "title": "Online Application for BA Students | Hebrew University Rothberg International School",
+   "organization": "The Hebrew University of Jerusalem",
+   "quotes": [
+    "High school diploma/GED (for questions regarding acceptable high school matriculation exams please contact ronitla@savion.huji.ac.il ).",
+    "Official TOEFL scores of 80 or above on the internet-based test (RIS school code: 0206)."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": [
+    "b",
+    "a"
+   ],
+   "threshold": "Hebrew University publishes no minimum school grade: you need a high school diploma. Two tracks: direct admission with SAT or ACT scores (degree in 3 years), or test-optional with conditional acceptance and an extra first year in which you must average 80 (degree in 4 years).",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT",
+    "source": "a",
+    "min_score": "TOEFL iBT 80 or above.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": [
+    "b",
+    "a"
+   ],
+   "threshold": "Hebrew University publishes no minimum school grade: you need a high school diploma. Two tracks: direct admission with SAT or ACT scores (degree in 3 years), or test-optional with conditional acceptance and an extra first year in which you must average 80 (degree in 4 years).",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT",
+    "source": "a",
+    "min_score": "TOEFL iBT 80 or above.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": [
+    "b",
+    "a"
+   ],
+   "threshold": "Hebrew University publishes no minimum school grade: you need a high school diploma. Two tracks: direct admission with SAT or ACT scores (degree in 3 years), or test-optional with conditional acceptance and an extra first year in which you must average 80 (degree in 4 years).",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT",
+    "source": "a",
+    "min_score": "TOEFL iBT 80 or above.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": [
+    "b",
+    "a"
+   ],
+   "threshold": "Hebrew University publishes no minimum school grade: you need a high school diploma. Two tracks: direct admission with SAT or ACT scores (degree in 3 years), or test-optional with conditional acceptance and an extra first year in which you must average 80 (degree in 4 years).",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT",
+    "source": "a",
+    "min_score": "TOEFL iBT 80 or above.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": [
+    "b",
+    "a"
+   ],
+   "threshold": "Hebrew University publishes no minimum school grade: you need a high school diploma. Two tracks: direct admission with SAT or ACT scores (degree in 3 years), or test-optional with conditional acceptance and an extra first year in which you must average 80 (degree in 4 years).",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT",
+    "source": "a",
+    "min_score": "TOEFL iBT 80 or above.",
+    "notes": ""
+   }
+  }
+ ]
+}

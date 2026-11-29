@@ -1,0 +1,86 @@
+{
+ "uni": "jp-nagoya",
+ "replace": true,
+ "sources": {
+  "n": {
+   "page": "51b72b8fb3a2",
+   "title": "FAQs | Nagoya University G30 Admissions",
+   "organization": "Nagoya University",
+   "quotes": [
+    "Submission of SAT or ACT scores is not mandatory.",
+    "For applicants to STEM programs, a SAT Math score above 700 can be a significant advantage.",
+    "We do not have a minimum score requirement for SAT/ACT, but you may want to refer to the admission statistics of the admitted students in the past.",
+    "An invitation to the interview will be sent out only to shortlisted applicants.",
+    "Applicants will solve problems from mathematics and program-related subjects (physics, biology, or/and chemistry).",
+    "Applicants who have received less than three years of education in a middle/ high school (secondary to upper secondary) in which English is the primary language of instruction must submit an English proficiency test score."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "n",
+   "threshold": "Nagoya publishes no minimum grade or SAT/ACT score. SAT/ACT isn't mandatory, though for STEM programmes a SAT Math score above 700 can be a significant advantage. Shortlisted applicants get a Zoom interview; science and engineering applicants also solve maths and science problems.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "English proficiency test",
+    "source": "n",
+    "min_score": "No minimum stated in these quotes.",
+    "notes": "Required if you had less than three years of English-medium secondary schooling."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "n",
+   "threshold": "Nagoya publishes no minimum grade or SAT/ACT score. SAT/ACT isn't mandatory, though for STEM programmes a SAT Math score above 700 can be a significant advantage. Shortlisted applicants get a Zoom interview; science and engineering applicants also solve maths and science problems.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "English proficiency test",
+    "source": "n",
+    "min_score": "No minimum stated in these quotes.",
+    "notes": "Required if you had less than three years of English-medium secondary schooling."
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "n",
+   "threshold": "Nagoya publishes no minimum grade or SAT/ACT score. SAT/ACT isn't mandatory, though for STEM programmes a SAT Math score above 700 can be a significant advantage. Shortlisted applicants get a Zoom interview; science and engineering applicants also solve maths and science problems.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "English proficiency test",
+    "source": "n",
+    "min_score": "No minimum stated in these quotes.",
+    "notes": "Required if you had less than three years of English-medium secondary schooling."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "n",
+   "threshold": "Nagoya publishes no minimum grade or SAT/ACT score. SAT/ACT isn't mandatory, though for STEM programmes a SAT Math score above 700 can be a significant advantage. Shortlisted applicants get a Zoom interview; science and engineering applicants also solve maths and science problems.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "English proficiency test",
+    "source": "n",
+    "min_score": "No minimum stated in these quotes.",
+    "notes": "Required if you had less than three years of English-medium secondary schooling."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "n",
+   "threshold": "Nagoya publishes no minimum grade or SAT/ACT score. SAT/ACT isn't mandatory, though for STEM programmes a SAT Math score above 700 can be a significant advantage. Shortlisted applicants get a Zoom interview; science and engineering applicants also solve maths and science problems.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "English proficiency test",
+    "source": "n",
+    "min_score": "No minimum stated in these quotes.",
+    "notes": "Required if you had less than three years of English-medium secondary schooling."
+   }
+  }
+ ]
+}

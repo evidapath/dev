@@ -1,0 +1,85 @@
+{
+ "uni": "us-notre-dame",
+ "replace": true,
+ "sources": {
+  "n": {
+   "page": "dc6a2ae9dce6",
+   "title": "Application Information: International Applicants | Notre Dame Admissions",
+   "organization": "University of Notre Dame",
+   "quotes": [
+    "Notre Dame is test-optional through the 2026-27, meaning you are not required to submit scores from ACT and/or SAT exams when you apply.",
+    "Notre Dame will reinstate a standardized testing requirement for undergraduate applicants, beginning with the 2027-2028 admissions cycle.",
+    "Predicted scores for the following curriculums are deemed acceptable in lieu of SAT/ACT results ONLY for students studying outside the US: International Baccalaureate Diploma Programme (IBDP), CGE Advanced Levels (3+ required), French Baccalaureate.",
+    "TOEFL iBT updated scoring system 5.5 average, no lower than 5.0 on each section IELTS 7.5 minimum composite score Duolingo 125 minimum overall score",
+    "English proficiency testing will be REQUIRED if either the applicant's primary first language is not English or the secondary education has not been primarily in English."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "n",
+   "threshold": "Notre Dame publishes no minimum grades. It is test-optional through 2026-27 and reinstates an SAT/ACT requirement from the 2027-2028 admissions cycle. Outside the US, predicted IB Diploma scores are accepted instead of SAT/ACT.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / PTE Academic",
+    "source": "n",
+    "min_score": "Strongly recommended: TOEFL iBT 5.5 average (no section below 5.0, updated scoring); IELTS 7.5; Duolingo 125.",
+    "notes": "Required if English isn't your first language or your schooling wasn't mainly in English."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "n",
+   "threshold": "Notre Dame publishes no minimum grades. It is test-optional through 2026-27 and reinstates an SAT/ACT requirement from the 2027-2028 admissions cycle. Outside the US, predicted A-Level results (at least three) are accepted instead of SAT/ACT.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / PTE Academic",
+    "source": "n",
+    "min_score": "Strongly recommended: TOEFL iBT 5.5 average (no section below 5.0, updated scoring); IELTS 7.5; Duolingo 125.",
+    "notes": "Required if English isn't your first language or your schooling wasn't mainly in English."
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "n",
+   "threshold": "Notre Dame publishes no minimum grades. It is test-optional through 2026-27 and reinstates an SAT/ACT requirement from the 2027-2028 admissions cycle.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / PTE Academic",
+    "source": "n",
+    "min_score": "Strongly recommended: TOEFL iBT 5.5 average (no section below 5.0, updated scoring); IELTS 7.5; Duolingo 125.",
+    "notes": "Required if English isn't your first language or your schooling wasn't mainly in English."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "n",
+   "threshold": "Notre Dame publishes no minimum grades. It is test-optional through 2026-27 and reinstates an SAT/ACT requirement from the 2027-2028 admissions cycle.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / PTE Academic",
+    "source": "n",
+    "min_score": "Strongly recommended: TOEFL iBT 5.5 average (no section below 5.0, updated scoring); IELTS 7.5; Duolingo 125.",
+    "notes": "Required if English isn't your first language or your schooling wasn't mainly in English."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "n",
+   "threshold": "Notre Dame publishes no minimum grades. It is test-optional through 2026-27 and reinstates an SAT/ACT requirement from the 2027-2028 admissions cycle.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / PTE Academic",
+    "source": "n",
+    "min_score": "Strongly recommended: TOEFL iBT 5.5 average (no section below 5.0, updated scoring); IELTS 7.5; Duolingo 125.",
+    "notes": "Required if English isn't your first language or your schooling wasn't mainly in English."
+   }
+  }
+ ]
+}

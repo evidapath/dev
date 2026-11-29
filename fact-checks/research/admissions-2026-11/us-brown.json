@@ -1,0 +1,141 @@
+{
+ "uni": "us-brown",
+ "replace": true,
+ "sources": {
+  "t": {
+   "page": "d5df393d8ccf",
+   "title": "Standardized Tests | Brown Admission",
+   "organization": "Brown University",
+   "quotes": [
+    "Brown University has returned to a policy requiring standardized test scores (either SAT or ACT scores) for first-year applicants beginning with the 2024-25 admission cycle.",
+    "There are no minimum scores required to be considered for admission"
+   ]
+  },
+  "c": {
+   "page": "cc35298fd24d",
+   "title": "Admission Criteria for International Applicants | Brown Admission",
+   "organization": "Brown University",
+   "quotes": [
+    "You should plan to sit for national and international examinations, such as the GCE A-levels, German Abitur, French Baccalauréat and International Baccalaureate and submit the predicted or actual scores for those examinations as part of your credentials for admission to Brown."
+   ]
+  },
+  "e": {
+   "page": "4a7b9e033cc0",
+   "title": "English Proficiency | Brown Admission",
+   "organization": "Brown University",
+   "quotes": [
+    "TOEFL internet-based exam taken January 2026 and later: minimum score of 5.5",
+    "IELTS: minimum score of 8.0",
+    "Duolingo Test of English: minimum score of 130",
+    "The following minimum scores are expected in most cases:"
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": [
+    "t",
+    "c"
+   ],
+   "threshold": "Brown publishes no minimum grades: review is holistic. SAT or ACT scores are required for first-year applicants (no minimum score). Sit your national or international exams (A-levels, IB, Abitur and similar) and send predicted or actual results.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS / Duolingo",
+    "source": "e",
+    "min_score": "Expected in most cases: TOEFL iBT 5.5 (tests from January 2026), IELTS 8.0, Duolingo 130.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": [
+    "t",
+    "c"
+   ],
+   "threshold": "Brown publishes no minimum grades: review is holistic. SAT or ACT scores are required for first-year applicants (no minimum score). Sit your national or international exams (A-levels, IB, Abitur and similar) and send predicted or actual results.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS / Duolingo",
+    "source": "e",
+    "min_score": "Expected in most cases: TOEFL iBT 5.5 (tests from January 2026), IELTS 8.0, Duolingo 130.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": [
+    "t",
+    "c"
+   ],
+   "threshold": "Brown publishes no minimum grades: review is holistic. SAT or ACT scores are required for first-year applicants (no minimum score). Sit your national or international exams (A-levels, IB, Abitur and similar) and send predicted or actual results.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS / Duolingo",
+    "source": "e",
+    "min_score": "Expected in most cases: TOEFL iBT 5.5 (tests from January 2026), IELTS 8.0, Duolingo 130.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": [
+    "t",
+    "c"
+   ],
+   "threshold": "Brown publishes no minimum grades: review is holistic. SAT or ACT scores are required for first-year applicants (no minimum score). Sit your national or international exams (A-levels, IB, Abitur and similar) and send predicted or actual results.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS / Duolingo",
+    "source": "e",
+    "min_score": "Expected in most cases: TOEFL iBT 5.5 (tests from January 2026), IELTS 8.0, Duolingo 130.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": [
+    "t",
+    "c"
+   ],
+   "threshold": "Brown publishes no minimum grades: review is holistic. SAT or ACT scores are required for first-year applicants (no minimum score). Sit your national or international exams (A-levels, IB, Abitur and similar) and send predicted or actual results.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS / Duolingo",
+    "source": "e",
+    "min_score": "Expected in most cases: TOEFL iBT 5.5 (tests from January 2026), IELTS 8.0, Duolingo 130.",
+    "notes": ""
+   }
+  }
+ ]
+}

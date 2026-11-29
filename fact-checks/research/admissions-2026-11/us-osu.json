@@ -1,0 +1,109 @@
+{
+ "uni": "us-osu",
+ "replace": true,
+ "sources": {
+  "o": {
+   "page": "a7b59c750603",
+   "title": "Apply step-by-step: international first-year students | The Ohio State University",
+   "organization": "The Ohio State University",
+   "quotes": [
+    "Yes, standardized test scores from ACT or SAT are required for first-year applicants to the Columbus campus.",
+    "Request that your high school or secondary school send transcripts / documents / official copies of examination certificates for coursework from the final four years (grades 9-12) to Ohio State.",
+    "IELTS / IELTS Indicator 6.5+ ACT English 21+ Duolingo 120+ SAT EBRW 550+",
+    "21, 2026) 4.0+"
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "o",
+   "threshold": "Ohio State publishes no minimum grades on its international first-year page. ACT or SAT scores are required for first-year applicants to the Columbus campus. Send transcripts or examination certificates for your final four years (grades 9-12).",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "ACT or SAT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / ACT English / SAT EBRW",
+    "source": "o",
+    "min_score": "TOEFL 4.0+ (new scale); IELTS 6.5+; Duolingo 120+; ACT English 21+; SAT EBRW 550+.",
+    "notes": "Other ways to qualify are listed on Ohio State's page."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "o",
+   "threshold": "Ohio State publishes no minimum grades on its international first-year page. ACT or SAT scores are required for first-year applicants to the Columbus campus. Send transcripts or examination certificates for your final four years (grades 9-12).",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "ACT or SAT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / ACT English / SAT EBRW",
+    "source": "o",
+    "min_score": "TOEFL 4.0+ (new scale); IELTS 6.5+; Duolingo 120+; ACT English 21+; SAT EBRW 550+.",
+    "notes": "Other ways to qualify are listed on Ohio State's page."
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "o",
+   "threshold": "Ohio State publishes no minimum grades on its international first-year page. ACT or SAT scores are required for first-year applicants to the Columbus campus. Send transcripts or examination certificates for your final four years (grades 9-12).",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "ACT or SAT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / ACT English / SAT EBRW",
+    "source": "o",
+    "min_score": "TOEFL 4.0+ (new scale); IELTS 6.5+; Duolingo 120+; ACT English 21+; SAT EBRW 550+.",
+    "notes": "Other ways to qualify are listed on Ohio State's page."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "o",
+   "threshold": "Ohio State publishes no minimum grades on its international first-year page. ACT or SAT scores are required for first-year applicants to the Columbus campus. Send transcripts or examination certificates for your final four years (grades 9-12).",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "ACT or SAT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / ACT English / SAT EBRW",
+    "source": "o",
+    "min_score": "TOEFL 4.0+ (new scale); IELTS 6.5+; Duolingo 120+; ACT English 21+; SAT EBRW 550+.",
+    "notes": "Other ways to qualify are listed on Ohio State's page."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "o",
+   "threshold": "Ohio State publishes no minimum grades on its international first-year page. ACT or SAT scores are required for first-year applicants to the Columbus campus. Send transcripts or examination certificates for your final four years (grades 9-12).",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "ACT or SAT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / ACT English / SAT EBRW",
+    "source": "o",
+    "min_score": "TOEFL 4.0+ (new scale); IELTS 6.5+; Duolingo 120+; ACT English 21+; SAT EBRW 550+.",
+    "notes": "Other ways to qualify are listed on Ohio State's page."
+   }
+  }
+ ]
+}

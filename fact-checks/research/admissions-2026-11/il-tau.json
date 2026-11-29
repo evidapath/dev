@@ -1,0 +1,87 @@
+{
+ "uni": "il-tau",
+ "replace": true,
+ "sources": {
+  "t": {
+   "page": "1d7a4657f235",
+   "title": "Admission Requirements | International BA in Liberal Arts, Tel Aviv University",
+   "organization": "Tel Aviv University",
+   "quotes": [
+    "Minimum 80 average on high school transcript* Two letters of recommendation One essay For 2027-28 admission, submission of SAT/ACT results is optional",
+    "Meeting the listed requirements does not guarantee admission to the Program.",
+    "Where the final high school transcript is equivalent to the Israeli Bagrut: IB Diploma (min.",
+    "24 points), Canada – Ontario or CEGEP, UK – A-Levels, France – Baccalauréat, Germany – Abitur",
+    "India – Board 10 and 12 with a minimum combined average of 75%",
+    "Where submission of a final high school transcript which is not equivalent to the Israeli Bagrut would require a score of minimum 1100 points on the SAT exam or a minimum of 21 points on the ACT exam or 450 points on the Psychometric test.",
+    "79/ or 4.5 in the new edition) or IELTS (minimum 6.5)."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "t",
+   "threshold": "IB Diploma with at least 24 points (no minimum average needed). Two letters of recommendation and one essay; SAT/ACT optional for 2027-28 admission. Meeting the requirements doesn't guarantee admission.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS",
+    "source": "t",
+    "min_score": "TOEFL 79 (or 4.5 in the new edition) or IELTS 6.5.",
+    "notes": "Required if your school didn't teach in English."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "t",
+   "threshold": "UK A-Levels count as equivalent to the Israeli Bagrut, so no minimum average is required. Two letters of recommendation and one essay; SAT/ACT optional for 2027-28 admission. Meeting the requirements doesn't guarantee admission.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS",
+    "source": "t",
+    "min_score": "TOEFL 79 (or 4.5 in the new edition) or IELTS 6.5.",
+    "notes": "Required if your school didn't teach in English."
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "t",
+   "threshold": "Minimum 80 average on your high school transcript. A diploma not equivalent to the Israeli Bagrut also needs SAT 1100 or ACT 21 (or Psychometric 450). Two letters of recommendation and one essay; SAT/ACT optional for 2027-28 admission. Meeting the requirements doesn't guarantee admission.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS",
+    "source": "t",
+    "min_score": "TOEFL 79 (or 4.5 in the new edition) or IELTS 6.5.",
+    "notes": "Required if your school didn't teach in English."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "t",
+   "threshold": "Indian Board 10 and 12 results with a minimum combined average of 75%. Two letters of recommendation and one essay; SAT/ACT optional for 2027-28 admission. Meeting the requirements doesn't guarantee admission.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS",
+    "source": "t",
+    "min_score": "TOEFL 79 (or 4.5 in the new edition) or IELTS 6.5.",
+    "notes": "Required if your school didn't teach in English."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "t",
+   "threshold": "Minimum 80 average, unless your diploma is listed as equivalent to the Israeli Bagrut (e.g. Abitur, French Baccalauréat, Matura); otherwise also SAT 1100 or ACT 21 (or Psychometric 450). Two letters of recommendation and one essay; SAT/ACT optional for 2027-28 admission. Meeting the requirements doesn't guarantee admission.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS",
+    "source": "t",
+    "min_score": "TOEFL 79 (or 4.5 in the new edition) or IELTS 6.5.",
+    "notes": "Required if your school didn't teach in English."
+   }
+  }
+ ]
+}

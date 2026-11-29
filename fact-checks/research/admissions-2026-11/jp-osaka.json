@@ -1,0 +1,54 @@
+{
+ "uni": "jp-osaka",
+ "replace": true,
+ "sources": {
+  "o": {
+   "page": "osaka-hus-2027",
+   "title": "Human Sciences International Undergraduate Degree Program, 2027 Application Guidelines (PDF)",
+   "organization": "The University of Osaka",
+   "quotes": [
+    "Given these expectations, we will be screening applicants not only on the basis of evidence of academic ability (GPA and exam scores etc.), but on their whole application.",
+    "Criteria 7: An applicant who has obtained the International Baccalaureate Diploma awarded by the International Baccalaureate Organization.",
+    "The eligibility requirements described below reflect the Ministry of Education, Culture, Sports, Science, and Technology’s (MEXT) minimum level of qualifications and criteria for submitting an application.",
+    "Including here, is an applicant who has completed a standard 12-year school education curriculum in a country outside Japan in less than 12 years as a result of being promoted up a grade ahead of his or her peers."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "o",
+   "threshold": "Osaka (Human Sciences international programme) publishes no minimum grade: it screens on evidence of academic ability (GPA, exam scores) and the whole application. Eligibility follows Japan's MEXT criteria (for example a full 12-year school education, or an IB Diploma).",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "a-level",
+   "source": "o",
+   "threshold": "Osaka (Human Sciences international programme) publishes no minimum grade: it screens on evidence of academic ability (GPA, exam scores) and the whole application. Eligibility follows Japan's MEXT criteria (for example a full 12-year school education, or an IB Diploma).",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "o",
+   "threshold": "Osaka (Human Sciences international programme) publishes no minimum grade: it screens on evidence of academic ability (GPA, exam scores) and the whole application. Eligibility follows Japan's MEXT criteria (for example a full 12-year school education, or an IB Diploma).",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "cbse",
+   "source": "o",
+   "threshold": "Osaka (Human Sciences international programme) publishes no minimum grade: it screens on evidence of academic ability (GPA, exam scores) and the whole application. Eligibility follows Japan's MEXT criteria (for example a full 12-year school education, or an IB Diploma).",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "international-other",
+   "source": "o",
+   "threshold": "Osaka (Human Sciences international programme) publishes no minimum grade: it screens on evidence of academic ability (GPA, exam scores) and the whole application. Eligibility follows Japan's MEXT criteria (for example a full 12-year school education, or an IB Diploma).",
+   "required_subjects": [],
+   "tests": []
+  }
+ ]
+}

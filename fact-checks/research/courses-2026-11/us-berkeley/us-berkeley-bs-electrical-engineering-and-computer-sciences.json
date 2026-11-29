@@ -1,77 +1,199 @@
 {
-  "uni": "us-berkeley",
-  "slug": "bs-electrical-engineering-and-computer-sciences",
-  "sources": {
-    "course": {
-      "url": "https://eecs.berkeley.edu/academics/undergraduate/eecs-bs/",
-      "page": "f46decf77b8d",
-      "title": "EECS Bachelor of Science - EECS at Berkeley",
-      "organization": "University of California, Berkeley",
-      "quotes": [
-        "First-years are admitted directly into the EECS major and spend all four years in the program."
-      ]
-    },
-    "coa": {
-      "url": "https://financialaid.berkeley.edu/how-aid-works/student-budgets-cost-of-attendance/",
-      "page": "1b27bebfa8c6",
-      "title": "Student Budgets (Cost of Attendance) - Financial Aid & Scholarships",
-      "organization": "University of California, Berkeley",
-      "quotes": [
-        "New out-of-state students pay an additional Nonresident Supplemental Tuition of $39,270.",
-        "New Students Starting in the 2026-27 Academic Year add Living Arrangement for 2026-27: Living in a Campus Residence Hall Living in an On-Campus Apartment Living in an Off-Campus Apartment Living with Relatives Tuition and Fees $18,214 $18,214 $18,214 $18,214 Housing $16,640 $20,500 n/a n/a Meal Plan $7,000 n/a n/a n/a Student Health Insurance Plan $5,066",
-        "Final approved 2026-27 tuition and fee levels may be higher or lower than the amounts presented."
-      ]
-    },
-    "intl": {
-      "url": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/requirements-for-international-students/",
-      "page": "f5a9f16ed599",
-      "title": "Requirements for International Students - Office of Undergraduate Admissions",
-      "organization": "University of California, Berkeley",
-      "quotes": [
-        "International students in the U.S. on a visa cannot be classified as California residents for tuition purposes.",
-        "Office of Undergraduate Admissions University of California, Berkeley 110 Sproul Hall #5800, Berkeley, CA 94720-5800"
-      ]
-    }
+ "uni": "us-berkeley",
+ "slug": "bs-electrical-engineering-and-computer-sciences",
+ "sources": {
+  "course": {
+   "url": "https://eecs.berkeley.edu/academics/undergraduate/eecs-bs/",
+   "page": "f46decf77b8d",
+   "title": "EECS Bachelor of Science - EECS at Berkeley",
+   "organization": "University of California, Berkeley",
+   "quotes": [
+    "First-years are admitted directly into the EECS major and spend all four years in the program."
+   ]
   },
-  "program": {
-    "name": "Electrical Engineering and Computer Sciences",
-    "degree_type": "B.S.",
-    "field": "Computer Science",
-    "faculty": "",
-    "duration_years": 4,
-    "duration_source": "course",
-    "languages": [
-      "en"
-    ],
-    "entry_year": "2026-27",
-    "platform": "",
-    "source": "course",
-    "summary": "EECS B.S., University of California, Berkeley; first-years are admitted directly into the major and spend all four years in it.",
-    "application_requirements": []
+  "coa": {
+   "url": "https://financialaid.berkeley.edu/how-aid-works/student-budgets-cost-of-attendance/",
+   "page": "1b27bebfa8c6",
+   "title": "Student Budgets (Cost of Attendance) - Financial Aid & Scholarships",
+   "organization": "University of California, Berkeley",
+   "quotes": [
+    "New out-of-state students pay an additional Nonresident Supplemental Tuition of $39,270.",
+    "New Students Starting in the 2026-27 Academic Year add Living Arrangement for 2026-27: Living in a Campus Residence Hall Living in an On-Campus Apartment Living in an Off-Campus Apartment Living with Relatives Tuition and Fees $18,214 $18,214 $18,214 $18,214 Housing $16,640 $20,500 n/a n/a Meal Plan $7,000 n/a n/a n/a Student Health Insurance Plan $5,066",
+    "Final approved 2026-27 tuition and fee levels may be higher or lower than the amounts presented."
+   ]
   },
-  "costs": [
-    {
-      "residency": "nonresident",
-      "currency": "USD",
-      "tuition_formula": "4*(18214+39270)/4",
-      "academic_year": "2026-27",
-      "source": [
-        "coa",
-        "intl"
-      ],
-      "note": "New students 2026-27: tuition and fees $18,214 plus Nonresident Supplemental Tuition $39,270 = $57,484 a year (our calculation); figures may not be final.",
-      "living": {
-        "monthly": [],
-        "months": 12,
-        "yearly": [
-          16640,
-          7000
-        ],
-        "source": "coa",
-        "kind": "genuine_cost_of_living_estimate",
-        "note": "Campus residence hall 2026-27: housing $16,640 + meal plan $7,000 = $23,640 (our calculation); health insurance ($5,066) not included."
-      }
-    }
+  "intl": {
+   "url": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/requirements-for-international-students/",
+   "page": "f5a9f16ed599",
+   "title": "Requirements for International Students - Office of Undergraduate Admissions",
+   "organization": "University of California, Berkeley",
+   "quotes": [
+    "International students in the U.S. on a visa cannot be classified as California residents for tuition purposes.",
+    "Office of Undergraduate Admissions University of California, Berkeley 110 Sproul Hall #5800, Berkeley, CA 94720-5800"
+   ]
+  },
+  "uc_gpa": {
+   "url": "https://admission.universityofcalifornia.edu/admission-requirements/first-year-requirements/gpa-requirement.html",
+   "page": "cc0f8bd48e02",
+   "title": "GPA requirement | UC Admissions",
+   "organization": "University of California",
+   "quotes": [
+    "California applicants must earn at least a 3.0 GPA and nonresidents must earn a minimum 3.4 GPA in all A-G or college-preparatory courses to meet this requirement.",
+    "Convert the letter grades earned in all A-G courses completed between summer after 9th grade through summer after 11th grade to grade points"
+   ]
+  },
+  "uc_intl": {
+   "url": "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/applying-for-admission/index.html",
+   "page": "c5d56fbcf052",
+   "title": "Applying for admission: international applicants | UC Admissions",
+   "organization": "University of California",
+   "quotes": [
+    "Record all courses and marks/grades earned exactly as reported by the international school — whether as numbers, letters, percentages or words."
+   ]
+  },
+  "uc_eng": {
+   "url": "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/english-language-proficiency-toefl-ielts.html",
+   "page": "813d1057ae0f",
+   "title": "English language proficiency (TOEFL/IELTS) | UC Admissions",
+   "organization": "University of California",
+   "quotes": [
+    "Score 6.5 or higher on the International English Language Testing System (IELTS)*",
+    "Effective January 2026 a minimum score of 4.5 or better.",
+    "Duolingo English Test (DET): Minimum score of 115",
+    "A UC campus may require a score higher than the minimum for admission selection."
+   ]
+  },
+  "bk": {
+   "url": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/requirements-for-international-students/",
+   "page": "f5a9f16ed599",
+   "title": "Requirements for International Students | UC Berkeley Office of Undergraduate Admissions",
+   "organization": "University of California, Berkeley",
+   "quotes": [
+    "Students who have only completed the IGCSE or O-level exams have not yet met the requirements for admission at UC Berkeley.",
+    "The university requires further study, either completion of the two-year A-level program with a minimum of three academic exams, the IB diploma program, or another similar academic curriculum.",
+    "Test of English as a Foreign Language (TOEFL) with a minimum score of 90/4.5 or better",
+    "International English Language testing System (IELTS) with a minimum score of 6.5",
+    "DuoLingo English Test (DET) with a minimum score of 115"
+   ]
+  }
+ },
+ "program": {
+  "name": "Electrical Engineering and Computer Sciences",
+  "degree_type": "B.S.",
+  "field": "Computer Science",
+  "faculty": "",
+  "duration_years": 4,
+  "duration_source": "course",
+  "languages": [
+   "en"
   ],
-  "admissions": []
+  "entry_year": "2026-27",
+  "platform": "",
+  "source": "course",
+  "summary": "EECS B.S., University of California, Berkeley; first-years are admitted directly into the major and spend all four years in it.",
+  "application_requirements": []
+ },
+ "costs": [
+  {
+   "residency": "nonresident",
+   "currency": "USD",
+   "tuition_formula": "4*(18214+39270)/4",
+   "academic_year": "2026-27",
+   "source": [
+    "coa",
+    "intl"
+   ],
+   "note": "New students 2026-27: tuition and fees $18,214 plus Nonresident Supplemental Tuition $39,270 = $57,484 a year (our calculation); figures may not be final.",
+   "living": {
+    "monthly": [],
+    "months": 12,
+    "yearly": [
+     16640,
+     7000
+    ],
+    "source": "coa",
+    "kind": "genuine_cost_of_living_estimate",
+    "note": "Campus residence hall 2026-27: housing $16,640 + meal plan $7,000 = $23,640 (our calculation); health insurance ($5,066) not included."
+   }
+  }
+ ],
+ "admissions": [
+  {
+   "curriculum": "us-hs",
+   "source": "uc_gpa",
+   "threshold": "Minimum 3.4 GPA for nonresidents in all A-G (college-preparatory) courses, from the summer after 9th grade through the summer after 11th grade, as UC calculates it. Meeting it doesn't guarantee admission at Berkeley.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo",
+    "source": "bk",
+    "min_score": "IELTS 6.5; TOEFL iBT 90 (or 4.5 on the new scale); Duolingo 115.",
+    "notes": "Berkeley's published minimums."
+   }
+  },
+  {
+   "curriculum": "ib",
+   "source": [
+    "uc_gpa",
+    "uc_intl"
+   ],
+   "threshold": "UC requires nonresidents (international students included) to have a minimum 3.4 GPA in college-preparatory courses, as UC calculates it. Outside the US, report your marks exactly as your school records them; UC evaluates them, so don't convert them yourself. Berkeley publishes no IB, A-level or percentage cut-off. IGCSE/O-levels alone don't qualify for Berkeley.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo",
+    "source": "bk",
+    "min_score": "IELTS 6.5; TOEFL iBT 90 (or 4.5 on the new scale); Duolingo 115.",
+    "notes": "Berkeley's published minimums."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": [
+    "uc_gpa",
+    "uc_intl"
+   ],
+   "threshold": "UC requires nonresidents (international students included) to have a minimum 3.4 GPA in college-preparatory courses, as UC calculates it. Outside the US, report your marks exactly as your school records them; UC evaluates them, so don't convert them yourself. Berkeley publishes no IB, A-level or percentage cut-off. IGCSE/O-levels alone don't qualify for Berkeley.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo",
+    "source": "bk",
+    "min_score": "IELTS 6.5; TOEFL iBT 90 (or 4.5 on the new scale); Duolingo 115.",
+    "notes": "Berkeley's published minimums."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": [
+    "uc_gpa",
+    "uc_intl"
+   ],
+   "threshold": "UC requires nonresidents (international students included) to have a minimum 3.4 GPA in college-preparatory courses, as UC calculates it. Outside the US, report your marks exactly as your school records them; UC evaluates them, so don't convert them yourself. Berkeley publishes no IB, A-level or percentage cut-off. IGCSE/O-levels alone don't qualify for Berkeley.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo",
+    "source": "bk",
+    "min_score": "IELTS 6.5; TOEFL iBT 90 (or 4.5 on the new scale); Duolingo 115.",
+    "notes": "Berkeley's published minimums."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": [
+    "uc_gpa",
+    "uc_intl"
+   ],
+   "threshold": "UC requires nonresidents (international students included) to have a minimum 3.4 GPA in college-preparatory courses, as UC calculates it. Outside the US, report your marks exactly as your school records them; UC evaluates them, so don't convert them yourself. Berkeley publishes no IB, A-level or percentage cut-off. IGCSE/O-levels alone don't qualify for Berkeley.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo",
+    "source": "bk",
+    "min_score": "IELTS 6.5; TOEFL iBT 90 (or 4.5 on the new scale); Duolingo 115.",
+    "notes": "Berkeley's published minimums."
+   }
+  }
+ ]
 }

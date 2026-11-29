@@ -1,87 +1,165 @@
 {
-  "uni": "us-vt",
-  "slug": "bachelor-of-science-biomedical-engineering",
-  "sources": {
-    "course": {
-      "url": "https://www.vt.edu/academics/majors/biomedical-engineering.html",
-      "page": "7e781a421860",
-      "title": "Biomedical Engineering | Undergraduate Majors | Virginia Tech",
-      "organization": "Virginia Tech",
-      "quotes": [
-        "/ Undergraduate Majors / Biomedical Engineering / Explore",
-        "Colleges College of Engineering Degree Types Bachelor of Science",
-        "© 2026 Virginia Polytechnic Institute and State University.",
-        "Apply to Virginia Tech now"
-      ]
-    },
-    "y": {
-      "url": "https://catalog.vt.edu/undergraduate/undergraduate-policies/",
-      "page": "570b097af881",
-      "title": "Undergraduate Policies | Virginia Tech Undergraduate Catalog",
-      "organization": "Virginia Tech",
-      "quotes": [
-        "Virginia Tech offers four-year degree programs leading to a Bachelor of Arts, Bachelor of Science, or Bachelor of Fine Arts degree.",
-        "Also offered are five-year Bachelor of Architecture and Bachelor of Landscape Architecture programs."
-      ]
-    },
-    "coa": {
-      "url": "https://finaid.vt.edu/content/dam/finaid_vt_edu/Cost_of_Attendance/2627/UGNRON_UPDATED_05132026.pdf",
-      "page": "vt-UGNRON_UPDATED_05132026",
-      "title": "Estimated Cost of Attendance, Out-of-State, Undergraduate, On-Campus, 2026-2027 | Virginia Tech Financial Aid",
-      "organization": "Virginia Tech",
-      "quotes": [
-        "Estimated Cost of Attendance Out-of-State, Undergraduate, On-Campus 2026-2027 Academic Year",
-        "Tuition $36,428",
-        "Fees $3,754",
-        "Housing $10,394",
-        "Food $6,826",
-        "*(Includes majors in Architecture, Industrial Design, Interior Design, and Landscape Architecture)",
-        "College of Agriculture and Biochemistry Majors: $750",
-        "College of Architecture: $1,500*",
-        "College of Engineering: $2,000",
-        "Building Construction: $2,000",
-        "Pamplin College of Business: $2,550",
-        "College of Science $1,000"
-      ]
-    }
+ "uni": "us-vt",
+ "slug": "bachelor-of-science-biomedical-engineering",
+ "sources": {
+  "course": {
+   "url": "https://www.vt.edu/academics/majors/biomedical-engineering.html",
+   "page": "7e781a421860",
+   "title": "Biomedical Engineering | Undergraduate Majors | Virginia Tech",
+   "organization": "Virginia Tech",
+   "quotes": [
+    "/ Undergraduate Majors / Biomedical Engineering / Explore",
+    "Colleges College of Engineering Degree Types Bachelor of Science",
+    "© 2026 Virginia Polytechnic Institute and State University.",
+    "Apply to Virginia Tech now"
+   ]
   },
-  "program": {
-    "name": "Biomedical Engineering",
-    "degree_type": "Bachelor of Science",
-    "field": "Biomedical Engineering",
-    "faculty": "College of Engineering",
-    "duration_years": 4,
-    "duration_source": "y",
-    "languages": [
-      "en"
-    ],
-    "entry_year": "2026-2027",
-    "platform": "",
-    "source": "course",
-    "summary": "Biomedical Engineering (Bachelor of Science), College of Engineering, Virginia Tech; Virginia Tech's bachelor's degrees are four-year programmes.",
-    "application_requirements": []
+  "y": {
+   "url": "https://catalog.vt.edu/undergraduate/undergraduate-policies/",
+   "page": "570b097af881",
+   "title": "Undergraduate Policies | Virginia Tech Undergraduate Catalog",
+   "organization": "Virginia Tech",
+   "quotes": [
+    "Virginia Tech offers four-year degree programs leading to a Bachelor of Arts, Bachelor of Science, or Bachelor of Fine Arts degree.",
+    "Also offered are five-year Bachelor of Architecture and Bachelor of Landscape Architecture programs."
+   ]
   },
-  "costs": [
-    {
-      "residency": "nonresident",
-      "currency": "USD",
-      "tuition_formula": "4*(36428+2000)/4",
-      "mandatory_fees_annual": 3754,
-      "academic_year": "2026-2027",
-      "source": "coa",
-      "note": "Out-of-state 2026-2027 estimate: tuition $36,428 + fees $3,754; plus the programme fee on the cost sheet (College of Engineering: $2,000). Estimates; actual charges can differ by college, major and housing.",
-      "living": {
-        "monthly": [],
-        "months": 9,
-        "yearly": [
-          10394,
-          6826
-        ],
-        "source": "coa",
-        "kind": "genuine_cost_of_living_estimate",
-        "note": "On campus 2026-2027: housing $10,394 + food $6,826 = $17,220 (our calculation)."
-      }
-    }
+  "coa": {
+   "url": "https://finaid.vt.edu/content/dam/finaid_vt_edu/Cost_of_Attendance/2627/UGNRON_UPDATED_05132026.pdf",
+   "page": "vt-UGNRON_UPDATED_05132026",
+   "title": "Estimated Cost of Attendance, Out-of-State, Undergraduate, On-Campus, 2026-2027 | Virginia Tech Financial Aid",
+   "organization": "Virginia Tech",
+   "quotes": [
+    "Estimated Cost of Attendance Out-of-State, Undergraduate, On-Campus 2026-2027 Academic Year",
+    "Tuition $36,428",
+    "Fees $3,754",
+    "Housing $10,394",
+    "Food $6,826",
+    "*(Includes majors in Architecture, Industrial Design, Interior Design, and Landscape Architecture)",
+    "College of Agriculture and Biochemistry Majors: $750",
+    "College of Architecture: $1,500*",
+    "College of Engineering: $2,000",
+    "Building Construction: $2,000",
+    "Pamplin College of Business: $2,550",
+    "College of Science $1,000"
+   ]
+  },
+  "v": {
+   "url": "https://www.vt.edu/admissions/international/requirements.html",
+   "page": "a6f48e7fc6e2",
+   "title": "International Admissions Requirements | Virginia Tech",
+   "organization": "Virginia Tech",
+   "quotes": [
+    "Most students who are selected for admission have completed more than the minimum requirements and have at least a B+ grade point average.",
+    "Please review the following information on international curriculums to see Virginia Tech’s minimum requirements for your education system:",
+    "Virginia Tech does not require the SAT or ACT for international applicants.",
+    "Applicants whose native language is not English must demonstrate proficiency in English, regardless of citizenship, by submitting at least ONE of the following tests with the required minimum score or higher:"
+   ]
+  }
+ },
+ "program": {
+  "name": "Biomedical Engineering",
+  "degree_type": "Bachelor of Science",
+  "field": "Biomedical Engineering",
+  "faculty": "College of Engineering",
+  "duration_years": 4,
+  "duration_source": "y",
+  "languages": [
+   "en"
   ],
-  "admissions": []
+  "entry_year": "2026-2027",
+  "platform": "",
+  "source": "course",
+  "summary": "Biomedical Engineering (Bachelor of Science), College of Engineering, Virginia Tech; Virginia Tech's bachelor's degrees are four-year programmes.",
+  "application_requirements": []
+ },
+ "costs": [
+  {
+   "residency": "nonresident",
+   "currency": "USD",
+   "tuition_formula": "4*(36428+2000)/4",
+   "mandatory_fees_annual": 3754,
+   "academic_year": "2026-2027",
+   "source": "coa",
+   "note": "Out-of-state 2026-2027 estimate: tuition $36,428 + fees $3,754; plus the programme fee on the cost sheet (College of Engineering: $2,000). Estimates; actual charges can differ by college, major and housing.",
+   "living": {
+    "monthly": [],
+    "months": 9,
+    "yearly": [
+     10394,
+     6826
+    ],
+    "source": "coa",
+    "kind": "genuine_cost_of_living_estimate",
+    "note": "On campus 2026-2027: housing $10,394 + food $6,826 = $17,220 (our calculation)."
+   }
+  }
+ ],
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "v",
+   "threshold": "Virginia Tech publishes minimum requirements per education system (see its international curriculum list); most admitted students exceed the minimum and have at least a B+ average. SAT/ACT is not required for international applicants.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / PTE and others",
+    "source": "v",
+    "min_score": "A required minimum score applies to each test; see Virginia Tech's requirements page.",
+    "notes": "Required if English isn't your native language."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "v",
+   "threshold": "Virginia Tech publishes minimum requirements per education system (see its international curriculum list); most admitted students exceed the minimum and have at least a B+ average. SAT/ACT is not required for international applicants.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / PTE and others",
+    "source": "v",
+    "min_score": "A required minimum score applies to each test; see Virginia Tech's requirements page.",
+    "notes": "Required if English isn't your native language."
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "v",
+   "threshold": "Virginia Tech publishes minimum requirements per education system (see its international curriculum list); most admitted students exceed the minimum and have at least a B+ average. SAT/ACT is not required for international applicants.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / PTE and others",
+    "source": "v",
+    "min_score": "A required minimum score applies to each test; see Virginia Tech's requirements page.",
+    "notes": "Required if English isn't your native language."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "v",
+   "threshold": "Virginia Tech publishes minimum requirements per education system (see its international curriculum list); most admitted students exceed the minimum and have at least a B+ average. SAT/ACT is not required for international applicants.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / PTE and others",
+    "source": "v",
+    "min_score": "A required minimum score applies to each test; see Virginia Tech's requirements page.",
+    "notes": "Required if English isn't your native language."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "v",
+   "threshold": "Virginia Tech publishes minimum requirements per education system (see its international curriculum list); most admitted students exceed the minimum and have at least a B+ average. SAT/ACT is not required for international applicants.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / PTE and others",
+    "source": "v",
+    "min_score": "A required minimum score applies to each test; see Virginia Tech's requirements page.",
+    "notes": "Required if English isn't your native language."
+   }
+  }
+ ]
 }

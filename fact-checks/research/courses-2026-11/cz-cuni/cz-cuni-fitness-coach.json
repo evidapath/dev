@@ -1,45 +1,82 @@
 {
-  "uni": "cz-cuni",
-  "slug": "fitness-coach",
-  "sources": {
-    "course": {
-      "url": "https://is.cuni.cz/studium/eng/prijimacky/index.php?do=detail_obor&id_obor=37212",
-      "page": "4f101affb069",
-      "title": "Fitness Coach | Charles University admission (SIS)",
-      "organization": "Charles University",
-      "quotes": [
-        "Fitness Coach (1014RA280007)",
-        "Faculty: Faculty of Physical Education and Sport Study programme: Fitness Coach (B1014A280007) Form of study: full-time Type of study: Bachelor's Language of instruction: English",
-        "Standard length of study: 3 years",
-        "Tuition [CZK] / per period: 160000 CZK / year"
-      ]
-    }
-  },
-  "program": {
-    "name": "Fitness Coach",
-    "degree_type": "Bachelor's",
-    "field": "Sport Science",
-    "faculty": "Faculty of Physical Education and Sport",
-    "duration_years": 3,
-    "duration_source": "course",
-    "languages": [
-      "en"
-    ],
-    "entry_year": "2027/2028 admission",
-    "platform": "",
-    "source": "course",
-    "summary": "Fitness Coach, Faculty of Physical Education and Sport, Charles University (Prague); full-time bachelor's taught in English, standard length 3 years.",
-    "application_requirements": []
-  },
-  "costs": [
-    {
-      "residency": "international",
-      "currency": "CZK",
-      "tuition_annual": 160000,
-      "academic_year": "2027/2028 admission",
-      "source": "course",
-      "note": "Tuition fee for studies in a foreign language: 160000 CZK a year (admission portal)."
-    }
+ "uni": "cz-cuni",
+ "slug": "fitness-coach",
+ "sources": {
+  "course": {
+   "url": "https://is.cuni.cz/studium/eng/prijimacky/index.php?do=detail_obor&id_obor=37212",
+   "page": "4f101affb069",
+   "title": "Fitness Coach | Charles University admission (SIS)",
+   "organization": "Charles University",
+   "quotes": [
+    "Fitness Coach (1014RA280007)",
+    "Faculty: Faculty of Physical Education and Sport Study programme: Fitness Coach (B1014A280007) Form of study: full-time Type of study: Bachelor's Language of instruction: English",
+    "Standard length of study: 3 years",
+    "Tuition [CZK] / per period: 160000 CZK / year",
+    "The applicant is required to attach to an Application form a/ a letter of motivation b/ a sports doctor’s confirmation that they can study at the Faculty of Physical Education and Sport, proof of qualifications (e.g."
+   ]
+  }
+ },
+ "program": {
+  "name": "Fitness Coach",
+  "degree_type": "Bachelor's",
+  "field": "Sport Science",
+  "faculty": "Faculty of Physical Education and Sport",
+  "duration_years": 3,
+  "duration_source": "course",
+  "languages": [
+   "en"
   ],
-  "admissions": []
+  "entry_year": "2027/2028 admission",
+  "platform": "",
+  "source": "course",
+  "summary": "Fitness Coach, Faculty of Physical Education and Sport, Charles University (Prague); full-time bachelor's taught in English, standard length 3 years.",
+  "application_requirements": []
+ },
+ "costs": [
+  {
+   "residency": "international",
+   "currency": "CZK",
+   "tuition_annual": 160000,
+   "academic_year": "2027/2028 admission",
+   "source": "course",
+   "note": "Tuition fee for studies in a foreign language: 160000 CZK a year (admission portal)."
+  }
+ ],
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "course",
+   "threshold": "Charles University publishes no minimum school grade for this programme. Its admission procedure says: The applicant is required to attach to an Application form a/ a letter of motivation b/ a sports doctor’s confirmation that they can study at the Faculty of Physical Education and Sport, proof of qualifications (e.g.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "a-level",
+   "source": "course",
+   "threshold": "Charles University publishes no minimum school grade for this programme. Its admission procedure says: The applicant is required to attach to an Application form a/ a letter of motivation b/ a sports doctor’s confirmation that they can study at the Faculty of Physical Education and Sport, proof of qualifications (e.g.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "course",
+   "threshold": "Charles University publishes no minimum school grade for this programme. Its admission procedure says: The applicant is required to attach to an Application form a/ a letter of motivation b/ a sports doctor’s confirmation that they can study at the Faculty of Physical Education and Sport, proof of qualifications (e.g.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "cbse",
+   "source": "course",
+   "threshold": "Charles University publishes no minimum school grade for this programme. Its admission procedure says: The applicant is required to attach to an Application form a/ a letter of motivation b/ a sports doctor’s confirmation that they can study at the Faculty of Physical Education and Sport, proof of qualifications (e.g.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "international-other",
+   "source": "course",
+   "threshold": "Charles University publishes no minimum school grade for this programme. Its admission procedure says: The applicant is required to attach to an Application form a/ a letter of motivation b/ a sports doctor’s confirmation that they can study at the Faculty of Physical Education and Sport, proof of qualifications (e.g.",
+   "required_subjects": [],
+   "tests": []
+  }
+ ]
 }

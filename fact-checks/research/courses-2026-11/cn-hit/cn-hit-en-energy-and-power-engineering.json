@@ -1,57 +1,161 @@
 {
-  "uni": "cn-hit",
-  "slug": "en-energy-and-power-engineering",
-  "sources": {
-    "course": {
-      "url": "https://studyathit.hit.edu.cn/_upload/article/files/96/2d/cc4244394e8f9d67e13e22595fe3/ad8c6e47-3334-424d-95cd-db91debaf9a2.xls",
-      "page": "hit-majors-2027",
-      "title": "2027/2028 Bachelor's Degree Program Major Lists | Harbin Institute of Technology",
-      "organization": "Harbin Institute of Technology",
-      "quotes": [
-        "哈尔滨工业大学2027/2028学年国际学生本科招生专业目录及CSCA测试科目 Harbin Institute of Technology 2027/2028 Bachelor's Degree Program Major Lists & CSCA Subjects",
-        "5 | 能源科学与工程学院 School of Energy Science and Engineering | 能源与动力工程 Energy and Power Engineering | 英文 English | 4.0"
-      ]
-    },
-    "fees": {
-      "url": "https://studyathit.hit.edu.cn/18337/list.htm",
-      "page": "904a4e29e8ce",
-      "title": "Bachelor | Study at HIT | Harbin Institute of Technology",
-      "organization": "Harbin Institute of Technology",
-      "quotes": [
-        "Tuition Chinese-taught CNY 20,000/year (approximately USD 3,000) English-taught CNY 26,000/year (approximately USD 3,900)",
-        "Insurance CNY 10 00/year",
-        "Accommodation Fee CNY 800-1,000/month/bed",
-        "English-taught undergraduate programs require a minimum of 20 students. Programs that do not reach this number will not run.",
-        "Address:No.92 West Dazhi Street,Nangang District,Harbin 150001, P.R. China",
-        "HIT International Student Application Portal"
-      ]
-    }
+ "uni": "cn-hit",
+ "slug": "en-energy-and-power-engineering",
+ "sources": {
+  "course": {
+   "url": "https://studyathit.hit.edu.cn/_upload/article/files/96/2d/cc4244394e8f9d67e13e22595fe3/ad8c6e47-3334-424d-95cd-db91debaf9a2.xls",
+   "page": "hit-majors-2027",
+   "title": "2027/2028 Bachelor's Degree Program Major Lists | Harbin Institute of Technology",
+   "organization": "Harbin Institute of Technology",
+   "quotes": [
+    "哈尔滨工业大学2027/2028学年国际学生本科招生专业目录及CSCA测试科目 Harbin Institute of Technology 2027/2028 Bachelor's Degree Program Major Lists & CSCA Subjects",
+    "5 | 能源科学与工程学院 School of Energy Science and Engineering | 能源与动力工程 Energy and Power Engineering | 英文 English | 4.0"
+   ]
   },
-  "program": {
-    "name": "Energy and Power Engineering (English-taught)",
-    "degree_type": "Bachelor",
-    "field": "Engineering",
-    "faculty": "",
-    "duration_years": 4.0,
-    "duration_source": "course",
-    "languages": [
-      "en"
-    ],
-    "entry_year": "2027/2028",
-    "platform": "",
-    "source": "course",
-    "summary": "Energy and Power Engineering, School of Energy Science and Engineering, Harbin Institute of Technology; English-taught, 4 years.",
-    "application_requirements": []
+  "fees": {
+   "url": "https://studyathit.hit.edu.cn/18337/list.htm",
+   "page": "904a4e29e8ce",
+   "title": "Bachelor | Study at HIT | Harbin Institute of Technology",
+   "organization": "Harbin Institute of Technology",
+   "quotes": [
+    "Tuition Chinese-taught CNY 20,000/year (approximately USD 3,000) English-taught CNY 26,000/year (approximately USD 3,900)",
+    "Insurance CNY 10 00/year",
+    "Accommodation Fee CNY 800-1,000/month/bed",
+    "English-taught undergraduate programs require a minimum of 20 students. Programs that do not reach this number will not run.",
+    "Address:No.92 West Dazhi Street,Nangang District,Harbin 150001, P.R. China",
+    "HIT International Student Application Portal"
+   ]
   },
-  "costs": [
-    {
-      "residency": "international",
-      "currency": "CNY",
-      "tuition_annual": 26000,
-      "academic_year": "2027/2028 intake",
-      "source": "fees",
-      "note": "English-taught tuition CNY 26,000/year; English-taught undergraduate programs require a minimum of 20 students."
-    }
+  "h": {
+   "url": "https://studyathit.hit.edu.cn/18337/list.htm",
+   "page": "904a4e29e8ce",
+   "title": "Undergraduate admissions | College of International Education, Harbin Institute of Technology",
+   "organization": "Harbin Institute of Technology",
+   "quotes": [
+    "Academic & Age Requirement: Applicants must hold a senior high school diploma or equivalent.",
+    "Applicants shall be under 30 years old (HIT Scholarship applicants must be under the age of 25).",
+    "Step 1: Take the China Scholastic Competency Assessment (CSCA).",
+    "Step 3: Shortlisted applicants will proceed to the interview assessment.",
+    "Chinese-taught Programs: Valid HSK Level-4 score ≥ 210 (valid for 2 years); English-taught Programs: IELTS ≥ 6.0 (no individual band below 5.5), TOEFL iBT ≥ 80"
+   ]
+  }
+ },
+ "program": {
+  "name": "Energy and Power Engineering (English-taught)",
+  "degree_type": "Bachelor",
+  "field": "Engineering",
+  "faculty": "",
+  "duration_years": 4.0,
+  "duration_source": "course",
+  "languages": [
+   "en"
   ],
-  "admissions": []
+  "entry_year": "2027/2028",
+  "platform": "",
+  "source": "course",
+  "summary": "Energy and Power Engineering, School of Energy Science and Engineering, Harbin Institute of Technology; English-taught, 4 years.",
+  "application_requirements": []
+ },
+ "costs": [
+  {
+   "residency": "international",
+   "currency": "CNY",
+   "tuition_annual": 26000,
+   "academic_year": "2027/2028 intake",
+   "source": "fees",
+   "note": "English-taught tuition CNY 26,000/year; English-taught undergraduate programs require a minimum of 20 students."
+  }
+ ],
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "h",
+   "threshold": "Harbin Institute of Technology publishes no minimum grade: you need a senior high school diploma or equivalent and must be under 30. Step 1 is the China Scholastic Competency Assessment (CSCA); shortlisted applicants are interviewed.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "China Scholastic Competency Assessment (CSCA)",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "h",
+    "min_score": "Chinese-taught: HSK Level-4 score 210 or more. English-taught: IELTS 6.0 (no band below 5.5) or TOEFL iBT 80.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "h",
+   "threshold": "Harbin Institute of Technology publishes no minimum grade: you need a senior high school diploma or equivalent and must be under 30. Step 1 is the China Scholastic Competency Assessment (CSCA); shortlisted applicants are interviewed.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "China Scholastic Competency Assessment (CSCA)",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "h",
+    "min_score": "Chinese-taught: HSK Level-4 score 210 or more. English-taught: IELTS 6.0 (no band below 5.5) or TOEFL iBT 80.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "h",
+   "threshold": "Harbin Institute of Technology publishes no minimum grade: you need a senior high school diploma or equivalent and must be under 30. Step 1 is the China Scholastic Competency Assessment (CSCA); shortlisted applicants are interviewed.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "China Scholastic Competency Assessment (CSCA)",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "h",
+    "min_score": "Chinese-taught: HSK Level-4 score 210 or more. English-taught: IELTS 6.0 (no band below 5.5) or TOEFL iBT 80.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "h",
+   "threshold": "Harbin Institute of Technology publishes no minimum grade: you need a senior high school diploma or equivalent and must be under 30. Step 1 is the China Scholastic Competency Assessment (CSCA); shortlisted applicants are interviewed.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "China Scholastic Competency Assessment (CSCA)",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "h",
+    "min_score": "Chinese-taught: HSK Level-4 score 210 or more. English-taught: IELTS 6.0 (no band below 5.5) or TOEFL iBT 80.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "h",
+   "threshold": "Harbin Institute of Technology publishes no minimum grade: you need a senior high school diploma or equivalent and must be under 30. Step 1 is the China Scholastic Competency Assessment (CSCA); shortlisted applicants are interviewed.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "China Scholastic Competency Assessment (CSCA)",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "h",
+    "min_score": "Chinese-taught: HSK Level-4 score 210 or more. English-taught: IELTS 6.0 (no band below 5.5) or TOEFL iBT 80.",
+    "notes": ""
+   }
+  }
+ ]
 }

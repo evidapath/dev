@@ -1,92 +1,152 @@
 {
-  "uni": "sg-nus",
-  "slug": "bachelor-of-computing-computer-science",
-  "sources": {
-    "course": {
-      "url": "https://www.comp.nus.edu.sg/admissions/faq/",
-      "page": "66fb9b98a777",
-      "title": "Frequently Asked Questions | NUS Computing",
-      "organization": "National University of Singapore",
-      "quotes": [
-        "The Computer Science programme spans four years, culminating in an honours classification for most students.",
-        "Not all international students will receive MOE tuition grant subsidy due to limited quota for the different programme offers from each college, faculty or school."
-      ]
-    },
-    "cs": {
-      "url": "https://www.comp.nus.edu.sg/programmes/ug/cs/",
-      "page": "33ef28d31f59",
-      "title": "Computer Science | NUS Computing",
-      "organization": "National University of Singapore",
-      "quotes": [
-        "Bachelor of Computing in Computer Science (with Honours*)",
-        "© National University of Singapore. All Rights Reserved."
-      ]
-    },
-    "fees": {
-      "url": "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/ugtuitioncurrent.pdf",
-      "page": "nus-ugtuition",
-      "title": "Undergraduate Tuition Fees Per Annum, AY2026/2027 | NUS Registrar",
-      "organization": "National University of Singapore",
-      "quotes": [
-        "Tuition Fees Per Annum (applicable for Academic Year 2026/2027)",
-        "A) For new students admitted in AY2026/2027",
-        "Fees payable by students in receipt of MOE Tuition Grant",
-        "ASEAN6 All other IS",
-        "Computing 8,300 11,600 18,050 21,400 39,700",
-        "3. Students who are not in receipt of the Tuition Grant will have to pay the non-subsidised fee amounts as quoted here (which are inclusive of the prevailing GST)."
-      ]
-    }
+ "uni": "sg-nus",
+ "slug": "bachelor-of-computing-computer-science",
+ "sources": {
+  "course": {
+   "url": "https://www.comp.nus.edu.sg/admissions/faq/",
+   "page": "66fb9b98a777",
+   "title": "Frequently Asked Questions | NUS Computing",
+   "organization": "National University of Singapore",
+   "quotes": [
+    "The Computer Science programme spans four years, culminating in an honours classification for most students.",
+    "Not all international students will receive MOE tuition grant subsidy due to limited quota for the different programme offers from each college, faculty or school."
+   ]
   },
-  "program": {
-    "name": "Computer Science",
-    "degree_type": "Bachelor of Computing (Honours)",
-    "field": "Computer Science",
-    "faculty": "",
-    "duration_years": 4,
-    "duration_source": "course",
-    "languages": [
-      "en"
-    ],
-    "entry_year": "AY2026/2027",
-    "platform": "",
-    "source": "course",
-    "summary": "Bachelor of Computing in Computer Science (with Honours), National University of Singapore; four years.",
-    "application_requirements": []
+  "cs": {
+   "url": "https://www.comp.nus.edu.sg/programmes/ug/cs/",
+   "page": "33ef28d31f59",
+   "title": "Computer Science | NUS Computing",
+   "organization": "National University of Singapore",
+   "quotes": [
+    "Bachelor of Computing in Computer Science (with Honours*)",
+    "© National University of Singapore. All Rights Reserved."
+   ]
   },
-  "costs": [
-    {
-      "residency": "intl-no-grant",
-      "currency": "SGD",
-      "tuition_annual": 39700,
-      "academic_year": "AY2026/2027",
-      "source": [
-        "fees",
-        "course"
-      ],
-      "note": "Students not receiving the MOE Tuition Grant: S$39,700 a year (new students admitted in AY2026/2027, inclusive of GST). The Tuition Grant is not given to every international student (limited quota)."
-    },
-    {
-      "residency": "intl-grant",
-      "currency": "SGD",
-      "tuition_annual": 21400,
-      "academic_year": "AY2026/2027",
-      "source": [
-        "fees",
-        "course"
-      ],
-      "note": "International students (other than ASEAN) with the MOE Tuition Grant: S$21,400 a year (AY2026/2027 intake, inclusive of GST). The Tuition Grant is not given to every international student (limited quota)."
-    },
-    {
-      "residency": "asean-grant",
-      "currency": "SGD",
-      "tuition_annual": 18050,
-      "academic_year": "AY2026/2027",
-      "source": [
-        "fees",
-        "course"
-      ],
-      "note": "ASEAN international students with the MOE Tuition Grant: S$18,050 a year (AY2026/2027 intake, inclusive of GST). The Tuition Grant is not given to every international student (limited quota)."
-    }
+  "fees": {
+   "url": "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/ugtuitioncurrent.pdf",
+   "page": "nus-ugtuition",
+   "title": "Undergraduate Tuition Fees Per Annum, AY2026/2027 | NUS Registrar",
+   "organization": "National University of Singapore",
+   "quotes": [
+    "Tuition Fees Per Annum (applicable for Academic Year 2026/2027)",
+    "A) For new students admitted in AY2026/2027",
+    "Fees payable by students in receipt of MOE Tuition Grant",
+    "ASEAN6 All other IS",
+    "Computing 8,300 11,600 18,050 21,400 39,700",
+    "3. Students who are not in receipt of the Tuition Grant will have to pay the non-subsidised fee amounts as quoted here (which are inclusive of the prevailing GST)."
+   ]
+  },
+  "adm_ib": {
+   "url": "https://www.nus.edu.sg/oam/admissions/ib-diploma/admission-requirements",
+   "page": "e3305bd178f9",
+   "title": "IB Diploma: Admission Requirements | NUS Office of Admissions",
+   "organization": "National University of Singapore",
+   "quotes": [
+    "Applicants, regardless of nationality, may apply for undergraduate admissions with their International Baccalaureate (IB) Diploma.",
+    "English must be one of the subjects taken at the IB examination.",
+    "Admission will be considered holistically based on academic merit, non-academic achievements, and additional interviews/tests (if required) as well as open competition among all eligible applicants.",
+    "Applicants must meet the programme prerequisites for the programmes that they are applying for."
+   ]
+  },
+  "adm_intl": {
+   "url": "https://www.nus.edu.sg/oam/admissions/international-qualifications-for-foreigners/admission-requirements",
+   "page": "6601bd08b591",
+   "title": "International Qualifications for Foreigners: Admission Requirements | NUS Office of Admissions",
+   "organization": "National University of Singapore",
+   "quotes": [
+    "Applicants must have completed or will be completing high school with at least 12 years of general education by July in the year of application.",
+    "You must also meet the Programme Prerequisites for the programmes that you are applying to."
+   ]
+  }
+ },
+ "program": {
+  "name": "Computer Science",
+  "degree_type": "Bachelor of Computing (Honours)",
+  "field": "Computer Science",
+  "faculty": "",
+  "duration_years": 4,
+  "duration_source": "course",
+  "languages": [
+   "en"
   ],
-  "admissions": []
+  "entry_year": "AY2026/2027",
+  "platform": "",
+  "source": "course",
+  "summary": "Bachelor of Computing in Computer Science (with Honours), National University of Singapore; four years.",
+  "application_requirements": []
+ },
+ "costs": [
+  {
+   "residency": "intl-no-grant",
+   "currency": "SGD",
+   "tuition_annual": 39700,
+   "academic_year": "AY2026/2027",
+   "source": [
+    "fees",
+    "course"
+   ],
+   "note": "Students not receiving the MOE Tuition Grant: S$39,700 a year (new students admitted in AY2026/2027, inclusive of GST). The Tuition Grant is not given to every international student (limited quota)."
+  },
+  {
+   "residency": "intl-grant",
+   "currency": "SGD",
+   "tuition_annual": 21400,
+   "academic_year": "AY2026/2027",
+   "source": [
+    "fees",
+    "course"
+   ],
+   "note": "International students (other than ASEAN) with the MOE Tuition Grant: S$21,400 a year (AY2026/2027 intake, inclusive of GST). The Tuition Grant is not given to every international student (limited quota)."
+  },
+  {
+   "residency": "asean-grant",
+   "currency": "SGD",
+   "tuition_annual": 18050,
+   "academic_year": "AY2026/2027",
+   "source": [
+    "fees",
+    "course"
+   ],
+   "note": "ASEAN international students with the MOE Tuition Grant: S$18,050 a year (AY2026/2027 intake, inclusive of GST). The Tuition Grant is not given to every international student (limited quota)."
+  }
+ ],
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "adm_ib",
+   "threshold": "NUS publishes no minimum IB score for international applicants: admission is holistic (academic merit, non-academic achievements, interviews/tests where required) in open competition. English must be one of your IB subjects, and you must meet the programme prerequisites.",
+   "required_subjects": [
+    "English (one of the IB subjects)"
+   ],
+   "tests": []
+  },
+  {
+   "curriculum": "a-level",
+   "source": "adm_intl",
+   "threshold": "Foreign high-school qualifications: NUS publishes no minimum grade. You need at least 12 years of general education by July of the application year and must meet the programme prerequisites. (NUS's published grade profiles cover Singapore-Cambridge A-Levels only.)",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "adm_intl",
+   "threshold": "Foreign high-school qualifications: NUS publishes no minimum grade. You need at least 12 years of general education by July of the application year and must meet the programme prerequisites. (NUS's published grade profiles cover Singapore-Cambridge A-Levels only.)",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "cbse",
+   "source": "adm_intl",
+   "threshold": "Foreign high-school qualifications: NUS publishes no minimum grade. You need at least 12 years of general education by July of the application year and must meet the programme prerequisites. (NUS's published grade profiles cover Singapore-Cambridge A-Levels only.)",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "international-other",
+   "source": "adm_intl",
+   "threshold": "Foreign high-school qualifications: NUS publishes no minimum grade. You need at least 12 years of general education by July of the application year and must meet the programme prerequisites. (NUS's published grade profiles cover Singapore-Cambridge A-Levels only.)",
+   "required_subjects": [],
+   "tests": []
+  }
+ ]
 }

@@ -1,0 +1,113 @@
+{
+ "uni": "us-ucsc",
+ "sources": {
+  "uc_gpa": {
+   "page": "cc0f8bd48e02",
+   "title": "GPA requirement | UC Admissions",
+   "organization": "University of California",
+   "quotes": [
+    "California applicants must earn at least a 3.0 GPA and nonresidents must earn a minimum 3.4 GPA in all A-G or college-preparatory courses to meet this requirement.",
+    "Convert the letter grades earned in all A-G courses completed between summer after 9th grade through summer after 11th grade to grade points"
+   ]
+  },
+  "uc_intl": {
+   "page": "c5d56fbcf052",
+   "title": "Applying for admission: international applicants | UC Admissions",
+   "organization": "University of California",
+   "quotes": [
+    "Record all courses and marks/grades earned exactly as reported by the international school — whether as numbers, letters, percentages or words."
+   ]
+  },
+  "uc_eng": {
+   "page": "813d1057ae0f",
+   "title": "English language proficiency (TOEFL/IELTS) | UC Admissions",
+   "organization": "University of California",
+   "quotes": [
+    "Score 6.5 or higher on the International English Language Testing System (IELTS)*",
+    "Effective January 2026 a minimum score of 4.5 or better.",
+    "Duolingo English Test (DET): Minimum score of 115",
+    "A UC campus may require a score higher than the minimum for admission selection."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "us-hs",
+   "source": "uc_gpa",
+   "threshold": "Minimum 3.4 GPA for nonresidents in all A-G (college-preparatory) courses, from the summer after 9th grade through the summer after 11th grade, as UC calculates it. Meeting it doesn't guarantee admission at UC Santa Cruz.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo",
+    "source": "uc_eng",
+    "min_score": "IELTS 6.5; TOEFL iBT 4.5 (score required from January 2026); Duolingo 115. A campus may ask for more.",
+    "notes": "UC system minimums."
+   }
+  },
+  {
+   "curriculum": "ib",
+   "source": [
+    "uc_gpa",
+    "uc_intl"
+   ],
+   "threshold": "UC requires nonresidents (international students included) to have a minimum 3.4 GPA in college-preparatory courses, as UC calculates it. Outside the US, report your marks exactly as your school records them; UC evaluates them, so don't convert them yourself. UC Santa Cruz publishes no IB, A-level or percentage cut-off.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo",
+    "source": "uc_eng",
+    "min_score": "IELTS 6.5; TOEFL iBT 4.5 (score required from January 2026); Duolingo 115. A campus may ask for more.",
+    "notes": "UC system minimums."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": [
+    "uc_gpa",
+    "uc_intl"
+   ],
+   "threshold": "UC requires nonresidents (international students included) to have a minimum 3.4 GPA in college-preparatory courses, as UC calculates it. Outside the US, report your marks exactly as your school records them; UC evaluates them, so don't convert them yourself. UC Santa Cruz publishes no IB, A-level or percentage cut-off.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo",
+    "source": "uc_eng",
+    "min_score": "IELTS 6.5; TOEFL iBT 4.5 (score required from January 2026); Duolingo 115. A campus may ask for more.",
+    "notes": "UC system minimums."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": [
+    "uc_gpa",
+    "uc_intl"
+   ],
+   "threshold": "UC requires nonresidents (international students included) to have a minimum 3.4 GPA in college-preparatory courses, as UC calculates it. Outside the US, report your marks exactly as your school records them; UC evaluates them, so don't convert them yourself. UC Santa Cruz publishes no IB, A-level or percentage cut-off.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo",
+    "source": "uc_eng",
+    "min_score": "IELTS 6.5; TOEFL iBT 4.5 (score required from January 2026); Duolingo 115. A campus may ask for more.",
+    "notes": "UC system minimums."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": [
+    "uc_gpa",
+    "uc_intl"
+   ],
+   "threshold": "UC requires nonresidents (international students included) to have a minimum 3.4 GPA in college-preparatory courses, as UC calculates it. Outside the US, report your marks exactly as your school records them; UC evaluates them, so don't convert them yourself. UC Santa Cruz publishes no IB, A-level or percentage cut-off.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo",
+    "source": "uc_eng",
+    "min_score": "IELTS 6.5; TOEFL iBT 4.5 (score required from January 2026); Duolingo 115. A campus may ask for more.",
+    "notes": "UC system minimums."
+   }
+  }
+ ],
+ "replace": true
+}

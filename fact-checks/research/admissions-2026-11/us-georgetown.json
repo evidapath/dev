@@ -1,0 +1,108 @@
+{
+ "uni": "us-georgetown",
+ "replace": true,
+ "sources": {
+  "g": {
+   "page": "b4db4f14f47a",
+   "title": "International Applicants | Georgetown Undergraduate Admissions",
+   "organization": "Georgetown University",
+   "quotes": [
+    "Georgetown University requires submission of SAT and/or ACT scores as part of our holistic application review process for all candidates, including internationally based students.",
+    "If you will graduate from an educational system that includes final examinations such as A-Levels, International Baccalaureate, or the French Baccalaureat, you will need to submit projected and/or final results as part of the application process.",
+    "Georgetown recommends, but does not require, results from an English language proficiency test for students who attend a school where English is not the language of instruction."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "g",
+   "threshold": "Georgetown publishes no minimum grades: review is holistic. SAT and/or ACT scores are required from all applicants, international students included. If your system has final exams (A-Levels, IB, French Baccalaureate), send projected and/or final results.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "DET / IELTS / TOEFL (recommended, not required)",
+    "source": "g",
+    "min_score": "No minimum published.",
+    "notes": "Recommended for students at schools where English isn't the language of instruction."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "g",
+   "threshold": "Georgetown publishes no minimum grades: review is holistic. SAT and/or ACT scores are required from all applicants, international students included. If your system has final exams (A-Levels, IB, French Baccalaureate), send projected and/or final results.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "DET / IELTS / TOEFL (recommended, not required)",
+    "source": "g",
+    "min_score": "No minimum published.",
+    "notes": "Recommended for students at schools where English isn't the language of instruction."
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "g",
+   "threshold": "Georgetown publishes no minimum grades: review is holistic. SAT and/or ACT scores are required from all applicants, international students included. If your system has final exams (A-Levels, IB, French Baccalaureate), send projected and/or final results.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "DET / IELTS / TOEFL (recommended, not required)",
+    "source": "g",
+    "min_score": "No minimum published.",
+    "notes": "Recommended for students at schools where English isn't the language of instruction."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "g",
+   "threshold": "Georgetown publishes no minimum grades: review is holistic. SAT and/or ACT scores are required from all applicants, international students included. If your system has final exams (A-Levels, IB, French Baccalaureate), send projected and/or final results.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "DET / IELTS / TOEFL (recommended, not required)",
+    "source": "g",
+    "min_score": "No minimum published.",
+    "notes": "Recommended for students at schools where English isn't the language of instruction."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "g",
+   "threshold": "Georgetown publishes no minimum grades: review is holistic. SAT and/or ACT scores are required from all applicants, international students included. If your system has final exams (A-Levels, IB, French Baccalaureate), send projected and/or final results.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "DET / IELTS / TOEFL (recommended, not required)",
+    "source": "g",
+    "min_score": "No minimum published.",
+    "notes": "Recommended for students at schools where English isn't the language of instruction."
+   }
+  }
+ ]
+}

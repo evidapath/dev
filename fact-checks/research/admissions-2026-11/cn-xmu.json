@@ -1,0 +1,52 @@
+{
+ "uni": "cn-xmu",
+ "replace": true,
+ "sources": {
+  "x": {
+   "page": "364983a73973",
+   "title": "Undergraduate admissions | Xiamen University International Admissions",
+   "organization": "Xiamen University",
+   "quotes": [
+    "Applicants must be non-Chinese citizens aged between 18 and 30 by September 1st, 2027, be mentally and physically healthy, and possess a valid regular passport.",
+    "Applicants should be a graduating senior high school student or hold a senior high school diploma with a satisfactory academic record."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "x",
+   "threshold": "Xiamen publishes no minimum grade: you need to be finishing, or hold, a senior high school diploma with a satisfactory academic record. Applicants must be non-Chinese citizens aged 18 to 30 by September 1st, 2027.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "a-level",
+   "source": "x",
+   "threshold": "Xiamen publishes no minimum grade: you need to be finishing, or hold, a senior high school diploma with a satisfactory academic record. Applicants must be non-Chinese citizens aged 18 to 30 by September 1st, 2027.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "x",
+   "threshold": "Xiamen publishes no minimum grade: you need to be finishing, or hold, a senior high school diploma with a satisfactory academic record. Applicants must be non-Chinese citizens aged 18 to 30 by September 1st, 2027.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "cbse",
+   "source": "x",
+   "threshold": "Xiamen publishes no minimum grade: you need to be finishing, or hold, a senior high school diploma with a satisfactory academic record. Applicants must be non-Chinese citizens aged 18 to 30 by September 1st, 2027.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "international-other",
+   "source": "x",
+   "threshold": "Xiamen publishes no minimum grade: you need to be finishing, or hold, a senior high school diploma with a satisfactory academic record. Applicants must be non-Chinese citizens aged 18 to 30 by September 1st, 2027.",
+   "required_subjects": [],
+   "tests": []
+  }
+ ]
+}

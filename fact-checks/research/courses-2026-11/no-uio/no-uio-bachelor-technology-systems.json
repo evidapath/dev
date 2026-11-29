@@ -1,53 +1,132 @@
 {
-  "uni": "no-uio",
-  "slug": "bachelor-technology-systems",
-  "sources": {
-    "course": {
-      "url": "https://www.uio.no/english/studies/programmes/technology-systems/",
-      "page": "63dc3d411f03",
-      "title": "Technology Systems: Science and Engineering (bachelor) – University of Oslo",
-      "organization": "University of Oslo",
-      "quotes": [
-        "Technology Systems: Science and Engineering (bachelor) – University of Oslo",
-        "Technology Systems: Science and Engineering Level: Bachelor Duration: 3 years ECTS Credits: 180"
-      ]
-    },
-    "adm": {
-      "url": "https://www.uio.no/english/studies/programmes/technology-systems/admission/admission-no-norwegian.html",
-      "page": "ca9aa0fe492a",
-      "title": "Admission without Norwegian proficiency – Technology Systems | University of Oslo",
-      "organization": "University of Oslo",
-      "quotes": [
-        "The tuition fee for the 2027/2028 academic year is NOK 218 000. The tuition fee applies for each year of study and is adjusted annually. The programme is taught in English.",
-        "must pay tuition fees to the University of Oslo, unless they qualify for an exemption"
-      ]
-    }
+ "uni": "no-uio",
+ "slug": "bachelor-technology-systems",
+ "sources": {
+  "course": {
+   "url": "https://www.uio.no/english/studies/programmes/technology-systems/",
+   "page": "63dc3d411f03",
+   "title": "Technology Systems: Science and Engineering (bachelor) – University of Oslo",
+   "organization": "University of Oslo",
+   "quotes": [
+    "Technology Systems: Science and Engineering (bachelor) – University of Oslo",
+    "Technology Systems: Science and Engineering Level: Bachelor Duration: 3 years ECTS Credits: 180"
+   ]
   },
-  "program": {
-    "name": "Technology Systems: Science and Engineering",
-    "degree_type": "Bachelor",
-    "field": "Engineering",
-    "faculty": "",
-    "duration_years": 3,
-    "duration_source": "course",
-    "languages": [
-      "en"
-    ],
-    "entry_year": "2027/2028",
-    "platform": "",
-    "source": "course",
-    "summary": "Technology Systems: Science and Engineering (bachelor), University of Oslo; 3 years, 180 ECTS, taught in English.",
-    "application_requirements": []
+  "adm": {
+   "url": "https://www.uio.no/english/studies/programmes/technology-systems/admission/admission-no-norwegian.html",
+   "page": "ca9aa0fe492a",
+   "title": "Admission without Norwegian proficiency – Technology Systems | University of Oslo",
+   "organization": "University of Oslo",
+   "quotes": [
+    "The tuition fee for the 2027/2028 academic year is NOK 218 000. The tuition fee applies for each year of study and is adjusted annually. The programme is taught in English.",
+    "must pay tuition fees to the University of Oslo, unless they qualify for an exemption"
+   ]
   },
-  "costs": [
-    {
-      "residency": "non-eu",
-      "currency": "NOK",
-      "tuition_annual": 218000,
-      "academic_year": "2027/2028",
-      "source": "adm",
-      "note": "NOK 218,000 for 2027/2028, for each year of study, adjusted annually."
-    }
+  "o": {
+   "url": "https://www.uio.no/english/studies/programmes/technology-systems/admission/admission-no-norwegian.html",
+   "page": "ca9aa0fe492a",
+   "title": "Admission: Technology Systems, applicants with education from outside Norway | University of Oslo",
+   "organization": "University of Oslo",
+   "quotes": [
+    "In order to be eligible for admission, applicants have to meet the general admission requirements to university studies in Norway, known as the Higher Education Entrance Qualification (HEEQ).",
+    "For certain countries, we require that you document 1 or 2 years of higher education in addition to upper secondary school.",
+    "You must provide documentation of the following subjects: mathematics equivalent to Mathematics R1 in Norwegian upper secondary school, equivalent to AS-levels in the British system, and an additional science subject , for instance physics, chemistry or biology, equivalent to A-levels in the British system",
+    "You must document English proficiency equivalent to the grade 4 in the English foundational course in Norwegian upper secondary school.",
+    "Most international applicants must take an English test."
+   ]
+  }
+ },
+ "program": {
+  "name": "Technology Systems: Science and Engineering",
+  "degree_type": "Bachelor",
+  "field": "Engineering",
+  "faculty": "",
+  "duration_years": 3,
+  "duration_source": "course",
+  "languages": [
+   "en"
   ],
-  "admissions": []
+  "entry_year": "2027/2028",
+  "platform": "",
+  "source": "course",
+  "summary": "Technology Systems: Science and Engineering (bachelor), University of Oslo; 3 years, 180 ECTS, taught in English.",
+  "application_requirements": []
+ },
+ "costs": [
+  {
+   "residency": "non-eu",
+   "currency": "NOK",
+   "tuition_annual": 218000,
+   "academic_year": "2027/2028",
+   "source": "adm",
+   "note": "NOK 218,000 for 2027/2028, for each year of study, adjusted annually."
+  }
+ ],
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "o",
+   "threshold": "Oslo publishes no minimum grade. You must meet Norway's general admission requirements (the Higher Education Entrance Qualification); for certain countries 1 or 2 years of higher education are also required (check hkdir.no). This programme also requires mathematics equivalent to Norwegian Mathematics R1 (British AS-level) and one more science, such as physics, chemistry or biology, equivalent to an A-level.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Approved English test or exam",
+    "source": "o",
+    "min_score": "Equivalent to grade 4 in Norway's upper secondary English foundation course.",
+    "notes": "Most international applicants must take an English test."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "o",
+   "threshold": "Oslo publishes no minimum grade. You must meet Norway's general admission requirements (the Higher Education Entrance Qualification); for certain countries 1 or 2 years of higher education are also required (check hkdir.no). This programme also requires mathematics equivalent to Norwegian Mathematics R1 (British AS-level) and one more science, such as physics, chemistry or biology, equivalent to an A-level.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Approved English test or exam",
+    "source": "o",
+    "min_score": "Equivalent to grade 4 in Norway's upper secondary English foundation course.",
+    "notes": "Most international applicants must take an English test."
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "o",
+   "threshold": "Oslo publishes no minimum grade. You must meet Norway's general admission requirements (the Higher Education Entrance Qualification); for certain countries 1 or 2 years of higher education are also required (check hkdir.no). This programme also requires mathematics equivalent to Norwegian Mathematics R1 (British AS-level) and one more science, such as physics, chemistry or biology, equivalent to an A-level.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Approved English test or exam",
+    "source": "o",
+    "min_score": "Equivalent to grade 4 in Norway's upper secondary English foundation course.",
+    "notes": "Most international applicants must take an English test."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "o",
+   "threshold": "Oslo publishes no minimum grade. You must meet Norway's general admission requirements (the Higher Education Entrance Qualification); for certain countries 1 or 2 years of higher education are also required (check hkdir.no). This programme also requires mathematics equivalent to Norwegian Mathematics R1 (British AS-level) and one more science, such as physics, chemistry or biology, equivalent to an A-level.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Approved English test or exam",
+    "source": "o",
+    "min_score": "Equivalent to grade 4 in Norway's upper secondary English foundation course.",
+    "notes": "Most international applicants must take an English test."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "o",
+   "threshold": "Oslo publishes no minimum grade. You must meet Norway's general admission requirements (the Higher Education Entrance Qualification); for certain countries 1 or 2 years of higher education are also required (check hkdir.no). This programme also requires mathematics equivalent to Norwegian Mathematics R1 (British AS-level) and one more science, such as physics, chemistry or biology, equivalent to an A-level.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Approved English test or exam",
+    "source": "o",
+    "min_score": "Equivalent to grade 4 in Norway's upper secondary English foundation course.",
+    "notes": "Most international applicants must take an English test."
+   }
+  }
+ ]
 }

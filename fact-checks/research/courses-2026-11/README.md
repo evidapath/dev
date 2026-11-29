@@ -669,3 +669,7 @@ page states the length with a figure (builder checks the number).
 Held (reasons in the queue): Seoul National, Copenhagen, Toulouse, UAB, Complutense, UNAM, Unicamp, Utah.
 Remaining todo entries are blocked (403), unpublished for 2027, in currencies the app can't convert (SAR, LBP,
 EGP, IRR), or Spanish/French catalogues without a checkable length.
+
+## 2026-11-29: entry requirements for 44 universities
+
+See `fact-checks/research/admissions-2026-11/README.md`. Pending files: `fact-checks/pending/2026-11-29-adm-*.ndjson` (57 files, dry-run HTTP 200).

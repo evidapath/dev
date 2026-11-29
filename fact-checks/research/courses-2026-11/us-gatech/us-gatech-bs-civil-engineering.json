@@ -1,41 +1,168 @@
 {
-  "uni": "us-gatech",
-  "slug": "bs-civil-engineering",
-  "sources": {
-    "course": {
-      "url": "https://catalog.gatech.edu/programs/",
-      "page": "ad4c90c03899",
-      "title": "Programs | Georgia Tech Catalog",
-      "organization": "Georgia Institute of Technology",
-      "quotes": [
-        "Programs | Georgia Tech Catalog",
-        "2026-2027 Edition",
-        "Civil Engineering. BS , MS , PhD"
-      ]
+ "uni": "us-gatech",
+ "slug": "bs-civil-engineering",
+ "sources": {
+  "course": {
+   "url": "https://catalog.gatech.edu/programs/",
+   "page": "ad4c90c03899",
+   "title": "Programs | Georgia Tech Catalog",
+   "organization": "Georgia Institute of Technology",
+   "quotes": [
+    "Programs | Georgia Tech Catalog",
+    "2026-2027 Edition",
+    "Civil Engineering. BS , MS , PhD"
+   ]
+  },
+  "g": {
+   "url": "https://admission.gatech.edu/international/first-year",
+   "page": "4a0a95260a13",
+   "title": "International First-Year Admission | Georgia Tech Undergraduate Admission",
+   "organization": "Georgia Institute of Technology",
+   "quotes": [
+    "There is no minimum IB score needed to apply, but to be competitive, students should have mostly scores of 6 and 7.",
+    "To be competitive for admission, students should be on track to complete at least 3 full A-levels before enrolling at Georgia Tech.",
+    "The University System of Georgia requires that all international applicants demonstrate English proficiency using one of the USG approved methods ."
+   ]
+  },
+  "t": {
+   "url": "https://admission.gatech.edu/first-year/standardized-tests",
+   "page": "ab23fef26426",
+   "title": "Standardized Tests | Georgia Tech Undergraduate Admission",
+   "organization": "Georgia Institute of Technology",
+   "quotes": [
+    "In order to complete your application, you must submit either an SAT or ACT test score.",
+    "Keep in mind that in our holistic review process , tests are only one of many factors used to make admission decisions."
+   ]
+  }
+ },
+ "program": {
+  "name": "Civil Engineering",
+  "degree_type": "BS",
+  "field": "Civil Engineering",
+  "faculty": "Georgia Institute of Technology",
+  "duration_years": 4,
+  "languages": [
+   "en"
+  ],
+  "entry_year": "2026-27",
+  "platform": "",
+  "source": "course",
+  "summary": "Civil Engineering (BS), Georgia Institute of Technology; same college fees as the university's other majors.",
+  "application_requirements": []
+ },
+ "college": {
+  "from": "program-us-gatech-bs-computer-science",
+  "quote": "Programs | Georgia Tech Catalog",
+  "copy": [
+   "costs"
+  ]
+ },
+ "costs": [],
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": [
+    "g",
+    "t"
+   ],
+   "threshold": "Georgia Tech publishes no minimum grades: review is holistic. Every first-year applicant must submit an SAT or ACT score. There's no minimum IB score to apply; to be competitive, have mostly 6s and 7s.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
     }
+   ],
+   "english": {
+    "test_name": "A University System of Georgia approved method",
+    "source": "g",
+    "min_score": "Not listed on this page: use one of the USG-approved methods.",
+    "notes": ""
+   }
   },
-  "program": {
-    "name": "Civil Engineering",
-    "degree_type": "BS",
-    "field": "Civil Engineering",
-    "faculty": "Georgia Institute of Technology",
-    "duration_years": 4,
-    "languages": [
-      "en"
-    ],
-    "entry_year": "2026-27",
-    "platform": "",
-    "source": "course",
-    "summary": "Civil Engineering (BS), Georgia Institute of Technology; same college fees as the university's other majors.",
-    "application_requirements": []
+  {
+   "curriculum": "a-level",
+   "source": [
+    "g",
+    "t"
+   ],
+   "threshold": "Georgia Tech publishes no minimum grades: review is holistic. Every first-year applicant must submit an SAT or ACT score. To be competitive, be on track to complete at least 3 full A-levels before enrolling.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "A University System of Georgia approved method",
+    "source": "g",
+    "min_score": "Not listed on this page: use one of the USG-approved methods.",
+    "notes": ""
+   }
   },
-  "college": {
-    "from": "program-us-gatech-bs-computer-science",
-    "quote": "Programs | Georgia Tech Catalog",
-    "copy": [
-      "costs"
-    ]
+  {
+   "curriculum": "us-hs",
+   "source": [
+    "g",
+    "t"
+   ],
+   "threshold": "Georgia Tech publishes no minimum grades: review is holistic. Every first-year applicant must submit an SAT or ACT score.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "A University System of Georgia approved method",
+    "source": "g",
+    "min_score": "Not listed on this page: use one of the USG-approved methods.",
+    "notes": ""
+   }
   },
-  "costs": [],
-  "admissions": []
+  {
+   "curriculum": "cbse",
+   "source": [
+    "g",
+    "t"
+   ],
+   "threshold": "Georgia Tech publishes no minimum grades: review is holistic. Every first-year applicant must submit an SAT or ACT score.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "A University System of Georgia approved method",
+    "source": "g",
+    "min_score": "Not listed on this page: use one of the USG-approved methods.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": [
+    "g",
+    "t"
+   ],
+   "threshold": "Georgia Tech publishes no minimum grades: review is holistic. Every first-year applicant must submit an SAT or ACT score.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "A University System of Georgia approved method",
+    "source": "g",
+    "min_score": "Not listed on this page: use one of the USG-approved methods.",
+    "notes": ""
+   }
+  }
+ ]
 }

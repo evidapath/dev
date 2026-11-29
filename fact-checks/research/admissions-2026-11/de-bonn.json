@@ -1,0 +1,54 @@
+{
+ "uni": "de-bonn",
+ "replace": true,
+ "sources": {
+  "b": {
+   "page": "3214d133c7d2",
+   "title": "Applications from International Students | University of Bonn",
+   "organization": "University of Bonn",
+   "quotes": [
+    "Check whether your university entrance qualification is sufficient for your chosen degree program at the University of Bonn by visiting the following website: www.anabin.kmk.org or the database on admission requirements of the DAAD",
+    "All programs awarding a bachelor’s, state examination or Church degree require German language proficiency DSH level 2, CEFR level C1, as per DSH examination regulations.",
+    "For the application, proof of German language proficiency at level B2 CEFR is required.",
+    "Must always submit an application, including for degree programs without admission restrictions."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "b",
+   "threshold": "Bonn publishes no minimum grade here. Your school-leaving qualification must count as a university entrance qualification for this degree: check it on anabin (www.anabin.kmk.org) or the DAAD admission database. All bachelor's programmes are taught in German and require German C1 (DSH level 2) to enrol; German B2 is needed to apply. Applicants from outside the European Union and European Economic Area must always apply, even for programmes without admission restrictions.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "a-level",
+   "source": "b",
+   "threshold": "Bonn publishes no minimum grade here. Your school-leaving qualification must count as a university entrance qualification for this degree: check it on anabin (www.anabin.kmk.org) or the DAAD admission database. All bachelor's programmes are taught in German and require German C1 (DSH level 2) to enrol; German B2 is needed to apply. Applicants from outside the European Union and European Economic Area must always apply, even for programmes without admission restrictions.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "b",
+   "threshold": "Bonn publishes no minimum grade here. Your school-leaving qualification must count as a university entrance qualification for this degree: check it on anabin (www.anabin.kmk.org) or the DAAD admission database. All bachelor's programmes are taught in German and require German C1 (DSH level 2) to enrol; German B2 is needed to apply. Applicants from outside the European Union and European Economic Area must always apply, even for programmes without admission restrictions.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "cbse",
+   "source": "b",
+   "threshold": "Bonn publishes no minimum grade here. Your school-leaving qualification must count as a university entrance qualification for this degree: check it on anabin (www.anabin.kmk.org) or the DAAD admission database. All bachelor's programmes are taught in German and require German C1 (DSH level 2) to enrol; German B2 is needed to apply. Applicants from outside the European Union and European Economic Area must always apply, even for programmes without admission restrictions.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "international-other",
+   "source": "b",
+   "threshold": "Bonn publishes no minimum grade here. Your school-leaving qualification must count as a university entrance qualification for this degree: check it on anabin (www.anabin.kmk.org) or the DAAD admission database. All bachelor's programmes are taught in German and require German C1 (DSH level 2) to enrol; German B2 is needed to apply. Applicants from outside the European Union and European Economic Area must always apply, even for programmes without admission restrictions.",
+   "required_subjects": [],
+   "tests": []
+  }
+ ]
+}

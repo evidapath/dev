@@ -297,9 +297,20 @@ function academicFit(
   // "IB" as a whole word, so "TOEFL iBT 70" isn't read as an IB score; and
   // only totals an IB Diploma can have (24–45). "24 of 45 points" means 24: the
   // 45 is the scale, not the requirement.
+  // A score scale isn't an IB requirement: skip "a maximum score of 40 points", "max. 40 points"
+  // and "0–40 points" (an entrance-exam marking scale), keep "Computing Science: 26 points".
   const ibMatch =
     text.match(/\b(\d{2})\s*(?:of|out of|\/)\s*45\b/i) ??
-    text.match(/\bIB\b(?: Diploma)?[^0-9.;]{0,25}?(\d{2})\b|\b(\d{2})\s*(?:IB\s*)?points/i);
+    [
+      ...text.matchAll(
+        /\bIB\b(?: Diploma)?[^0-9.;]{0,25}?(\d{2})\b|\b(\d{2})\s*(?:IB\s*)?points/gi,
+      ),
+    ].find((m) => {
+      if (!m[2]) return true;
+      const before = text.slice(Math.max(0, (m.index ?? 0) - 30), m.index ?? 0);
+      return !/max/i.test(before) && !/\b0\s*[–-]\s*$/.test(before);
+    }) ??
+    null;
   const ibTotal = ibMatch ? Number(ibMatch[1] ?? ibMatch[2]) : 0;
   const ibReq = ibTotal >= 24 && ibTotal <= 45 ? ibMatch : null;
   const alReq = plain.match(/\b((?:A\*|[A-E]){3})\b/);

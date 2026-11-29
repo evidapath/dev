@@ -1,0 +1,84 @@
+{
+ "uni": "cn-xjtu",
+ "replace": true,
+ "sources": {
+  "x": {
+   "page": "d4730794fd93",
+   "title": "Undergraduate programs for international students | Xi'an Jiaotong University",
+   "organization": "Xi'an Jiaotong University",
+   "quotes": [
+    "Under the age of 25 and in good health.",
+    "High school / senior secondary or advanced diploma (Applicants who are still in the last year of high school can provide the expected graduation certificate for applying while the official diploma must be provided before enrollment)",
+    "Proficiency must be above HSK 4 or equivalent.",
+    "IELTS 6.0 or TOEFL 80 (or above), or other equivalent English proficiency certificates recognized by our university are accepted."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "x",
+   "threshold": "Xi'an Jiaotong publishes no minimum grade: you need a high school / senior secondary diploma (an expected-graduation certificate is fine when applying) and must be under 25.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "x",
+    "min_score": "Chinese-taught: above HSK 4. English-taught: IELTS 6.0 or TOEFL 80 or above.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "x",
+   "threshold": "Xi'an Jiaotong publishes no minimum grade: you need a high school / senior secondary diploma (an expected-graduation certificate is fine when applying) and must be under 25.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "x",
+    "min_score": "Chinese-taught: above HSK 4. English-taught: IELTS 6.0 or TOEFL 80 or above.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "x",
+   "threshold": "Xi'an Jiaotong publishes no minimum grade: you need a high school / senior secondary diploma (an expected-graduation certificate is fine when applying) and must be under 25.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "x",
+    "min_score": "Chinese-taught: above HSK 4. English-taught: IELTS 6.0 or TOEFL 80 or above.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "x",
+   "threshold": "Xi'an Jiaotong publishes no minimum grade: you need a high school / senior secondary diploma (an expected-graduation certificate is fine when applying) and must be under 25.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "x",
+    "min_score": "Chinese-taught: above HSK 4. English-taught: IELTS 6.0 or TOEFL 80 or above.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "x",
+   "threshold": "Xi'an Jiaotong publishes no minimum grade: you need a high school / senior secondary diploma (an expected-graduation certificate is fine when applying) and must be under 25.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "x",
+    "min_score": "Chinese-taught: above HSK 4. English-taught: IELTS 6.0 or TOEFL 80 or above.",
+    "notes": ""
+   }
+  }
+ ]
+}

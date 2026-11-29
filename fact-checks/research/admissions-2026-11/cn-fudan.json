@@ -1,0 +1,54 @@
+{
+ "uni": "cn-fudan",
+ "replace": true,
+ "sources": {
+  "f": {
+   "page": "86b2c4d13ead",
+   "title": "Entry Requirements | UIPE, School of Economics, Fudan University",
+   "organization": "Fudan University",
+   "quotes": [
+    "Eligibility requirements: 1.",
+    "Age requirement: 18 or above 2.",
+    "Bachelor's candidate 3.",
+    "Holders of foreign passports"
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "f",
+   "threshold": "Fudan's School of Economics page lists only these eligibility requirements: age 18 or above, applying as a bachelor's candidate, and holding a foreign passport. No minimum grade or test score is published there.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "a-level",
+   "source": "f",
+   "threshold": "Fudan's School of Economics page lists only these eligibility requirements: age 18 or above, applying as a bachelor's candidate, and holding a foreign passport. No minimum grade or test score is published there.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "f",
+   "threshold": "Fudan's School of Economics page lists only these eligibility requirements: age 18 or above, applying as a bachelor's candidate, and holding a foreign passport. No minimum grade or test score is published there.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "cbse",
+   "source": "f",
+   "threshold": "Fudan's School of Economics page lists only these eligibility requirements: age 18 or above, applying as a bachelor's candidate, and holding a foreign passport. No minimum grade or test score is published there.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "international-other",
+   "source": "f",
+   "threshold": "Fudan's School of Economics page lists only these eligibility requirements: age 18 or above, applying as a bachelor's candidate, and holding a foreign passport. No minimum grade or test score is published there.",
+   "required_subjects": [],
+   "tests": []
+  }
+ ]
+}

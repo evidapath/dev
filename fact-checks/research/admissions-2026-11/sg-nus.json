@@ -1,0 +1,64 @@
+{
+ "uni": "sg-nus",
+ "sources": {
+  "adm_ib": {
+   "page": "e3305bd178f9",
+   "title": "IB Diploma: Admission Requirements | NUS Office of Admissions",
+   "organization": "National University of Singapore",
+   "quotes": [
+    "Applicants, regardless of nationality, may apply for undergraduate admissions with their International Baccalaureate (IB) Diploma.",
+    "English must be one of the subjects taken at the IB examination.",
+    "Admission will be considered holistically based on academic merit, non-academic achievements, and additional interviews/tests (if required) as well as open competition among all eligible applicants.",
+    "Applicants must meet the programme prerequisites for the programmes that they are applying for."
+   ]
+  },
+  "adm_intl": {
+   "page": "6601bd08b591",
+   "title": "International Qualifications for Foreigners: Admission Requirements | NUS Office of Admissions",
+   "organization": "National University of Singapore",
+   "quotes": [
+    "Applicants must have completed or will be completing high school with at least 12 years of general education by July in the year of application.",
+    "You must also meet the Programme Prerequisites for the programmes that you are applying to."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "adm_ib",
+   "threshold": "NUS publishes no minimum IB score for international applicants: admission is holistic (academic merit, non-academic achievements, interviews/tests where required) in open competition. English must be one of your IB subjects, and you must meet the programme prerequisites.",
+   "required_subjects": [
+    "English (one of the IB subjects)"
+   ],
+   "tests": []
+  },
+  {
+   "curriculum": "a-level",
+   "source": "adm_intl",
+   "threshold": "Foreign high-school qualifications: NUS publishes no minimum grade. You need at least 12 years of general education by July of the application year and must meet the programme prerequisites. (NUS's published grade profiles cover Singapore-Cambridge A-Levels only.)",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "adm_intl",
+   "threshold": "Foreign high-school qualifications: NUS publishes no minimum grade. You need at least 12 years of general education by July of the application year and must meet the programme prerequisites. (NUS's published grade profiles cover Singapore-Cambridge A-Levels only.)",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "cbse",
+   "source": "adm_intl",
+   "threshold": "Foreign high-school qualifications: NUS publishes no minimum grade. You need at least 12 years of general education by July of the application year and must meet the programme prerequisites. (NUS's published grade profiles cover Singapore-Cambridge A-Levels only.)",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "international-other",
+   "source": "adm_intl",
+   "threshold": "Foreign high-school qualifications: NUS publishes no minimum grade. You need at least 12 years of general education by July of the application year and must meet the programme prerequisites. (NUS's published grade profiles cover Singapore-Cambridge A-Levels only.)",
+   "required_subjects": [],
+   "tests": []
+  }
+ ]
+}

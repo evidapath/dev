@@ -1,74 +1,202 @@
 {
-  "uni": "us-yale",
-  "slug": "bs-computer-science",
-  "sources": {
-    "course": {
-      "url": "https://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/",
-      "page": "ae4a4353955d",
-      "title": "Computer Science < Yale University",
-      "organization": "Yale University",
-      "quotes": [
-        "B.S. degree program The B.S. degree program requires a total of twelve term courses"
-      ]
-    },
-    "reg": {
-      "url": "https://catalog.yale.edu/ycps/academic-regulations/requirements-for-ba-bs-degree/",
-      "page": "3028e6247def",
-      "title": "Requirements for the B.A. or B.S. Degree < Yale University",
-      "organization": "Yale University",
-      "quotes": [
-        "A. Requirements for the B.A. or B.S. Degree < Yale University",
-        "A student may normally complete no more than eight terms of enrollment in order to fulfill these requirements.",
-        "while the student was enrolled as a secondary school student in the New Haven area"
-      ]
-    },
-    "coa": {
-      "url": "https://finaid.yale.edu/coa",
-      "page": "a765a3f85e9e",
-      "title": "Cost of Attendance | Yale Undergraduate Financial Aid",
-      "organization": "Yale University",
-      "quotes": [
-        "2026-27 Estimated Cost of Attendance for Yale Undergraduate Students $72,500 Tuition $185 Student Activity Fee $12,080 Housing $9,520 Food",
-        "Planning for Four Years As you plan ahead for the next four years"
-      ]
-    }
+ "uni": "us-yale",
+ "slug": "bs-computer-science",
+ "sources": {
+  "course": {
+   "url": "https://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/",
+   "page": "ae4a4353955d",
+   "title": "Computer Science < Yale University",
+   "organization": "Yale University",
+   "quotes": [
+    "B.S. degree program The B.S. degree program requires a total of twelve term courses"
+   ]
   },
-  "program": {
-    "name": "Computer Science",
-    "degree_type": "B.S.",
-    "field": "Computer Science",
-    "faculty": "",
-    "duration_years": 4,
-    "duration_source": "coa",
-    "languages": [
-      "en"
-    ],
-    "entry_year": "2026-27",
-    "platform": "",
-    "source": "course",
-    "summary": "Computer Science B.S., Yale College; eight terms of enrollment (four years).",
-    "application_requirements": []
+  "reg": {
+   "url": "https://catalog.yale.edu/ycps/academic-regulations/requirements-for-ba-bs-degree/",
+   "page": "3028e6247def",
+   "title": "Requirements for the B.A. or B.S. Degree < Yale University",
+   "organization": "Yale University",
+   "quotes": [
+    "A. Requirements for the B.A. or B.S. Degree < Yale University",
+    "A student may normally complete no more than eight terms of enrollment in order to fulfill these requirements.",
+    "while the student was enrolled as a secondary school student in the New Haven area"
+   ]
   },
-  "costs": [
-    {
-      "residency": "international",
-      "currency": "USD",
-      "tuition_annual": 72500,
-      "academic_year": "2026-27",
-      "source": "coa",
-      "note": "Tuition $72,500 (2026-27); student activity fee $185 is separate.",
-      "living": {
-        "monthly": [],
-        "months": 12,
-        "yearly": [
-          12080,
-          9520
-        ],
-        "source": "coa",
-        "kind": "genuine_cost_of_living_estimate",
-        "note": "Yale College 2026-27: housing $12,080 + food $9,520 = $21,600 (our calculation)."
-      }
-    }
+  "coa": {
+   "url": "https://finaid.yale.edu/coa",
+   "page": "a765a3f85e9e",
+   "title": "Cost of Attendance | Yale Undergraduate Financial Aid",
+   "organization": "Yale University",
+   "quotes": [
+    "2026-27 Estimated Cost of Attendance for Yale Undergraduate Students $72,500 Tuition $185 Student Activity Fee $12,080 Housing $9,520 Food",
+    "Planning for Four Years As you plan ahead for the next four years"
+   ]
+  },
+  "t": {
+   "url": "https://admissions.yale.edu/standardized-testing",
+   "page": "abaad9c33cfb",
+   "title": "Standardized Testing | Yale Admissions",
+   "organization": "Yale University",
+   "quotes": [
+    "All first-year and transfer applicants must include scores from the ACT or SAT.",
+    "Applicants may submit predicted IB scores, if available, but these are not required.",
+    "If you are a non-native English speaker without two or more years of enrollment in an English-medium school, you are required to submit scores from an English proficiency test, in addition to fulfilling Yale’s standardized testing requirement with ACT or SAT scores.",
+    "Yale’s most competitive applicants have IELTS scores of 7 or higher.",
+    "Yale’s most competitive applicants have DET scores of at least 120."
+   ]
+  },
+  "i": {
+   "url": "https://admissions.yale.edu/international",
+   "page": "9a49ae446373",
+   "title": "International Students | Yale Admissions",
+   "organization": "Yale University",
+   "quotes": [
+    "Scores from other exams, including international leaving exams or English proficiency exams will not fulfill Yale’s testing requirement."
+   ]
+  }
+ },
+ "program": {
+  "name": "Computer Science",
+  "degree_type": "B.S.",
+  "field": "Computer Science",
+  "faculty": "",
+  "duration_years": 4,
+  "duration_source": "coa",
+  "languages": [
+   "en"
   ],
-  "admissions": []
+  "entry_year": "2026-27",
+  "platform": "",
+  "source": "course",
+  "summary": "Computer Science B.S., Yale College; eight terms of enrollment (four years).",
+  "application_requirements": []
+ },
+ "costs": [
+  {
+   "residency": "international",
+   "currency": "USD",
+   "tuition_annual": 72500,
+   "academic_year": "2026-27",
+   "source": "coa",
+   "note": "Tuition $72,500 (2026-27); student activity fee $185 is separate.",
+   "living": {
+    "monthly": [],
+    "months": 12,
+    "yearly": [
+     12080,
+     9520
+    ],
+    "source": "coa",
+    "kind": "genuine_cost_of_living_estimate",
+    "note": "Yale College 2026-27: housing $12,080 + food $9,520 = $21,600 (our calculation)."
+   }
+  }
+ ],
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": [
+    "t",
+    "i"
+   ],
+   "threshold": "Yale publishes no minimum grades: review is holistic. Every first-year applicant must send SAT or ACT scores; international leaving exams (IB, A-levels, national exams) don't replace them. Predicted IB scores may be sent but aren't required.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "English proficiency test (if not 2+ years in an English-medium school)",
+    "source": "t",
+    "min_score": "No minimum published. Yale's most competitive applicants have IELTS 7 or higher, or Duolingo 120 or higher.",
+    "notes": "Required for non-native speakers without two or more years in an English-medium school."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": [
+    "t",
+    "i"
+   ],
+   "threshold": "Yale publishes no minimum grades: review is holistic. Every first-year applicant must send SAT or ACT scores; international leaving exams (IB, A-levels, national exams) don't replace them. Predicted IB scores may be sent but aren't required.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "English proficiency test (if not 2+ years in an English-medium school)",
+    "source": "t",
+    "min_score": "No minimum published. Yale's most competitive applicants have IELTS 7 or higher, or Duolingo 120 or higher.",
+    "notes": "Required for non-native speakers without two or more years in an English-medium school."
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": [
+    "t",
+    "i"
+   ],
+   "threshold": "Yale publishes no minimum grades: review is holistic. Every first-year applicant must send SAT or ACT scores; international leaving exams (IB, A-levels, national exams) don't replace them. Predicted IB scores may be sent but aren't required.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "English proficiency test (if not 2+ years in an English-medium school)",
+    "source": "t",
+    "min_score": "No minimum published. Yale's most competitive applicants have IELTS 7 or higher, or Duolingo 120 or higher.",
+    "notes": "Required for non-native speakers without two or more years in an English-medium school."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": [
+    "t",
+    "i"
+   ],
+   "threshold": "Yale publishes no minimum grades: review is holistic. Every first-year applicant must send SAT or ACT scores; international leaving exams (IB, A-levels, national exams) don't replace them. Predicted IB scores may be sent but aren't required.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "English proficiency test (if not 2+ years in an English-medium school)",
+    "source": "t",
+    "min_score": "No minimum published. Yale's most competitive applicants have IELTS 7 or higher, or Duolingo 120 or higher.",
+    "notes": "Required for non-native speakers without two or more years in an English-medium school."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": [
+    "t",
+    "i"
+   ],
+   "threshold": "Yale publishes no minimum grades: review is holistic. Every first-year applicant must send SAT or ACT scores; international leaving exams (IB, A-levels, national exams) don't replace them. Predicted IB scores may be sent but aren't required.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "English proficiency test (if not 2+ years in an English-medium school)",
+    "source": "t",
+    "min_score": "No minimum published. Yale's most competitive applicants have IELTS 7 or higher, or Duolingo 120 or higher.",
+    "notes": "Required for non-native speakers without two or more years in an English-medium school."
+   }
+  }
+ ]
 }

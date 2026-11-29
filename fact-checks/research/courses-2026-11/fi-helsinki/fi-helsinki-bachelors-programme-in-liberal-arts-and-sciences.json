@@ -1,54 +1,165 @@
 {
-  "uni": "fi-helsinki",
-  "slug": "bachelors-programme-in-liberal-arts-and-sciences",
-  "sources": {
-    "course": {
-      "url": "https://www.helsinki.fi/en/degree-programmes/liberal-arts-and-sciences-bachelors-programme",
-      "page": "24e26772c0eb",
-      "title": "Liberal Arts and Sciences | Bachelor's programme | University of Helsinki",
-      "organization": "University of Helsinki",
-      "quotes": [
-        "Scope of studies and length 180 ECTS credits, 3 years Degree level Bachelor Language English Tuition fee per year (only non-EU/EEA citizens) 13 000 EUR"
-      ]
-    },
-    "fees": {
-      "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
-      "page": "d0f37d5a667d",
-      "title": "Tuition fees and scholarship programme | University of Helsinki",
-      "organization": "University of Helsinki",
-      "quotes": [
-        "The fee for the English-language bachelor's programmes is 13,000 EUR per academic year."
-      ]
-    }
+ "uni": "fi-helsinki",
+ "slug": "bachelors-programme-in-liberal-arts-and-sciences",
+ "sources": {
+  "course": {
+   "url": "https://www.helsinki.fi/en/degree-programmes/liberal-arts-and-sciences-bachelors-programme",
+   "page": "24e26772c0eb",
+   "title": "Liberal Arts and Sciences | Bachelor's programme | University of Helsinki",
+   "organization": "University of Helsinki",
+   "quotes": [
+    "Scope of studies and length 180 ECTS credits, 3 years Degree level Bachelor Language English Tuition fee per year (only non-EU/EEA citizens) 13 000 EUR"
+   ]
   },
-  "program": {
-    "name": "Bachelor's Programme in Liberal Arts and Sciences",
-    "degree_type": "Bachelor",
-    "field": "Liberal Arts",
-    "faculty": "",
-    "duration_years": 3,
-    "duration_source": "course",
-    "languages": [
-      "en"
-    ],
-    "entry_year": "2027",
-    "platform": "",
-    "source": "course",
-    "summary": "Bachelor's Programme in Liberal Arts and Sciences, University of Helsinki; 180 ECTS credits, 3 years, taught in English.",
-    "application_requirements": []
+  "fees": {
+   "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+   "page": "d0f37d5a667d",
+   "title": "Tuition fees and scholarship programme | University of Helsinki",
+   "organization": "University of Helsinki",
+   "quotes": [
+    "The fee for the English-language bachelor's programmes is 13,000 EUR per academic year."
+   ]
   },
-  "costs": [
-    {
-      "residency": "non-eu",
-      "currency": "EUR",
-      "tuition_annual": 13000,
-      "academic_year": "2027 entry",
-      "source": [
-        "course",
-        "fees"
-      ],
-      "note": "Non-EU/EEA citizens: €13,000 a year; EU/EEA citizens pay no tuition fee."
-    }
+  "h": {
+   "url": "https://www.helsinki.fi/en/degree-programmes/science-bachelors-programme/admissions",
+   "page": "b40c31c5a9ef",
+   "title": "Admissions | Science | Bachelor's Programme | University of Helsinki",
+   "organization": "University of Helsinki",
+   "quotes": [
+    "You can apply if you: have completed (or will complete by the given date) the studies (a high school diploma) that provide eligibility for higher education in Finland.",
+    "Finnish matriculation examination International Baccalaureate diploma European Baccalaureate diploma Reifeprüfung or Deutsches Internationales Abitur examination in Finland",
+    "Admission is based on the scores of your SAT or ACT tests.",
+    "Admission is based on your matriculation examination or equivalent.",
+    "You can find full application instructions on our website and the admission criteria for both admission groups on the Finnish national education portal Studyinfo.fi.",
+    "Yes (Admission Group 2)",
+    "No (Admission Group 1)"
+   ]
+  },
+  "e": {
+   "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-bachelors-programmes/proving-your-english-language-skills",
+   "page": "27019d0a9bc8",
+   "title": "Proving your English language skills: Bachelor's programmes | University of Helsinki",
+   "organization": "University of Helsinki",
+   "quotes": [
+    "If your IB examination has been completed in a language other than English, you can prove your language skills with the the following grades: English as the A1 language with a minimum grade of 2.",
+    "English as the A2 language with a minimum grade of 5."
+   ]
+  }
+ },
+ "program": {
+  "name": "Bachelor's Programme in Liberal Arts and Sciences",
+  "degree_type": "Bachelor",
+  "field": "Liberal Arts",
+  "faculty": "",
+  "duration_years": 3,
+  "duration_source": "course",
+  "languages": [
+   "en"
   ],
-  "admissions": []
+  "entry_year": "2027",
+  "platform": "",
+  "source": "course",
+  "summary": "Bachelor's Programme in Liberal Arts and Sciences, University of Helsinki; 180 ECTS credits, 3 years, taught in English.",
+  "application_requirements": []
+ },
+ "costs": [
+  {
+   "residency": "non-eu",
+   "currency": "EUR",
+   "tuition_annual": 13000,
+   "academic_year": "2027 entry",
+   "source": [
+    "course",
+    "fees"
+   ],
+   "note": "Non-EU/EEA citizens: €13,000 a year; EU/EEA citizens pay no tuition fee."
+  }
+ ],
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "h",
+   "threshold": "Helsinki: IB Diploma holders apply in Admission Group 2, where admission is based on your diploma grades. Criteria are on Studyinfo.fi; this page publishes no minimum.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "English test or qualifying school English",
+    "source": "e",
+    "min_score": "IB taken in another language: English A1 grade 2 or higher, or English A2 grade 5 or higher; other routes on Helsinki's English page.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "h",
+   "threshold": "Helsinki: without a Finnish matriculation, IB, EB or Reifeprüfung diploma you apply in Admission Group 1, where admission is based on your SAT or ACT scores. You also need a high school diploma that gives eligibility for higher education in Finland. Score criteria are on Studyinfo.fi; this page publishes no minimum.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT (Admission Group 1)",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "English test or qualifying school English",
+    "source": "e",
+    "min_score": "IB taken in another language: English A1 grade 2 or higher, or English A2 grade 5 or higher; other routes on Helsinki's English page.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "h",
+   "threshold": "Helsinki: without a Finnish matriculation, IB, EB or Reifeprüfung diploma you apply in Admission Group 1, where admission is based on your SAT or ACT scores. You also need a high school diploma that gives eligibility for higher education in Finland. Score criteria are on Studyinfo.fi; this page publishes no minimum.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT (Admission Group 1)",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "English test or qualifying school English",
+    "source": "e",
+    "min_score": "IB taken in another language: English A1 grade 2 or higher, or English A2 grade 5 or higher; other routes on Helsinki's English page.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "h",
+   "threshold": "Helsinki: without a Finnish matriculation, IB, EB or Reifeprüfung diploma you apply in Admission Group 1, where admission is based on your SAT or ACT scores. You also need a high school diploma that gives eligibility for higher education in Finland. Score criteria are on Studyinfo.fi; this page publishes no minimum.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT (Admission Group 1)",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "English test or qualifying school English",
+    "source": "e",
+    "min_score": "IB taken in another language: English A1 grade 2 or higher, or English A2 grade 5 or higher; other routes on Helsinki's English page.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "h",
+   "threshold": "Helsinki: without a Finnish matriculation, IB, EB or Reifeprüfung diploma you apply in Admission Group 1, where admission is based on your SAT or ACT scores. You also need a high school diploma that gives eligibility for higher education in Finland. Score criteria are on Studyinfo.fi; this page publishes no minimum.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT (Admission Group 1)",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "English test or qualifying school English",
+    "source": "e",
+    "min_score": "IB taken in another language: English A1 grade 2 or higher, or English A2 grade 5 or higher; other routes on Helsinki's English page.",
+    "notes": ""
+   }
+  }
+ ]
 }

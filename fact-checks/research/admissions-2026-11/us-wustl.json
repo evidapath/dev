@@ -1,0 +1,83 @@
+{
+ "uni": "us-wustl",
+ "replace": true,
+ "sources": {
+  "w": {
+   "page": "71fcaa735c51",
+   "title": "English Testing Requirements | WashU Undergraduate Admissions",
+   "organization": "Washington University in St. Louis",
+   "quotes": [
+    "International students for whom English is a second language are required to submit the TOEFL (Test of English as a Foreign Language), IELTS (International English Language Testing System), or Duolingo English Test .",
+    "For exams taken on January 21, 2026 or later, a minimum score of 5.0 is recommended IELTS Academic score of 7.0 Duolingo score of 130",
+    "Beginning with students applying for Fall 2027 admission, SAT or ACT scores will no longer be accepted in lieu of English proficiency exam scores."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "w",
+   "threshold": "No minimum grades are published on the WashU admissions pages we read. If English is your second language, a TOEFL, IELTS or Duolingo score is required; from Fall 2027 SAT/ACT no longer replaces it.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS Academic / Duolingo",
+    "source": "w",
+    "min_score": "Most competitive applicants: TOEFL 5.0 or above (tests from January 21, 2026); IELTS Academic 7.0; Duolingo 130.",
+    "notes": "Required for international students whose second language is English."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "w",
+   "threshold": "No minimum grades are published on the WashU admissions pages we read. If English is your second language, a TOEFL, IELTS or Duolingo score is required; from Fall 2027 SAT/ACT no longer replaces it.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS Academic / Duolingo",
+    "source": "w",
+    "min_score": "Most competitive applicants: TOEFL 5.0 or above (tests from January 21, 2026); IELTS Academic 7.0; Duolingo 130.",
+    "notes": "Required for international students whose second language is English."
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "w",
+   "threshold": "No minimum grades are published on the WashU admissions pages we read. If English is your second language, a TOEFL, IELTS or Duolingo score is required; from Fall 2027 SAT/ACT no longer replaces it.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS Academic / Duolingo",
+    "source": "w",
+    "min_score": "Most competitive applicants: TOEFL 5.0 or above (tests from January 21, 2026); IELTS Academic 7.0; Duolingo 130.",
+    "notes": "Required for international students whose second language is English."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "w",
+   "threshold": "No minimum grades are published on the WashU admissions pages we read. If English is your second language, a TOEFL, IELTS or Duolingo score is required; from Fall 2027 SAT/ACT no longer replaces it.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS Academic / Duolingo",
+    "source": "w",
+    "min_score": "Most competitive applicants: TOEFL 5.0 or above (tests from January 21, 2026); IELTS Academic 7.0; Duolingo 130.",
+    "notes": "Required for international students whose second language is English."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "w",
+   "threshold": "No minimum grades are published on the WashU admissions pages we read. If English is your second language, a TOEFL, IELTS or Duolingo score is required; from Fall 2027 SAT/ACT no longer replaces it.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL / IELTS Academic / Duolingo",
+    "source": "w",
+    "min_score": "Most competitive applicants: TOEFL 5.0 or above (tests from January 21, 2026); IELTS Academic 7.0; Duolingo 130.",
+    "notes": "Required for international students whose second language is English."
+   }
+  }
+ ]
+}

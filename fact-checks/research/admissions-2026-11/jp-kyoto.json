@@ -1,0 +1,86 @@
+{
+ "uni": "jp-kyoto",
+ "replace": true,
+ "sources": {
+  "k": {
+   "page": "kyoto-iup-2027",
+   "title": "Kyoto iUP Application Guidelines for October 2027 Enrollment (PDF)",
+   "organization": "Kyoto University",
+   "quotes": [
+    "Have completed or be expected to complete at least 12 years of primary to secondary education",
+    "Have been awarded an International Baccalaureate, German Abitur, French Baccalaureate, General Certificate of Education Advanced Level (GCE A Level), International A Levels, or European Baccalaureate by September 30, 2027.",
+    "The first screening will be a careful examination of the application documents and accompanying materials.",
+    "Second Screening (Interview) March 1–March 16, 2027",
+    "Japanese language proficiency is not required at the time of application.",
+    "Either a specified English proficiency test result or Form C is required."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "k",
+   "threshold": "Kyoto iUP publishes no minimum grade. You need at least 12 years of schooling, or an IB, Abitur, French Baccalaureate, GCE/International A Level or European Baccalaureate by September 30, 2027. Selection: document review, then an online interview (March 1–16, 2027). Japanese isn't needed to apply.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Specified English test result or Form C",
+    "source": "k",
+    "min_score": "No minimum stated in these quotes.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "k",
+   "threshold": "Kyoto iUP publishes no minimum grade. You need at least 12 years of schooling, or an IB, Abitur, French Baccalaureate, GCE/International A Level or European Baccalaureate by September 30, 2027. Selection: document review, then an online interview (March 1–16, 2027). Japanese isn't needed to apply.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Specified English test result or Form C",
+    "source": "k",
+    "min_score": "No minimum stated in these quotes.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "k",
+   "threshold": "Kyoto iUP publishes no minimum grade. You need at least 12 years of schooling, or an IB, Abitur, French Baccalaureate, GCE/International A Level or European Baccalaureate by September 30, 2027. Selection: document review, then an online interview (March 1–16, 2027). Japanese isn't needed to apply.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Specified English test result or Form C",
+    "source": "k",
+    "min_score": "No minimum stated in these quotes.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "k",
+   "threshold": "Kyoto iUP publishes no minimum grade. You need at least 12 years of schooling, or an IB, Abitur, French Baccalaureate, GCE/International A Level or European Baccalaureate by September 30, 2027. Selection: document review, then an online interview (March 1–16, 2027). Japanese isn't needed to apply.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Specified English test result or Form C",
+    "source": "k",
+    "min_score": "No minimum stated in these quotes.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "k",
+   "threshold": "Kyoto iUP publishes no minimum grade. You need at least 12 years of schooling, or an IB, Abitur, French Baccalaureate, GCE/International A Level or European Baccalaureate by September 30, 2027. Selection: document review, then an online interview (March 1–16, 2027). Japanese isn't needed to apply.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Specified English test result or Form C",
+    "source": "k",
+    "min_score": "No minimum stated in these quotes.",
+    "notes": ""
+   }
+  }
+ ]
+}

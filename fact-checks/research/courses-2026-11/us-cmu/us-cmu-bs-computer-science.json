@@ -1,64 +1,145 @@
 {
-  "uni": "us-cmu",
-  "slug": "bs-computer-science",
-  "sources": {
-    "course": {
-      "url": "https://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/undergraduatecomputerscience/computer-science-bs/",
-      "page": "a9e52e92cd13",
-      "title": "Computer Science, B.S. < Carnegie Mellon University",
-      "organization": "Carnegie Mellon University",
-      "quotes": [
-        "these students should still be able to complete their degree in four years.",
-        "Carnegie Mellon University 5000 Forbes Avenue Pittsburgh, PA 15213",
-        "School of Computer Science"
-      ]
-    },
-    "coa": {
-      "url": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
-      "page": "cb4224f5dcd9",
-      "title": "2026-2027 Undergraduate Tuition - Student Financial Services - Carnegie Mellon University",
-      "organization": "Carnegie Mellon University",
-      "quotes": [
-        "2026-2027 Undergraduate Tuition & Fees First-Years Entering Fall 2026 Per-Unit Tuition Rate - $969 RESIDENT COMMUTER Tuition $69,702 $69,702 Housing 1 11,700 0 Food 2 7,950 3,976"
-      ]
-    }
+ "uni": "us-cmu",
+ "slug": "bs-computer-science",
+ "sources": {
+  "course": {
+   "url": "https://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/undergraduatecomputerscience/computer-science-bs/",
+   "page": "a9e52e92cd13",
+   "title": "Computer Science, B.S. < Carnegie Mellon University",
+   "organization": "Carnegie Mellon University",
+   "quotes": [
+    "these students should still be able to complete their degree in four years.",
+    "Carnegie Mellon University 5000 Forbes Avenue Pittsburgh, PA 15213",
+    "School of Computer Science"
+   ]
   },
-  "program": {
-    "name": "Computer Science",
-    "degree_type": "B.S.",
-    "field": "Computer Science",
-    "faculty": "School of Computer Science",
-    "duration_years": 4,
-    "duration_source": "course",
-    "languages": [
-      "en"
-    ],
-    "entry_year": "2026-27",
-    "platform": "",
-    "source": "course",
-    "summary": "Computer Science B.S., School of Computer Science, Carnegie Mellon University; four years.",
-    "application_requirements": []
+  "coa": {
+   "url": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
+   "page": "cb4224f5dcd9",
+   "title": "2026-2027 Undergraduate Tuition - Student Financial Services - Carnegie Mellon University",
+   "organization": "Carnegie Mellon University",
+   "quotes": [
+    "2026-2027 Undergraduate Tuition & Fees First-Years Entering Fall 2026 Per-Unit Tuition Rate - $969 RESIDENT COMMUTER Tuition $69,702 $69,702 Housing 1 11,700 0 Food 2 7,950 3,976"
+   ]
   },
-  "costs": [
-    {
-      "residency": "international",
-      "currency": "USD",
-      "tuition_annual": 69702,
-      "academic_year": "2026-27 (first-years entering Fall 2026)",
-      "source": "coa",
-      "note": "Tuition $69,702 for first-years entering Fall 2026; university fees are separate.",
-      "living": {
-        "monthly": [],
-        "months": 12,
-        "yearly": [
-          11700,
-          7950
-        ],
-        "source": "coa",
-        "kind": "genuine_cost_of_living_estimate",
-        "note": "First-year resident 2026-2027: housing $11,700 + food $7,950 = $19,650 (our calculation)."
-      }
-    }
+  "t": {
+   "url": "https://www.cmu.edu/admission/admission/standardized-testing",
+   "page": "87ee5157e4a9",
+   "title": "Standardized Testing | Carnegie Mellon Undergraduate Admission",
+   "organization": "Carnegie Mellon University",
+   "quotes": [
+    "The Griffin School of Computer Science requires an SAT or an ACT score.",
+    "Test flexible means that students are required to submit test scores in order to complete their application, however, they may choose which type of test(s) they prefer to submit.",
+    "Acceptable test options include the SAT, ACT, International Baccalaureate (IB) exam (predicted or actual scores), Advanced Placement, Cambridge A-Level (predicted or actual results) and the French Baccalaureate (predicted or actual scores).",
+    "The College of Fine Arts is test optional and requires portfolios or auditions.",
+    "We require at least a 7.5 overall band score on either the paper-based or computer-delivered Academic Examination",
+    "We require at least a 5 in the overall score and give consideration to those with subscores of 5 and above in each section.",
+    "We require at least a 135 overall score"
+   ]
+  }
+ },
+ "program": {
+  "name": "Computer Science",
+  "degree_type": "B.S.",
+  "field": "Computer Science",
+  "faculty": "School of Computer Science",
+  "duration_years": 4,
+  "duration_source": "course",
+  "languages": [
+   "en"
   ],
-  "admissions": []
+  "entry_year": "2026-27",
+  "platform": "",
+  "source": "course",
+  "summary": "Computer Science B.S., School of Computer Science, Carnegie Mellon University; four years.",
+  "application_requirements": []
+ },
+ "costs": [
+  {
+   "residency": "international",
+   "currency": "USD",
+   "tuition_annual": 69702,
+   "academic_year": "2026-27 (first-years entering Fall 2026)",
+   "source": "coa",
+   "note": "Tuition $69,702 for first-years entering Fall 2026; university fees are separate.",
+   "living": {
+    "monthly": [],
+    "months": 12,
+    "yearly": [
+     11700,
+     7950
+    ],
+    "source": "coa",
+    "kind": "genuine_cost_of_living_estimate",
+    "note": "First-year resident 2026-2027: housing $11,700 + food $7,950 = $19,650 (our calculation)."
+   }
+  }
+ ],
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "t",
+   "threshold": "Carnegie Mellon publishes no minimum grades. Testing depends on the college: Computer Science requires SAT or ACT; Engineering, Dietrich, Heinz Information Systems, Science (MCS) and Tepper are test flexible (send SAT, ACT, IB, AP, A-Level or French Baccalaureate results, predicted or actual); Fine Arts is test optional and requires a portfolio or audition.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo (non-native speakers)",
+    "source": "t",
+    "min_score": "IELTS 7.5 overall; TOEFL iBT 5 overall (new score scale); Duolingo 135.",
+    "notes": "Required minimums."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "t",
+   "threshold": "Carnegie Mellon publishes no minimum grades. Testing depends on the college: Computer Science requires SAT or ACT; Engineering, Dietrich, Heinz Information Systems, Science (MCS) and Tepper are test flexible (send SAT, ACT, IB, AP, A-Level or French Baccalaureate results, predicted or actual); Fine Arts is test optional and requires a portfolio or audition.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo (non-native speakers)",
+    "source": "t",
+    "min_score": "IELTS 7.5 overall; TOEFL iBT 5 overall (new score scale); Duolingo 135.",
+    "notes": "Required minimums."
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "t",
+   "threshold": "Carnegie Mellon publishes no minimum grades. Testing depends on the college: Computer Science requires SAT or ACT; Engineering, Dietrich, Heinz Information Systems, Science (MCS) and Tepper are test flexible (send SAT, ACT, IB, AP, A-Level or French Baccalaureate results, predicted or actual); Fine Arts is test optional and requires a portfolio or audition.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo (non-native speakers)",
+    "source": "t",
+    "min_score": "IELTS 7.5 overall; TOEFL iBT 5 overall (new score scale); Duolingo 135.",
+    "notes": "Required minimums."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "t",
+   "threshold": "Carnegie Mellon publishes no minimum grades. Testing depends on the college: Computer Science requires SAT or ACT; Engineering, Dietrich, Heinz Information Systems, Science (MCS) and Tepper are test flexible (send SAT, ACT, IB, AP, A-Level or French Baccalaureate results, predicted or actual); Fine Arts is test optional and requires a portfolio or audition.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo (non-native speakers)",
+    "source": "t",
+    "min_score": "IELTS 7.5 overall; TOEFL iBT 5 overall (new score scale); Duolingo 135.",
+    "notes": "Required minimums."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "t",
+   "threshold": "Carnegie Mellon publishes no minimum grades. Testing depends on the college: Computer Science requires SAT or ACT; Engineering, Dietrich, Heinz Information Systems, Science (MCS) and Tepper are test flexible (send SAT, ACT, IB, AP, A-Level or French Baccalaureate results, predicted or actual); Fine Arts is test optional and requires a portfolio or audition.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo (non-native speakers)",
+    "source": "t",
+    "min_score": "IELTS 7.5 overall; TOEFL iBT 5 overall (new score scale); Duolingo 135.",
+    "notes": "Required minimums."
+   }
+  }
+ ]
 }

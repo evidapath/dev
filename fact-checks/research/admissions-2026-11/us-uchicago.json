@@ -1,0 +1,84 @@
+{
+ "uni": "us-uchicago",
+ "replace": true,
+ "sources": {
+  "u": {
+   "page": "26c6851c8375",
+   "title": "International Applicants | UChicago College Admissions",
+   "organization": "University of Chicago",
+   "quotes": [
+    "Please do not convert your grades into a 4.0 scaled grade-point average.",
+    "We have a contextual reading process, and on our application, we ask for a large variety of information, from test scores and transcripts to essays to letters of recommendation.",
+    "The University of Chicago only admits students who have demonstrated a superior level of English language competence.",
+    "If you feel as though mastery of the English language is already represented throughout your application, you are not required to submit formal exam scores."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "u",
+   "threshold": "UChicago publishes no minimum grades: applications are read in context (transcripts, test scores, essays, recommendations). Report your grades as your school gives them; don't convert them to a 4-point grade-point scale.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Any English proficiency exam (optional)",
+    "source": "u",
+    "min_score": "No minimum published; UChicago admits only students with a superior level of English.",
+    "notes": "Not required if your application already shows mastery of English."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "u",
+   "threshold": "UChicago publishes no minimum grades: applications are read in context (transcripts, test scores, essays, recommendations). Report your grades as your school gives them; don't convert them to a 4-point grade-point scale.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Any English proficiency exam (optional)",
+    "source": "u",
+    "min_score": "No minimum published; UChicago admits only students with a superior level of English.",
+    "notes": "Not required if your application already shows mastery of English."
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "u",
+   "threshold": "UChicago publishes no minimum grades: applications are read in context (transcripts, test scores, essays, recommendations). Report your grades as your school gives them; don't convert them to a 4-point grade-point scale.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Any English proficiency exam (optional)",
+    "source": "u",
+    "min_score": "No minimum published; UChicago admits only students with a superior level of English.",
+    "notes": "Not required if your application already shows mastery of English."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "u",
+   "threshold": "UChicago publishes no minimum grades: applications are read in context (transcripts, test scores, essays, recommendations). Report your grades as your school gives them; don't convert them to a 4-point grade-point scale.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Any English proficiency exam (optional)",
+    "source": "u",
+    "min_score": "No minimum published; UChicago admits only students with a superior level of English.",
+    "notes": "Not required if your application already shows mastery of English."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "u",
+   "threshold": "UChicago publishes no minimum grades: applications are read in context (transcripts, test scores, essays, recommendations). Report your grades as your school gives them; don't convert them to a 4-point grade-point scale.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Any English proficiency exam (optional)",
+    "source": "u",
+    "min_score": "No minimum published; UChicago admits only students with a superior level of English.",
+    "notes": "Not required if your application already shows mastery of English."
+   }
+  }
+ ]
+}

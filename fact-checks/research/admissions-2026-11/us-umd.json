@@ -1,0 +1,93 @@
+{
+ "uni": "us-umd",
+ "replace": true,
+ "sources": {
+  "m": {
+   "page": "c57c44adaed4",
+   "title": "International Applicants | UMD Office of Undergraduate Admissions",
+   "organization": "University of Maryland",
+   "quotes": [
+    "UMD is currently test-optional through to the Spring and Fall 2027 application cycles.",
+    "Each institution you've attended must submit an official copy of your high school transcript(s) listing all course results for each year equivalent to United States grades 9-12.",
+    "Familiarize yourself with our holistic review process and the many factors we consider when reviewing applications."
+   ]
+  },
+  "e": {
+   "page": "54eeac95243d",
+   "title": "English Language Proficiency | UMD Office of Undergraduate Admissions",
+   "organization": "University of Maryland",
+   "quotes": [
+    "UMD passing score: 120",
+    "UMD passing score: 7",
+    "UMD passing score: 5 (1-6 point scale), 95 (0-120 point scale)"
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "m",
+   "threshold": "Maryland publishes no minimum grades: review is holistic. UMD is test-optional (SAT/ACT) through the Spring and Fall 2027 application cycles. Send transcripts for every year equivalent to US grades 9-12.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Duolingo / IELTS / TOEFL",
+    "source": "e",
+    "min_score": "Passing scores: Duolingo 120; IELTS 7; TOEFL 5 (1-6 point scale) or 95 (0-120 point scale).",
+    "notes": "Lower scores may lead to the Maryland English Institute instead."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "m",
+   "threshold": "Maryland publishes no minimum grades: review is holistic. UMD is test-optional (SAT/ACT) through the Spring and Fall 2027 application cycles. Send transcripts for every year equivalent to US grades 9-12.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Duolingo / IELTS / TOEFL",
+    "source": "e",
+    "min_score": "Passing scores: Duolingo 120; IELTS 7; TOEFL 5 (1-6 point scale) or 95 (0-120 point scale).",
+    "notes": "Lower scores may lead to the Maryland English Institute instead."
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "m",
+   "threshold": "Maryland publishes no minimum grades: review is holistic. UMD is test-optional (SAT/ACT) through the Spring and Fall 2027 application cycles. Send transcripts for every year equivalent to US grades 9-12.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Duolingo / IELTS / TOEFL",
+    "source": "e",
+    "min_score": "Passing scores: Duolingo 120; IELTS 7; TOEFL 5 (1-6 point scale) or 95 (0-120 point scale).",
+    "notes": "Lower scores may lead to the Maryland English Institute instead."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "m",
+   "threshold": "Maryland publishes no minimum grades: review is holistic. UMD is test-optional (SAT/ACT) through the Spring and Fall 2027 application cycles. Send transcripts for every year equivalent to US grades 9-12.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Duolingo / IELTS / TOEFL",
+    "source": "e",
+    "min_score": "Passing scores: Duolingo 120; IELTS 7; TOEFL 5 (1-6 point scale) or 95 (0-120 point scale).",
+    "notes": "Lower scores may lead to the Maryland English Institute instead."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "m",
+   "threshold": "Maryland publishes no minimum grades: review is holistic. UMD is test-optional (SAT/ACT) through the Spring and Fall 2027 application cycles. Send transcripts for every year equivalent to US grades 9-12.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Duolingo / IELTS / TOEFL",
+    "source": "e",
+    "min_score": "Passing scores: Duolingo 120; IELTS 7; TOEFL 5 (1-6 point scale) or 95 (0-120 point scale).",
+    "notes": "Lower scores may lead to the Maryland English Institute instead."
+   }
+  }
+ ]
+}

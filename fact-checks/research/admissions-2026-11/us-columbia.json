@@ -1,0 +1,118 @@
+{
+ "uni": "us-columbia",
+ "replace": true,
+ "sources": {
+  "t": {
+   "page": "26717da68dc6",
+   "title": "Testing Policy | Columbia Undergraduate Admissions",
+   "organization": "Columbia University",
+   "quotes": [
+    "Columbia College and Columbia Engineering will reinstate a standardized testing requirement, effective August 2027 for the 2027-2028 admission cycle.",
+    "There are no minimum test score requirements for admission.",
+    "This may include internal and external exam results, such as A Level, International Baccalaureate, French Baccalaureate, and other final national exam results."
+   ]
+  },
+  "e": {
+   "page": "fd09a4cc458c",
+   "title": "English Proficiency Requirements | Columbia Undergraduate Admissions",
+   "organization": "Columbia University",
+   "quotes": [
+    "For exams taken on or after January 21, 2026, a minimum score of 5.5 is necessary.",
+    "A minimum score of 7.5 on the IELTS Academic or IELTS Academic for UKVI exam is necessary for admission to Columbia.",
+    "A minimum score of 135 on the current DET is necessary for admission to Columbia."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "t",
+   "threshold": "Columbia publishes no minimum grades: review is holistic. From the 2027-2028 admission cycle (August 2027) Columbia College and Columbia Engineering require SAT or ACT scores (no minimum score; waivers can be requested). Send any exam results your school requires, such as A Level, IB or other national exams.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS / Duolingo",
+    "source": "e",
+    "min_score": "TOEFL iBT 5.5 (tests from January 21, 2026); IELTS 7.5; Duolingo 135.",
+    "notes": "Required unless an exemption applies (e.g. English-medium schooling)."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "t",
+   "threshold": "Columbia publishes no minimum grades: review is holistic. From the 2027-2028 admission cycle (August 2027) Columbia College and Columbia Engineering require SAT or ACT scores (no minimum score; waivers can be requested). Send any exam results your school requires, such as A Level, IB or other national exams.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS / Duolingo",
+    "source": "e",
+    "min_score": "TOEFL iBT 5.5 (tests from January 21, 2026); IELTS 7.5; Duolingo 135.",
+    "notes": "Required unless an exemption applies (e.g. English-medium schooling)."
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "t",
+   "threshold": "Columbia publishes no minimum grades: review is holistic. From the 2027-2028 admission cycle (August 2027) Columbia College and Columbia Engineering require SAT or ACT scores (no minimum score; waivers can be requested). Send any exam results your school requires, such as A Level, IB or other national exams.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS / Duolingo",
+    "source": "e",
+    "min_score": "TOEFL iBT 5.5 (tests from January 21, 2026); IELTS 7.5; Duolingo 135.",
+    "notes": "Required unless an exemption applies (e.g. English-medium schooling)."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "t",
+   "threshold": "Columbia publishes no minimum grades: review is holistic. From the 2027-2028 admission cycle (August 2027) Columbia College and Columbia Engineering require SAT or ACT scores (no minimum score; waivers can be requested). Send any exam results your school requires, such as A Level, IB or other national exams.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS / Duolingo",
+    "source": "e",
+    "min_score": "TOEFL iBT 5.5 (tests from January 21, 2026); IELTS 7.5; Duolingo 135.",
+    "notes": "Required unless an exemption applies (e.g. English-medium schooling)."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "t",
+   "threshold": "Columbia publishes no minimum grades: review is holistic. From the 2027-2028 admission cycle (August 2027) Columbia College and Columbia Engineering require SAT or ACT scores (no minimum score; waivers can be requested). Send any exam results your school requires, such as A Level, IB or other national exams.",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS / Duolingo",
+    "source": "e",
+    "min_score": "TOEFL iBT 5.5 (tests from January 21, 2026); IELTS 7.5; Duolingo 135.",
+    "notes": "Required unless an exemption applies (e.g. English-medium schooling)."
+   }
+  }
+ ]
+}

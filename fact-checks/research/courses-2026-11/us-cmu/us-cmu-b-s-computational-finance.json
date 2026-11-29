@@ -1,42 +1,123 @@
 {
-  "uni": "us-cmu",
-  "slug": "b-s-computational-finance",
-  "sources": {
-    "course": {
-      "url": "https://coursecatalog.web.cmu.edu/degreesoffered/",
-      "page": "4cdf6315f024",
-      "title": "Degrees Offered < Carnegie Mellon University",
-      "organization": "Carnegie Mellon University",
-      "quotes": [
-        "Carnegie Mellon offers a wide range of programs in seven schools and colleges",
-        "To browse the primary undergraduate degrees offered, select a school or college above.",
-        "Mellon College of Science",
-        "Computational Finance, B.S."
-      ]
-    }
+ "uni": "us-cmu",
+ "slug": "b-s-computational-finance",
+ "sources": {
+  "course": {
+   "url": "https://coursecatalog.web.cmu.edu/degreesoffered/",
+   "page": "4cdf6315f024",
+   "title": "Degrees Offered < Carnegie Mellon University",
+   "organization": "Carnegie Mellon University",
+   "quotes": [
+    "Carnegie Mellon offers a wide range of programs in seven schools and colleges",
+    "To browse the primary undergraduate degrees offered, select a school or college above.",
+    "Mellon College of Science",
+    "Computational Finance, B.S."
+   ]
   },
-  "program": {
-    "name": "Computational Finance",
-    "degree_type": "B.S.",
-    "field": "Finance",
-    "faculty": "Mellon College of Science",
-    "duration_years": 4,
-    "languages": [
-      "en"
-    ],
-    "entry_year": "2026-27",
-    "platform": "",
-    "source": "course",
-    "summary": "Computational Finance (B.S.), Mellon College of Science; same college fees as the university's other majors.",
-    "application_requirements": []
+  "t": {
+   "url": "https://www.cmu.edu/admission/admission/standardized-testing",
+   "page": "87ee5157e4a9",
+   "title": "Standardized Testing | Carnegie Mellon Undergraduate Admission",
+   "organization": "Carnegie Mellon University",
+   "quotes": [
+    "The Griffin School of Computer Science requires an SAT or an ACT score.",
+    "Test flexible means that students are required to submit test scores in order to complete their application, however, they may choose which type of test(s) they prefer to submit.",
+    "Acceptable test options include the SAT, ACT, International Baccalaureate (IB) exam (predicted or actual scores), Advanced Placement, Cambridge A-Level (predicted or actual results) and the French Baccalaureate (predicted or actual scores).",
+    "The College of Fine Arts is test optional and requires portfolios or auditions.",
+    "We require at least a 7.5 overall band score on either the paper-based or computer-delivered Academic Examination",
+    "We require at least a 5 in the overall score and give consideration to those with subscores of 5 and above in each section.",
+    "We require at least a 135 overall score"
+   ]
+  }
+ },
+ "program": {
+  "name": "Computational Finance",
+  "degree_type": "B.S.",
+  "field": "Finance",
+  "faculty": "Mellon College of Science",
+  "duration_years": 4,
+  "languages": [
+   "en"
+  ],
+  "entry_year": "2026-27",
+  "platform": "",
+  "source": "course",
+  "summary": "Computational Finance (B.S.), Mellon College of Science; same college fees as the university's other majors.",
+  "application_requirements": []
+ },
+ "college": {
+  "from": "program-us-cmu-bs-computer-science",
+  "quote": "Carnegie Mellon offers a wide range of programs in seven schools and colleges",
+  "copy": [
+   "costs"
+  ]
+ },
+ "costs": [],
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "t",
+   "threshold": "Carnegie Mellon publishes no minimum grades. Testing depends on the college: Computer Science requires SAT or ACT; Engineering, Dietrich, Heinz Information Systems, Science (MCS) and Tepper are test flexible (send SAT, ACT, IB, AP, A-Level or French Baccalaureate results, predicted or actual); Fine Arts is test optional and requires a portfolio or audition.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo (non-native speakers)",
+    "source": "t",
+    "min_score": "IELTS 7.5 overall; TOEFL iBT 5 overall (new score scale); Duolingo 135.",
+    "notes": "Required minimums."
+   }
   },
-  "college": {
-    "from": "program-us-cmu-bs-computer-science",
-    "quote": "Carnegie Mellon offers a wide range of programs in seven schools and colleges",
-    "copy": [
-      "costs"
-    ]
+  {
+   "curriculum": "a-level",
+   "source": "t",
+   "threshold": "Carnegie Mellon publishes no minimum grades. Testing depends on the college: Computer Science requires SAT or ACT; Engineering, Dietrich, Heinz Information Systems, Science (MCS) and Tepper are test flexible (send SAT, ACT, IB, AP, A-Level or French Baccalaureate results, predicted or actual); Fine Arts is test optional and requires a portfolio or audition.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo (non-native speakers)",
+    "source": "t",
+    "min_score": "IELTS 7.5 overall; TOEFL iBT 5 overall (new score scale); Duolingo 135.",
+    "notes": "Required minimums."
+   }
   },
-  "costs": [],
-  "admissions": []
+  {
+   "curriculum": "us-hs",
+   "source": "t",
+   "threshold": "Carnegie Mellon publishes no minimum grades. Testing depends on the college: Computer Science requires SAT or ACT; Engineering, Dietrich, Heinz Information Systems, Science (MCS) and Tepper are test flexible (send SAT, ACT, IB, AP, A-Level or French Baccalaureate results, predicted or actual); Fine Arts is test optional and requires a portfolio or audition.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo (non-native speakers)",
+    "source": "t",
+    "min_score": "IELTS 7.5 overall; TOEFL iBT 5 overall (new score scale); Duolingo 135.",
+    "notes": "Required minimums."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "t",
+   "threshold": "Carnegie Mellon publishes no minimum grades. Testing depends on the college: Computer Science requires SAT or ACT; Engineering, Dietrich, Heinz Information Systems, Science (MCS) and Tepper are test flexible (send SAT, ACT, IB, AP, A-Level or French Baccalaureate results, predicted or actual); Fine Arts is test optional and requires a portfolio or audition.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo (non-native speakers)",
+    "source": "t",
+    "min_score": "IELTS 7.5 overall; TOEFL iBT 5 overall (new score scale); Duolingo 135.",
+    "notes": "Required minimums."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "t",
+   "threshold": "Carnegie Mellon publishes no minimum grades. Testing depends on the college: Computer Science requires SAT or ACT; Engineering, Dietrich, Heinz Information Systems, Science (MCS) and Tepper are test flexible (send SAT, ACT, IB, AP, A-Level or French Baccalaureate results, predicted or actual); Fine Arts is test optional and requires a portfolio or audition.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "IELTS / TOEFL iBT / Duolingo (non-native speakers)",
+    "source": "t",
+    "min_score": "IELTS 7.5 overall; TOEFL iBT 5 overall (new score scale); Duolingo 135.",
+    "notes": "Required minimums."
+   }
+  }
+ ]
 }

@@ -1,0 +1,84 @@
+{
+ "uni": "jp-tohoku",
+ "replace": true,
+ "sources": {
+  "t": {
+   "page": "6913c91e9a33",
+   "title": "Future Global Leadership (FGL) Undergraduate Program | Tohoku University",
+   "organization": "Tohoku University",
+   "quotes": [
+    "AMC and IMAC-U: Mathematics, Physics and Chemistry.",
+    "AMB: Mathematics, plus choose two among Physics, Chemistry or Biology",
+    "*Choose from GCE A-Levels, IB, ACT with/without Writing, AP, EJU or other national standardized examinations.",
+    "TOEFL iBT®(including Home Edition): 79+, or IELTS™ Academic 6.0+"
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "t",
+   "threshold": "Tohoku (FGL) publishes no minimum grade. You must send standardized examination scores (GCE A-Levels, IB, ACT, AP, EJU or other national exams) in Mathematics, Physics and Chemistry for the chemistry and engineering courses (AMC, IMAC-U), or Mathematics plus two of Physics, Chemistry and Biology for the biology course (AMB).",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS Academic",
+    "source": "t",
+    "min_score": "TOEFL iBT 79+ or IELTS Academic 6.0+.",
+    "notes": "Four or more years of English-medium schooling in listed countries can replace the test."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "t",
+   "threshold": "Tohoku (FGL) publishes no minimum grade. You must send standardized examination scores (GCE A-Levels, IB, ACT, AP, EJU or other national exams) in Mathematics, Physics and Chemistry for the chemistry and engineering courses (AMC, IMAC-U), or Mathematics plus two of Physics, Chemistry and Biology for the biology course (AMB).",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS Academic",
+    "source": "t",
+    "min_score": "TOEFL iBT 79+ or IELTS Academic 6.0+.",
+    "notes": "Four or more years of English-medium schooling in listed countries can replace the test."
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "t",
+   "threshold": "Tohoku (FGL) publishes no minimum grade. You must send standardized examination scores (GCE A-Levels, IB, ACT, AP, EJU or other national exams) in Mathematics, Physics and Chemistry for the chemistry and engineering courses (AMC, IMAC-U), or Mathematics plus two of Physics, Chemistry and Biology for the biology course (AMB).",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS Academic",
+    "source": "t",
+    "min_score": "TOEFL iBT 79+ or IELTS Academic 6.0+.",
+    "notes": "Four or more years of English-medium schooling in listed countries can replace the test."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "t",
+   "threshold": "Tohoku (FGL) publishes no minimum grade. You must send standardized examination scores (GCE A-Levels, IB, ACT, AP, EJU or other national exams) in Mathematics, Physics and Chemistry for the chemistry and engineering courses (AMC, IMAC-U), or Mathematics plus two of Physics, Chemistry and Biology for the biology course (AMB).",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS Academic",
+    "source": "t",
+    "min_score": "TOEFL iBT 79+ or IELTS Academic 6.0+.",
+    "notes": "Four or more years of English-medium schooling in listed countries can replace the test."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "t",
+   "threshold": "Tohoku (FGL) publishes no minimum grade. You must send standardized examination scores (GCE A-Levels, IB, ACT, AP, EJU or other national exams) in Mathematics, Physics and Chemistry for the chemistry and engineering courses (AMC, IMAC-U), or Mathematics plus two of Physics, Chemistry and Biology for the biology course (AMB).",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "TOEFL iBT / IELTS Academic",
+    "source": "t",
+    "min_score": "TOEFL iBT 79+ or IELTS Academic 6.0+.",
+    "notes": "Four or more years of English-medium schooling in listed countries can replace the test."
+   }
+  }
+ ]
+}

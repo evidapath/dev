@@ -1,0 +1,92 @@
+{
+ "uni": "us-northwestern",
+ "replace": true,
+ "sources": {
+  "t": {
+   "page": "812bf72148d0",
+   "title": "Standardized Testing Policy | Northwestern Undergraduate Admissions",
+   "organization": "Northwestern University",
+   "quotes": [
+    "Northwestern is test-optional and does not require ACT or SAT scores from first-year or transfer candidates applying for full-time undergraduate study.",
+    "With or without test scores, we evaluate applicants’ academic and intellectual fit for Northwestern through holistic review of grades, course rigor, recommendations, academic honors or awards, writing supplements, and other information specific to your own experiences.",
+    "For students whose secondary school completion is contingent on external exam scores, we will continue to require them."
+   ]
+  },
+  "i": {
+   "page": "939e3799f4ef",
+   "title": "International Applicants FAQ | Northwestern Undergraduate Admissions",
+   "organization": "Northwestern University",
+   "quotes": [
+    "While there is no minimum score required by Northwestern, competitive applicants demonstrate a high level of English proficiency and typically score in the high range on all sections of the exams we accept.",
+    "An English proficiency score is required for applicants whose first/primary language is not English or whose secondary schooling has not been in English."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "t",
+   "threshold": "Northwestern publishes no minimum grades: review is holistic (grades, course rigor, recommendations and more). It is test-optional for SAT and ACT. If finishing your secondary school depends on external exams (IB, A-levels, national exams), those results are required.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Duolingo / IELTS / TOEFL iBT",
+    "source": "i",
+    "min_score": "No minimum score; competitive applicants typically score in the high range on all sections.",
+    "notes": "Required if English isn't your first language or your schooling wasn't in English."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "t",
+   "threshold": "Northwestern publishes no minimum grades: review is holistic (grades, course rigor, recommendations and more). It is test-optional for SAT and ACT. If finishing your secondary school depends on external exams (IB, A-levels, national exams), those results are required.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Duolingo / IELTS / TOEFL iBT",
+    "source": "i",
+    "min_score": "No minimum score; competitive applicants typically score in the high range on all sections.",
+    "notes": "Required if English isn't your first language or your schooling wasn't in English."
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "t",
+   "threshold": "Northwestern publishes no minimum grades: review is holistic (grades, course rigor, recommendations and more). It is test-optional for SAT and ACT. If finishing your secondary school depends on external exams (IB, A-levels, national exams), those results are required.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Duolingo / IELTS / TOEFL iBT",
+    "source": "i",
+    "min_score": "No minimum score; competitive applicants typically score in the high range on all sections.",
+    "notes": "Required if English isn't your first language or your schooling wasn't in English."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "t",
+   "threshold": "Northwestern publishes no minimum grades: review is holistic (grades, course rigor, recommendations and more). It is test-optional for SAT and ACT. If finishing your secondary school depends on external exams (IB, A-levels, national exams), those results are required.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Duolingo / IELTS / TOEFL iBT",
+    "source": "i",
+    "min_score": "No minimum score; competitive applicants typically score in the high range on all sections.",
+    "notes": "Required if English isn't your first language or your schooling wasn't in English."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "t",
+   "threshold": "Northwestern publishes no minimum grades: review is holistic (grades, course rigor, recommendations and more). It is test-optional for SAT and ACT. If finishing your secondary school depends on external exams (IB, A-levels, national exams), those results are required.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "Duolingo / IELTS / TOEFL iBT",
+    "source": "i",
+    "min_score": "No minimum score; competitive applicants typically score in the high range on all sections.",
+    "notes": "Required if English isn't your first language or your schooling wasn't in English."
+   }
+  }
+ ]
+}

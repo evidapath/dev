@@ -374,9 +374,17 @@ def main(research_dir: str, pages_dir: str, out_path: str, base_path: str | None
                 langs = [{"_key": "lr1", "_type": "languageRequirement", "language": "English",
                           "test_name": e["test_name"], "min_score": e["min_score"], "notes": e.get("notes", "")}]
             aid = f"{uni}-admreq-{slug}-{a['curriculum']}"
+            if len(f"admissionsRequirement-{aid}") > 128:
+                # Sanity ids are at most 128 characters: shorten long slugs with a stable hash
+                # (only ids that would otherwise be refused change).
+                h = hashlib.sha1(slug.encode()).hexdigest()[:8]
+                aid = f"{uni}-admreq-{slug[:128 - len(f'admissionsRequirement-{uni}-admreq--{h}-') - len(a['curriculum'])]}-{h}-{a['curriculum']}"
             cat_id = f"applicantCategory-{uni}-{cat}"
             categories_needed[cat_id] = {"uni": uni, "label": label, "cat": cat}
-            src_list = [a["source"]] + ([e["source"]] if e and e.get("source") and e["source"] != a["source"] else [])
+            # "source" may list several pages (e.g. a GPA rule and how foreign grades are read).
+            src_list = list(a["source"]) if isinstance(a["source"], list) else [a["source"]]
+            if e and e.get("source") and e["source"] not in src_list:
+                src_list.append(e["source"])
             muts.append({"createOrReplace": {
                 "_id": f"admissionsRequirement-{aid}", "_type": "admissionsRequirement", "id": aid,
                 "program_ref": ref(f"program-{prog_id}"),

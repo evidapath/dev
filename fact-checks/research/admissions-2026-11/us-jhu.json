@@ -1,0 +1,132 @@
+{
+ "uni": "us-jhu",
+ "replace": true,
+ "sources": {
+  "j": {
+   "page": "d832281e7cae",
+   "title": "Standardized Testing | Johns Hopkins Undergraduate Admissions",
+   "organization": "Johns Hopkins University",
+   "quotes": [
+    "Johns Hopkins University requires first-year applicants to submit SAT (Math and Evidence-Based Reading and Writing sections) or ACT (Math, Reading, and English sections) scores to be considered for admission.",
+    "As part of our holistic review process, submitted scores will be taken into consideration within the context of your broader application.",
+    "TOEFL, IELTS, the Duolingo English Test (DET), or the Cambridge English Exam are recommended if your primary language is not English, or you have not attended an English language school for the last three years.",
+    "We encourage you to submit TOEFL, IELTS, DET, or Cambridge English scores if you score below 690 on the Evidence-Based Reading and Writing (ERW) section of the SAT or below 30 on both the ACT Reading and English sections."
+   ]
+  },
+  "i": {
+   "page": "3b00af939f75",
+   "title": "International Applicants | Johns Hopkins Undergraduate Admissions",
+   "organization": "Johns Hopkins University",
+   "quotes": [
+    "Please include any certificates, diplomas, or examination results marking the completion of secondary education or preparation for higher education (i.e., O- or A-level or IB exam results)."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": [
+    "j",
+    "i"
+   ],
+   "threshold": "Johns Hopkins publishes no minimum grades: review is holistic. First-year applicants must submit SAT or ACT scores. Include any exam results that complete your secondary education (O- or A-level, IB).",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / Cambridge (recommended)",
+    "source": "j",
+    "min_score": "No minimum published. Recommended if your SAT Reading and Writing is below 690, or both ACT Reading and English are below 30.",
+    "notes": "Recommended if English isn't your primary language or you haven't attended an English-language school for the last three years."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": [
+    "j",
+    "i"
+   ],
+   "threshold": "Johns Hopkins publishes no minimum grades: review is holistic. First-year applicants must submit SAT or ACT scores. Include any exam results that complete your secondary education (O- or A-level, IB).",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / Cambridge (recommended)",
+    "source": "j",
+    "min_score": "No minimum published. Recommended if your SAT Reading and Writing is below 690, or both ACT Reading and English are below 30.",
+    "notes": "Recommended if English isn't your primary language or you haven't attended an English-language school for the last three years."
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": [
+    "j",
+    "i"
+   ],
+   "threshold": "Johns Hopkins publishes no minimum grades: review is holistic. First-year applicants must submit SAT or ACT scores. Include any exam results that complete your secondary education (O- or A-level, IB).",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / Cambridge (recommended)",
+    "source": "j",
+    "min_score": "No minimum published. Recommended if your SAT Reading and Writing is below 690, or both ACT Reading and English are below 30.",
+    "notes": "Recommended if English isn't your primary language or you haven't attended an English-language school for the last three years."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": [
+    "j",
+    "i"
+   ],
+   "threshold": "Johns Hopkins publishes no minimum grades: review is holistic. First-year applicants must submit SAT or ACT scores. Include any exam results that complete your secondary education (O- or A-level, IB).",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / Cambridge (recommended)",
+    "source": "j",
+    "min_score": "No minimum published. Recommended if your SAT Reading and Writing is below 690, or both ACT Reading and English are below 30.",
+    "notes": "Recommended if English isn't your primary language or you haven't attended an English-language school for the last three years."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": [
+    "j",
+    "i"
+   ],
+   "threshold": "Johns Hopkins publishes no minimum grades: review is holistic. First-year applicants must submit SAT or ACT scores. Include any exam results that complete your secondary education (O- or A-level, IB).",
+   "required_subjects": [],
+   "tests": [
+    {
+     "name": "SAT or ACT",
+     "required": "required"
+    }
+   ],
+   "english": {
+    "test_name": "TOEFL / IELTS / Duolingo / Cambridge (recommended)",
+    "source": "j",
+    "min_score": "No minimum published. Recommended if your SAT Reading and Writing is below 690, or both ACT Reading and English are below 30.",
+    "notes": "Recommended if English isn't your primary language or you haven't attended an English-language school for the last three years."
+   }
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "uni": "se-uppsala",
+ "replace": true,
+ "sources": {
+  "se_gen": {
+   "page": "edfa79ecb890",
+   "title": "Bachelor's requirements | University Admissions in Sweden",
+   "organization": "University Admissions in Sweden (Swedish Council for Higher Education)",
+   "quotes": [
+    "To meet the general entry requirements for bachelor's studies, you must: have successfully completed your upper secondary (high school) education (post-16), and be able to demonstrate proficiency in English.",
+    "The entry requirement for bachelor's studies in Sweden is to have studied the equivalent of the Swedish upper secondary course English 6/English Level 2.",
+    "You must have successfully completed courses equivalent to the Swedish courses Mathematics 1a, 1b or 1c/Mathematics Level 1a, 1b or 1c."
+   ]
+  },
+  "se_ib": {
+   "page": "277d34405f55",
+   "title": "IB studies | University Admissions in Sweden",
+   "organization": "University Admissions in Sweden (Swedish Council for Higher Education)",
+   "quotes": [
+    "You can meet the general entry requirements for bachelor's studies in Sweden with an International Baccalaureate Diploma that lists subjects taken."
+   ]
+  },
+  "se_uk": {
+   "page": "b60e70aae36a",
+   "title": "United Kingdom, bachelor's admission | University Admissions in Sweden",
+   "organization": "University Admissions in Sweden (Swedish Council for Higher Education)",
+   "quotes": [
+    "At least two GCE A level + all subjects from GCSE/ IGCSE/ Ordinary level, at least five different subjects in total."
+   ]
+  },
+  "se_in": {
+   "page": "0d9865926a59",
+   "title": "India, bachelor's admission | University Admissions in Sweden",
+   "organization": "University Admissions in Sweden (Swedish Council for Higher Education)",
+   "quotes": [
+    "Senior Secondary (12th Class) Examination",
+    "Indian School Certificate (ISC)",
+    "If you graduated after 2009, a passing grade in Mathematics is required to meet the general entry requirements for bachelor’s level studies."
+   ]
+  },
+  "prog": {
+   "page": "52f65ff9aad2",
+   "title": "Bachelor's Programme in Leadership – Quality Management – Improvement | Uppsala University",
+   "organization": "Uppsala University",
+   "quotes": [
+    "Also required is advanced level mathematics (equivalent of further level 1b or 1c in the Swedish upper secondary school).",
+    "Selection Students are selected based on their completed upper secondary (high school) grades."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": [
+    "se_ib",
+    "prog"
+   ],
+   "threshold": "An IB Diploma listing your subjects meets Sweden's general entry requirement. Specific requirements: mathematics equivalent to Swedish further level 1b or 1c. Selection: by your completed upper secondary (high school) grades. No minimum grade is published.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "English 6 / English Level 2 equivalent",
+    "source": "se_gen",
+    "min_score": "English equivalent to Swedish upper secondary English 6 (English Level 2).",
+    "notes": "Ways to show it are listed at universityadmissions.se."
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": [
+    "se_uk",
+    "prog"
+   ],
+   "threshold": "General entry requirement: at least two GCE A levels plus GCSE/IGCSE/O level subjects, at least five different subjects in total. Specific requirements: mathematics equivalent to Swedish further level 1b or 1c. Selection: by your completed upper secondary (high school) grades. No minimum grade is published.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "English 6 / English Level 2 equivalent",
+    "source": "se_gen",
+    "min_score": "English equivalent to Swedish upper secondary English 6 (English Level 2).",
+    "notes": "Ways to show it are listed at universityadmissions.se."
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": [
+    "se_in",
+    "prog"
+   ],
+   "threshold": "The Senior Secondary (12th Class) Examination or Indian School Certificate (ISC) meets the general entry requirement; if you graduated after 2009 you need a passing grade in Mathematics. Specific requirements: mathematics equivalent to Swedish further level 1b or 1c. Selection: by your completed upper secondary (high school) grades. No minimum grade is published.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "English 6 / English Level 2 equivalent",
+    "source": "se_gen",
+    "min_score": "English equivalent to Swedish upper secondary English 6 (English Level 2).",
+    "notes": "Ways to show it are listed at universityadmissions.se."
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": [
+    "se_gen",
+    "prog"
+   ],
+   "threshold": "General entry requirement: completed upper secondary (high school) education, English equivalent to Swedish English 6, and mathematics equivalent to Swedish Mathematics 1a, 1b or 1c. Specific requirements: mathematics equivalent to Swedish further level 1b or 1c. Selection: by your completed upper secondary (high school) grades. No minimum grade is published.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "English 6 / English Level 2 equivalent",
+    "source": "se_gen",
+    "min_score": "English equivalent to Swedish upper secondary English 6 (English Level 2).",
+    "notes": "Ways to show it are listed at universityadmissions.se."
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": [
+    "se_gen",
+    "prog"
+   ],
+   "threshold": "General entry requirement: completed upper secondary (high school) education, English equivalent to Swedish English 6, and mathematics equivalent to Swedish Mathematics 1a, 1b or 1c. Specific requirements: mathematics equivalent to Swedish further level 1b or 1c. Selection: by your completed upper secondary (high school) grades. No minimum grade is published.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "English 6 / English Level 2 equivalent",
+    "source": "se_gen",
+    "min_score": "English equivalent to Swedish upper secondary English 6 (English Level 2).",
+    "notes": "Ways to show it are listed at universityadmissions.se."
+   }
+  }
+ ],
+ "only": "leadership"
+}

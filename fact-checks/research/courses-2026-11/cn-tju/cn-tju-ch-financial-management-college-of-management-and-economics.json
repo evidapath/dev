@@ -1,43 +1,120 @@
 {
-  "uni": "cn-tju",
-  "slug": "ch-financial-management-college-of-management-and-economics",
-  "sources": {
-    "course": {
-      "url": "https://sie.tju.edu.cn/en/xwxm/UNDERGRADUATE/202609/W020261027616110500011.xls",
-      "page": "tju-catalog-2027",
-      "title": "Catalog of Undergraduate Programs (2027) | Tianjin University",
-      "organization": "Tianjin University",
-      "quotes": [
-        "Tianjin University Catalog of Undergraduate Programs (international students, 2027)",
-        "财务管理 | Financial Management | 管理学 | 管理与经济学部 | College of Management and Economics |  |  | 4Y | 本科生 | Bachelor's Degree | 中文 | Chinese | 20000 | 500 | 是 | 3020910 | 120204"
-      ]
-    }
+ "uni": "cn-tju",
+ "slug": "ch-financial-management-college-of-management-and-economics",
+ "sources": {
+  "course": {
+   "url": "https://sie.tju.edu.cn/en/xwxm/UNDERGRADUATE/202609/W020261027616110500011.xls",
+   "page": "tju-catalog-2027",
+   "title": "Catalog of Undergraduate Programs (2027) | Tianjin University",
+   "organization": "Tianjin University",
+   "quotes": [
+    "Tianjin University Catalog of Undergraduate Programs (international students, 2027)",
+    "财务管理 | Financial Management | 管理学 | 管理与经济学部 | College of Management and Economics |  |  | 4Y | 本科生 | Bachelor's Degree | 中文 | Chinese | 20000 | 500 | 是 | 3020910 | 120204"
+   ]
   },
-  "program": {
-    "name": "Financial Management (Chinese-taught)",
-    "degree_type": "Bachelor's Degree",
-    "field": "Business",
-    "faculty": "College of Management and Economics",
-    "duration_years": 4,
-    "duration_source": "course",
-    "languages": [
-      "zh"
-    ],
-    "entry_year": "2027",
-    "platform": "",
-    "source": "course",
-    "summary": "Financial Management (财务管理), College of Management and Economics, Tianjin University; Chinese-taught, 4 years.",
-    "application_requirements": []
-  },
-  "costs": [
-    {
-      "residency": "international",
-      "currency": "CNY",
-      "tuition_annual": 20000,
-      "academic_year": "2027 entry",
-      "source": "course",
-      "note": "Tuition 20,000 RMB a year (programme catalogue); application fee 500 RMB."
-    }
+  "t": {
+   "url": "https://sie.tju.edu.cn/en/xwxm/UNDERGRADUATE/202609/t20260930_324729.html",
+   "page": "8f2a842786e3",
+   "title": "Undergraduate programs | School of International Education, Tianjin University",
+   "organization": "Tianjin University",
+   "quotes": [
+    "Applicant must have a high school diploma and be under the age of 25.",
+    "Students are required to submit HSK-5 certificates with a minimum score of 180 or HSK-4 certificates with a minimum score of 180 or above for programs in School of International Education.",
+    "IELTS 6.0 or TOEFL 80 is mandatory."
+   ]
+  }
+ },
+ "program": {
+  "name": "Financial Management (Chinese-taught)",
+  "degree_type": "Bachelor's Degree",
+  "field": "Business",
+  "faculty": "College of Management and Economics",
+  "duration_years": 4,
+  "duration_source": "course",
+  "languages": [
+   "zh"
   ],
-  "admissions": []
+  "entry_year": "2027",
+  "platform": "",
+  "source": "course",
+  "summary": "Financial Management (财务管理), College of Management and Economics, Tianjin University; Chinese-taught, 4 years.",
+  "application_requirements": []
+ },
+ "costs": [
+  {
+   "residency": "international",
+   "currency": "CNY",
+   "tuition_annual": 20000,
+   "academic_year": "2027 entry",
+   "source": "course",
+   "note": "Tuition 20,000 RMB a year (programme catalogue); application fee 500 RMB."
+  }
+ ],
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "t",
+   "threshold": "Tianjin publishes no minimum grade: you need a high school diploma and must be under 25.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "t",
+    "min_score": "Chinese-taught: HSK 5 with 180 or more (HSK 4 with 180 for School of International Education programmes). English-taught: IELTS 6.0 or TOEFL 80.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "t",
+   "threshold": "Tianjin publishes no minimum grade: you need a high school diploma and must be under 25.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "t",
+    "min_score": "Chinese-taught: HSK 5 with 180 or more (HSK 4 with 180 for School of International Education programmes). English-taught: IELTS 6.0 or TOEFL 80.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "t",
+   "threshold": "Tianjin publishes no minimum grade: you need a high school diploma and must be under 25.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "t",
+    "min_score": "Chinese-taught: HSK 5 with 180 or more (HSK 4 with 180 for School of International Education programmes). English-taught: IELTS 6.0 or TOEFL 80.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "t",
+   "threshold": "Tianjin publishes no minimum grade: you need a high school diploma and must be under 25.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "t",
+    "min_score": "Chinese-taught: HSK 5 with 180 or more (HSK 4 with 180 for School of International Education programmes). English-taught: IELTS 6.0 or TOEFL 80.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "t",
+   "threshold": "Tianjin publishes no minimum grade: you need a high school diploma and must be under 25.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "t",
+    "min_score": "Chinese-taught: HSK 5 with 180 or more (HSK 4 with 180 for School of International Education programmes). English-taught: IELTS 6.0 or TOEFL 80.",
+    "notes": ""
+   }
+  }
+ ]
 }

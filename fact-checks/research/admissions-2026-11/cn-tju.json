@@ -1,0 +1,83 @@
+{
+ "uni": "cn-tju",
+ "replace": true,
+ "sources": {
+  "t": {
+   "page": "8f2a842786e3",
+   "title": "Undergraduate programs | School of International Education, Tianjin University",
+   "organization": "Tianjin University",
+   "quotes": [
+    "Applicant must have a high school diploma and be under the age of 25.",
+    "Students are required to submit HSK-5 certificates with a minimum score of 180 or HSK-4 certificates with a minimum score of 180 or above for programs in School of International Education.",
+    "IELTS 6.0 or TOEFL 80 is mandatory."
+   ]
+  }
+ },
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "t",
+   "threshold": "Tianjin publishes no minimum grade: you need a high school diploma and must be under 25.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "t",
+    "min_score": "Chinese-taught: HSK 5 with 180 or more (HSK 4 with 180 for School of International Education programmes). English-taught: IELTS 6.0 or TOEFL 80.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "a-level",
+   "source": "t",
+   "threshold": "Tianjin publishes no minimum grade: you need a high school diploma and must be under 25.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "t",
+    "min_score": "Chinese-taught: HSK 5 with 180 or more (HSK 4 with 180 for School of International Education programmes). English-taught: IELTS 6.0 or TOEFL 80.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "t",
+   "threshold": "Tianjin publishes no minimum grade: you need a high school diploma and must be under 25.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "t",
+    "min_score": "Chinese-taught: HSK 5 with 180 or more (HSK 4 with 180 for School of International Education programmes). English-taught: IELTS 6.0 or TOEFL 80.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "cbse",
+   "source": "t",
+   "threshold": "Tianjin publishes no minimum grade: you need a high school diploma and must be under 25.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "t",
+    "min_score": "Chinese-taught: HSK 5 with 180 or more (HSK 4 with 180 for School of International Education programmes). English-taught: IELTS 6.0 or TOEFL 80.",
+    "notes": ""
+   }
+  },
+  {
+   "curriculum": "international-other",
+   "source": "t",
+   "threshold": "Tianjin publishes no minimum grade: you need a high school diploma and must be under 25.",
+   "required_subjects": [],
+   "tests": [],
+   "english": {
+    "test_name": "HSK (Chinese-taught) / IELTS or TOEFL (English-taught)",
+    "source": "t",
+    "min_score": "Chinese-taught: HSK 5 with 180 or more (HSK 4 with 180 for School of International Education programmes). English-taught: IELTS 6.0 or TOEFL 80.",
+    "notes": ""
+   }
+  }
+ ]
+}

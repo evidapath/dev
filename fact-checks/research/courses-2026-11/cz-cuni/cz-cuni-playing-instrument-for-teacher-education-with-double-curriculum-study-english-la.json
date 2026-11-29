@@ -1,45 +1,82 @@
 {
-  "uni": "cz-cuni",
-  "slug": "playing-instrument-for-teacher-education-with-double-curriculum-study-english-la",
-  "sources": {
-    "course": {
-      "url": "https://is.cuni.cz/studium/eng/prijimacky/index.php?do=detail_obor&id_obor=37239",
-      "page": "6eee2d8d80b1",
-      "title": "Playing Instrument for Teacher Education with double curriculum study English Language for Teacher Education | Charles University admission (SIS)",
-      "organization": "Charles University",
-      "quotes": [
-        "Playing Instrument for Teacher Education with double curriculum study English Language for Teacher Education (0114RA320005 / 0114RA090021) - double subject study",
-        "Faculty: Faculty of Education Study programme: Playing Instrument for Teacher Education (B0114A320005) Form of study: full-time Type of study: Bachelor's Language of instruction: English",
-        "Standard length of study: 3 years",
-        "Tuition [CZK] / per period: 150000 CZK / year"
-      ]
-    }
-  },
-  "program": {
-    "name": "Playing Instrument for Teacher Education with double curriculum study English Language for Teacher Education (double subject study)",
-    "degree_type": "Bachelor's",
-    "field": "Education",
-    "faculty": "Faculty of Education",
-    "duration_years": 3,
-    "duration_source": "course",
-    "languages": [
-      "en"
-    ],
-    "entry_year": "2027/2028 admission",
-    "platform": "",
-    "source": "course",
-    "summary": "Playing Instrument for Teacher Education with double curriculum study English Language for Teacher Education (double subject study), Faculty of Education, Charles University (Prague); full-time bachelor's taught in English, standard length 3 years.",
-    "application_requirements": []
-  },
-  "costs": [
-    {
-      "residency": "international",
-      "currency": "CZK",
-      "tuition_annual": 150000,
-      "academic_year": "2027/2028 admission",
-      "source": "course",
-      "note": "Tuition fee for studies in a foreign language: 150000 CZK a year (admission portal)."
-    }
+ "uni": "cz-cuni",
+ "slug": "playing-instrument-for-teacher-education-with-double-curriculum-study-english-la",
+ "sources": {
+  "course": {
+   "url": "https://is.cuni.cz/studium/eng/prijimacky/index.php?do=detail_obor&id_obor=37239",
+   "page": "6eee2d8d80b1",
+   "title": "Playing Instrument for Teacher Education with double curriculum study English Language for Teacher Education | Charles University admission (SIS)",
+   "organization": "Charles University",
+   "quotes": [
+    "Playing Instrument for Teacher Education with double curriculum study English Language for Teacher Education (0114RA320005 / 0114RA090021) - double subject study",
+    "Faculty: Faculty of Education Study programme: Playing Instrument for Teacher Education (B0114A320005) Form of study: full-time Type of study: Bachelor's Language of instruction: English",
+    "Standard length of study: 3 years",
+    "Tuition [CZK] / per period: 150000 CZK / year",
+    "1. Exam in the first subject – a maximum score of 40 points. 2. Exam in the second subject – a maximum score of 40 points. Total score – 80 points maximum. Playing Instrument for Teacher Education Maximum 40 points – piano or violin 1.1 Piano – max. 40 points The applicant will prepare and perform: - 2 concert etudes - 1 Baroque composition, e.g. Bach: The Piano Welltempered, Three-part Sinfonias, Suites."
+   ]
+  }
+ },
+ "program": {
+  "name": "Playing Instrument for Teacher Education with double curriculum study English Language for Teacher Education (double subject study)",
+  "degree_type": "Bachelor's",
+  "field": "Education",
+  "faculty": "Faculty of Education",
+  "duration_years": 3,
+  "duration_source": "course",
+  "languages": [
+   "en"
   ],
-  "admissions": []
+  "entry_year": "2027/2028 admission",
+  "platform": "",
+  "source": "course",
+  "summary": "Playing Instrument for Teacher Education with double curriculum study English Language for Teacher Education (double subject study), Faculty of Education, Charles University (Prague); full-time bachelor's taught in English, standard length 3 years.",
+  "application_requirements": []
+ },
+ "costs": [
+  {
+   "residency": "international",
+   "currency": "CZK",
+   "tuition_annual": 150000,
+   "academic_year": "2027/2028 admission",
+   "source": "course",
+   "note": "Tuition fee for studies in a foreign language: 150000 CZK a year (admission portal)."
+  }
+ ],
+ "admissions": [
+  {
+   "curriculum": "ib",
+   "source": "course",
+   "threshold": "Charles University publishes no minimum school grade for this programme. Its admission procedure says: 1. Exam in the first subject – a maximum score of 40 points. 2. Exam in the second subject – a maximum score of 40 points. Total score – 80 points maximum. Playing Instrument for Teacher Education Maximum 40 points – piano or violin 1.1 Piano – max. 40 points The applicant will prepare and perform: - 2 concert etudes - 1 Baroque composition, e.g. Bach: The Piano Welltempered, Three-part Sinfonias, Suites.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "a-level",
+   "source": "course",
+   "threshold": "Charles University publishes no minimum school grade for this programme. Its admission procedure says: 1. Exam in the first subject – a maximum score of 40 points. 2. Exam in the second subject – a maximum score of 40 points. Total score – 80 points maximum. Playing Instrument for Teacher Education Maximum 40 points – piano or violin 1.1 Piano – max. 40 points The applicant will prepare and perform: - 2 concert etudes - 1 Baroque composition, e.g. Bach: The Piano Welltempered, Three-part Sinfonias, Suites.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "us-hs",
+   "source": "course",
+   "threshold": "Charles University publishes no minimum school grade for this programme. Its admission procedure says: 1. Exam in the first subject – a maximum score of 40 points. 2. Exam in the second subject – a maximum score of 40 points. Total score – 80 points maximum. Playing Instrument for Teacher Education Maximum 40 points – piano or violin 1.1 Piano – max. 40 points The applicant will prepare and perform: - 2 concert etudes - 1 Baroque composition, e.g. Bach: The Piano Welltempered, Three-part Sinfonias, Suites.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "cbse",
+   "source": "course",
+   "threshold": "Charles University publishes no minimum school grade for this programme. Its admission procedure says: 1. Exam in the first subject – a maximum score of 40 points. 2. Exam in the second subject – a maximum score of 40 points. Total score – 80 points maximum. Playing Instrument for Teacher Education Maximum 40 points – piano or violin 1.1 Piano – max. 40 points The applicant will prepare and perform: - 2 concert etudes - 1 Baroque composition, e.g. Bach: The Piano Welltempered, Three-part Sinfonias, Suites.",
+   "required_subjects": [],
+   "tests": []
+  },
+  {
+   "curriculum": "international-other",
+   "source": "course",
+   "threshold": "Charles University publishes no minimum school grade for this programme. Its admission procedure says: 1. Exam in the first subject – a maximum score of 40 points. 2. Exam in the second subject – a maximum score of 40 points. Total score – 80 points maximum. Playing Instrument for Teacher Education Maximum 40 points – piano or violin 1.1 Piano – max. 40 points The applicant will prepare and perform: - 2 concert etudes - 1 Baroque composition, e.g. Bach: The Piano Welltempered, Three-part Sinfonias, Suites.",
+   "required_subjects": [],
+   "tests": []
+  }
+ ]
 }

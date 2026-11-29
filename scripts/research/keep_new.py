@@ -6,7 +6,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from q import q
 lines = [json.loads(l) for l in open(sys.argv[1])]
 ids = [m["createOrReplace"]["_id"] for m in lines if "createOrReplace" in m]
-existing = set(q("*[_id in %s]._id" % json.dumps(ids)))
+# in chunks: one query with hundreds of ids makes the URL too long (curl exit 55)
+existing = set()
+for i in range(0, len(ids), 150):
+    existing |= set(q("*[_id in %s]._id" % json.dumps(ids[i:i + 150])))
 out = [m for m in lines if "patch" in m or m["createOrReplace"]["_id"] not in existing]
 for m in out:
     if "patch" in m and "excerpt" in m["patch"].get("set", {}):
