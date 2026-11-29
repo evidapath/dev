@@ -1,0 +1,48 @@
+{
+  "uni": "nl-um",
+  "name": "Maastricht University",
+  "aliases": [
+    "UM",
+    "Universiteit Maastricht"
+  ],
+  "type": "public",
+  "website": "https://www.maastrichtuniversity.nl",
+  "country": {
+    "cc": "nl",
+    "name": "Netherlands",
+    "currency": "EUR"
+  },
+  "city": {
+    "slug": "nl-maastricht",
+    "name": "Maastricht"
+  },
+  "sources": {
+    "main": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/arts-and-culture",
+      "page": "8bf55cc6cad0",
+      "title": "Arts and Culture | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "Arts and Culture - Come study at Maastricht University",
+        "Language English Format",
+        "You'll obtain a Bachelor of Arts (BA) degree",
+        "This is a three-year, full-time programme"
+      ]
+    }
+  },
+  "main_source": "main",
+  "residency": [
+    {
+      "key": "non-eea",
+      "label": "Non-EU/EEA students",
+      "description": "Institutional tuition fee (generally for non-EU/EEA students).",
+      "source": "main"
+    },
+    {
+      "key": "eu-eea",
+      "label": "EU/EEA students",
+      "description": "Statutory tuition fee (generally for EU/EEA students).",
+      "source": "main"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "uni": "nl-um",
+  "slug": "bachelor-computer-science",
+  "sources": {
+    "course": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/computer-science",
+      "page": "0e00cede0950",
+      "title": "Computer Science | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "Computer Science - Come study at Maastricht University",
+        "Language English Format"
+      ]
+    },
+    "fees": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/computer-science/tuition-fees",
+      "page": "848a066a00d4",
+      "title": "Tuition fees: Computer Science | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "Academic year 2027/28 The statutory tuition fee (generally for EU/EEA students) for this programme is: €2,771 The institutional tuition fee (generally for non-EU/EEA students) for this programme is: €18,700"
+      ]
+    },
+    "cur": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/computer-science/courses-and-curriculum",
+      "page": "dec027a0962b",
+      "title": "Courses and curriculum: Computer Science | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "This 3-year programme"
+      ]
+    },
+    "adm": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/computer-science/admission-requirements",
+      "page": "964523bb35be",
+      "title": "Admission requirements: Computer Science | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "If you have a non-Dutch diploma equivalent to the Dutch VWO diploma you qualify - in principle - for admission to this programme.",
+        "* For this study programme, mathematics B on VWO level is required."
+      ]
+    }
+  },
+  "program": {
+    "name": "Computer Science",
+    "degree_type": "Bachelor",
+    "field": "Computer Science",
+    "faculty": "",
+    "duration_years": 3,
+    "duration_source": "cur",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "Studielink",
+    "source": "course",
+    "summary": "Computer Science, Maastricht University; taught in English.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eea",
+      "currency": "EUR",
+      "tuition_annual": 18700,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Institutional fee (generally for non-EU/EEA students): €18,700 (2027/28)."
+    },
+    {
+      "residency": "eu-eea",
+      "currency": "EUR",
+      "tuition_annual": 2771,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Statutory fee (generally for EU/EEA students): €2,771 (2027/28)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "ib",
+      "source": "adm",
+      "threshold": "Computer Science: Maastricht publishes no minimum grade for your curriculum on this page. It says: If you have a non-Dutch diploma equivalent to the Dutch VWO diploma you qualify - in principle - for admission to this programme. * For this study programme, mathematics B on VWO level is required.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "a-level",
+      "source": "adm",
+      "threshold": "Computer Science: Maastricht publishes no minimum grade for your curriculum on this page. It says: If you have a non-Dutch diploma equivalent to the Dutch VWO diploma you qualify - in principle - for admission to this programme. * For this study programme, mathematics B on VWO level is required.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "adm",
+      "threshold": "Computer Science: Maastricht publishes no minimum grade for your curriculum on this page. It says: If you have a non-Dutch diploma equivalent to the Dutch VWO diploma you qualify - in principle - for admission to this programme. * For this study programme, mathematics B on VWO level is required.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "adm",
+      "threshold": "Computer Science: Maastricht publishes no minimum grade for your curriculum on this page. It says: If you have a non-Dutch diploma equivalent to the Dutch VWO diploma you qualify - in principle - for admission to this programme. * For this study programme, mathematics B on VWO level is required.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "adm",
+      "threshold": "Computer Science: Maastricht publishes no minimum grade for your curriculum on this page. It says: If you have a non-Dutch diploma equivalent to the Dutch VWO diploma you qualify - in principle - for admission to this programme. * For this study programme, mathematics B on VWO level is required.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

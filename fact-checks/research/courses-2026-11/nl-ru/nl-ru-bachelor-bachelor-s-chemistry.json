@@ -1,0 +1,100 @@
+{
+  "uni": "nl-ru",
+  "slug": "bachelor-bachelor-s-chemistry",
+  "sources": {
+    "course": {
+      "url": "https://www.ru.nl/en/education/bachelors/chemistry",
+      "page": "c31f58a3f905",
+      "title": "Bachelor's Chemistry | Radboud University",
+      "organization": "Radboud University",
+      "quotes": [
+        "Bachelor's Chemistry | Radboud University",
+        "Main language English (100%) Study duration 3 years (180 EC)",
+        "Houtlaan 4 6525 XZ Nijmegen",
+        "Degree Bachelor of Science",
+        "Faculty Faculty of Science CROHO"
+      ]
+    },
+    "fees": {
+      "url": "https://www.ru.nl/en/education/bachelors/chemistry/tuition",
+      "page": "320857ba42d9",
+      "title": "Tuition: Bachelor's Chemistry | Radboud University",
+      "organization": "Radboud University",
+      "quotes": [
+        "Academic year 2027 - 2028 Statutory tuition fee €2,771.00 Institutional tuition fee EEA €12,755.00* Institutional tuition fee non-EEA €17,701.00*",
+        "The institutional tuition fees are still subject to change."
+      ]
+    }
+  },
+  "program": {
+    "name": "Bachelor's Chemistry",
+    "degree_type": "BSc",
+    "field": "Chemistry",
+    "faculty": "Faculty of Science",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "Studielink",
+    "source": "course",
+    "summary": "Bachelor's Chemistry, Radboud University; study duration 3 years.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eea",
+      "currency": "EUR",
+      "tuition_annual": 17701,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Institutional tuition fee non-EEA: €17,701 (2027-2028; Radboud says institutional fees are still subject to change)."
+    },
+    {
+      "residency": "eu-eea",
+      "currency": "EUR",
+      "tuition_annual": 2771,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Statutory tuition fee: €2,771 (2027-2028)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "ib",
+      "source": "course",
+      "threshold": "Bachelor's Chemistry: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "a-level",
+      "source": "course",
+      "threshold": "Bachelor's Chemistry: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "course",
+      "threshold": "Bachelor's Chemistry: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "course",
+      "threshold": "Bachelor's Chemistry: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "course",
+      "threshold": "Bachelor's Chemistry: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

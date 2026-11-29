@@ -1,0 +1,108 @@
+{
+  "uni": "nl-um",
+  "slug": "bachelor-psychology",
+  "sources": {
+    "course": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/psychology",
+      "page": "a561b1a38a41",
+      "title": "Psychology | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "Psychology - Come study at Maastricht University",
+        "Language Dutch English Format",
+        "You'll obtain a Bachelor of Science (BSc) degree",
+        "This is a three-year, full-time programme"
+      ]
+    },
+    "fees": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/psychology/tuition-fees",
+      "page": "adb0ba2d7570",
+      "title": "Tuition fees: Psychology | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "Academic year 2027/28 The statutory tuition fee (generally for EU/EEA students) for this programme is: €2,771 The institutional tuition fee (generally for non-EU/EEA students) for this programme is: €13,400"
+      ]
+    },
+    "adm": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/psychology/admission-requirements",
+      "page": "9ed5bc437b56",
+      "title": "Admission requirements: Psychology | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "This means that you go through a selection procedure after applying."
+      ]
+    }
+  },
+  "program": {
+    "name": "Psychology",
+    "degree_type": "BSc",
+    "field": "Psychology",
+    "faculty": "",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "nl",
+      "en"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "Studielink",
+    "source": "course",
+    "summary": "Psychology, Maastricht University; taught in Dutch and English.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eea",
+      "currency": "EUR",
+      "tuition_annual": 13400,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Institutional fee (generally for non-EU/EEA students): €13,400 (2027/28)."
+    },
+    {
+      "residency": "eu-eea",
+      "currency": "EUR",
+      "tuition_annual": 2771,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Statutory fee (generally for EU/EEA students): €2,771 (2027/28)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "ib",
+      "source": "adm",
+      "threshold": "Psychology: Maastricht publishes no minimum grade for your curriculum on this page. It says: This means that you go through a selection procedure after applying.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "a-level",
+      "source": "adm",
+      "threshold": "Psychology: Maastricht publishes no minimum grade for your curriculum on this page. It says: This means that you go through a selection procedure after applying.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "adm",
+      "threshold": "Psychology: Maastricht publishes no minimum grade for your curriculum on this page. It says: This means that you go through a selection procedure after applying.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "adm",
+      "threshold": "Psychology: Maastricht publishes no minimum grade for your curriculum on this page. It says: This means that you go through a selection procedure after applying.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "adm",
+      "threshold": "Psychology: Maastricht publishes no minimum grade for your curriculum on this page. It says: This means that you go through a selection procedure after applying.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

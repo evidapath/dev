@@ -1,0 +1,97 @@
+{
+  "uni": "nl-eur",
+  "slug": "bachelor-double-bachelor-in-economics-and-philosophy-of-economics",
+  "sources": {
+    "course": {
+      "url": "https://www.eur.nl/en/bachelor/double-bachelor-economics-and-philosophy-economics/facts-figures",
+      "page": "90e9cd0c2ec4",
+      "title": "Facts & Figures for Bachelor Double bachelor in Economics and Philosophy of Economics | Erasmus University Rotterdam",
+      "organization": "Erasmus University Rotterdam",
+      "quotes": [
+        "Facts & Figures for Bachelor Double bachelor in Economics and Philosophy of Economics | Erasmus University Rotterdam",
+        "Degree BA, BSc Duration 4 years",
+        "Instruction language English",
+        "Annual tuition fees (2027-2028)** €2.771 (Statutory fee: Dutch / EEA students) €8.600 (Institutional fee: Dutch / EEA students) €14.700 (Institutional fee: non-EEA students)",
+        "Faculty Erasmus School of Economics"
+      ]
+    },
+    "adm": {
+      "url": "https://www.eur.nl/en/bachelor/double-bachelor-economics-and-philosophy-economics/admission",
+      "page": "14d1adba603e",
+      "title": "Admission: Double bachelor in Economics and Philosophy of Economics | Erasmus University Rotterdam",
+      "organization": "Erasmus University Rotterdam",
+      "quotes": []
+    }
+  },
+  "program": {
+    "name": "Double bachelor in Economics and Philosophy of Economics",
+    "degree_type": "BA/BSc",
+    "field": "Economics",
+    "faculty": "Erasmus School of Economics",
+    "duration_years": 4,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "Studielink",
+    "source": "course",
+    "summary": "BA/BSc Double bachelor in Economics and Philosophy of Economics, Erasmus University Rotterdam; 4 years, taught in English.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eea",
+      "currency": "EUR",
+      "tuition_annual": 14700,
+      "academic_year": "2027-2028",
+      "source": "course",
+      "note": "Institutional fee for non-EEA students: €14.700 (2027-2028)."
+    },
+    {
+      "residency": "eu-eea",
+      "currency": "EUR",
+      "tuition_annual": 2771,
+      "academic_year": "2027-2028",
+      "source": "course",
+      "note": "Statutory fee for Dutch/EEA students: €2.771 (2027-2028)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "ib",
+      "source": "adm",
+      "threshold": "Double bachelor in Economics and Philosophy of Economics: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "a-level",
+      "source": "adm",
+      "threshold": "Double bachelor in Economics and Philosophy of Economics: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "adm",
+      "threshold": "Double bachelor in Economics and Philosophy of Economics: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "adm",
+      "threshold": "Double bachelor in Economics and Philosophy of Economics: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "adm",
+      "threshold": "Double bachelor in Economics and Philosophy of Economics: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

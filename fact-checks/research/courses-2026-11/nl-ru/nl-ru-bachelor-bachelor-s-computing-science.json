@@ -1,0 +1,100 @@
+{
+  "uni": "nl-ru",
+  "slug": "bachelor-bachelor-s-computing-science",
+  "sources": {
+    "course": {
+      "url": "https://www.ru.nl/en/education/bachelors/computing-science",
+      "page": "3056b991975f",
+      "title": "Bachelor's Computing Science | Radboud University",
+      "organization": "Radboud University",
+      "quotes": [
+        "Bachelor's Computing Science | Radboud University",
+        "Main language English (100%) Study duration 3 years (180 EC)",
+        "Houtlaan 4 6525 XZ Nijmegen",
+        "Degree Bachelor of Science",
+        "Faculty Faculty of Science CROHO"
+      ]
+    },
+    "fees": {
+      "url": "https://www.ru.nl/en/education/bachelors/computing-science/tuition",
+      "page": "4577208cd3d2",
+      "title": "Tuition: Bachelor's Computing Science | Radboud University",
+      "organization": "Radboud University",
+      "quotes": [
+        "Academic year 2027 - 2028 Statutory tuition fee €2,771.00 Institutional tuition fee EEA €12,755.00* Institutional tuition fee non-EEA €17,701.00*",
+        "The institutional tuition fees are still subject to change."
+      ]
+    }
+  },
+  "program": {
+    "name": "Bachelor's Computing Science",
+    "degree_type": "BSc",
+    "field": "Computer Science",
+    "faculty": "Faculty of Science",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "Studielink",
+    "source": "course",
+    "summary": "Bachelor's Computing Science, Radboud University; study duration 3 years.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eea",
+      "currency": "EUR",
+      "tuition_annual": 17701,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Institutional tuition fee non-EEA: €17,701 (2027-2028; Radboud says institutional fees are still subject to change)."
+    },
+    {
+      "residency": "eu-eea",
+      "currency": "EUR",
+      "tuition_annual": 2771,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Statutory tuition fee: €2,771 (2027-2028)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "ib",
+      "source": "course",
+      "threshold": "Bachelor's Computing Science: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "a-level",
+      "source": "course",
+      "threshold": "Bachelor's Computing Science: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "course",
+      "threshold": "Bachelor's Computing Science: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "course",
+      "threshold": "Bachelor's Computing Science: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "course",
+      "threshold": "Bachelor's Computing Science: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "uni": "nl-um",
+  "slug": "bachelor-european-public-health",
+  "sources": {
+    "course": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-public-health",
+      "page": "11681c31bd18",
+      "title": "European Public Health | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "European Public Health - Come study at Maastricht University",
+        "Language English Format",
+        "This is a three-year, full-time programme"
+      ]
+    },
+    "fees": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-public-health/tuition-fees",
+      "page": "832248ab6b92",
+      "title": "Tuition fees: European Public Health | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "Academic year 2027/28 The statutory tuition fee (generally for EU/EEA students) for this programme is: €2,771 The institutional tuition fee (generally for non-EU/EEA students) for this programme is: €18,700"
+      ]
+    },
+    "adm": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-public-health/admission-requirements",
+      "page": "96357b66ebbb",
+      "title": "Admission requirements: European Public Health | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "European Public Health"
+      ]
+    }
+  },
+  "program": {
+    "name": "European Public Health",
+    "degree_type": "Bachelor",
+    "field": "Public Health",
+    "faculty": "",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "Studielink",
+    "source": "course",
+    "summary": "European Public Health, Maastricht University; taught in English.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eea",
+      "currency": "EUR",
+      "tuition_annual": 18700,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Institutional fee (generally for non-EU/EEA students): €18,700 (2027/28)."
+    },
+    {
+      "residency": "eu-eea",
+      "currency": "EUR",
+      "tuition_annual": 2771,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Statutory fee (generally for EU/EEA students): €2,771 (2027/28)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "ib",
+      "source": "adm",
+      "threshold": "European Public Health: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "a-level",
+      "source": "adm",
+      "threshold": "European Public Health: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "adm",
+      "threshold": "European Public Health: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "adm",
+      "threshold": "European Public Health: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "adm",
+      "threshold": "European Public Health: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

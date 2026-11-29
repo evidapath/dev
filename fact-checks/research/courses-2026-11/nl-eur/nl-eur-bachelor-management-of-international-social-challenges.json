@@ -1,0 +1,97 @@
+{
+  "uni": "nl-eur",
+  "slug": "bachelor-management-of-international-social-challenges",
+  "sources": {
+    "course": {
+      "url": "https://www.eur.nl/en/bachelor/management-international-social-challenges/facts-figures",
+      "page": "f62c32799928",
+      "title": "Facts & Figures for Bachelor Management of International Social Challenges | Erasmus University Rotterdam",
+      "organization": "Erasmus University Rotterdam",
+      "quotes": [
+        "Facts & Figures for Bachelor Management of International Social Challenges | Erasmus University Rotterdam",
+        "Degree BSc Duration 3 years",
+        "Instruction language English",
+        "Annual tuition fees (2027-2028)** €2.771 (Statutory fee: Dutch / EEA students) €8.600 (Institutional fee: Dutch / EEA students) €14.700 (Institutional fee: non-EEA students)",
+        "Faculty Erasmus School of Social and Behavioural Sciences"
+      ]
+    },
+    "adm": {
+      "url": "https://www.eur.nl/en/bachelor/management-international-social-challenges/admission",
+      "page": "9073bd56d419",
+      "title": "Admission: Management of International Social Challenges | Erasmus University Rotterdam",
+      "organization": "Erasmus University Rotterdam",
+      "quotes": []
+    }
+  },
+  "program": {
+    "name": "Management of International Social Challenges",
+    "degree_type": "BSc",
+    "field": "Business",
+    "faculty": "Erasmus School of Social and Behavioural Sciences",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "Studielink",
+    "source": "course",
+    "summary": "BSc Management of International Social Challenges, Erasmus University Rotterdam; 3 years, taught in English.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eea",
+      "currency": "EUR",
+      "tuition_annual": 14700,
+      "academic_year": "2027-2028",
+      "source": "course",
+      "note": "Institutional fee for non-EEA students: €14.700 (2027-2028)."
+    },
+    {
+      "residency": "eu-eea",
+      "currency": "EUR",
+      "tuition_annual": 2771,
+      "academic_year": "2027-2028",
+      "source": "course",
+      "note": "Statutory fee for Dutch/EEA students: €2.771 (2027-2028)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "ib",
+      "source": "adm",
+      "threshold": "Management of International Social Challenges: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "a-level",
+      "source": "adm",
+      "threshold": "Management of International Social Challenges: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "adm",
+      "threshold": "Management of International Social Challenges: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "adm",
+      "threshold": "Management of International Social Challenges: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "adm",
+      "threshold": "Management of International Social Challenges: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

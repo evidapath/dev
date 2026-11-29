@@ -1,0 +1,114 @@
+{
+  "uni": "nl-um",
+  "slug": "bachelor-urban-sustainability-studies",
+  "sources": {
+    "course": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/urban-sustainability-studies",
+      "page": "70f08a160fad",
+      "title": "Urban Sustainability Studies | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "Urban Sustainability Studies - Come study at Maastricht University",
+        "Language English Format"
+      ]
+    },
+    "fees": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/urban-sustainability-studies/tuition-fees",
+      "page": "dea2585a00d3",
+      "title": "Tuition fees: Urban Sustainability Studies | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "Academic year 2027/28 The statutory tuition fee (generally for EU/EEA students) for this programme is: €2,771 The institutional tuition fee (generally for non-EU/EEA students) for this programme is: €18,700"
+      ]
+    },
+    "cur": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/urban-sustainability-studies/courses-and-curriculum",
+      "page": "a804b2fa3f2d",
+      "title": "Courses and curriculum: Urban Sustainability Studies | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "The 3-year bachelor’s programme"
+      ]
+    },
+    "adm": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/urban-sustainability-studies/admission-requirements",
+      "page": "4eb515be9713",
+      "title": "Admission requirements: Urban Sustainability Studies | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "Urban Sustainability Studies"
+      ]
+    }
+  },
+  "program": {
+    "name": "Urban Sustainability Studies",
+    "degree_type": "Bachelor",
+    "field": "Urban Studies",
+    "faculty": "",
+    "duration_years": 3,
+    "duration_source": "cur",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "Studielink",
+    "source": "course",
+    "summary": "Urban Sustainability Studies, Maastricht University; taught in English.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eea",
+      "currency": "EUR",
+      "tuition_annual": 18700,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Institutional fee (generally for non-EU/EEA students): €18,700 (2027/28)."
+    },
+    {
+      "residency": "eu-eea",
+      "currency": "EUR",
+      "tuition_annual": 2771,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Statutory fee (generally for EU/EEA students): €2,771 (2027/28)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "ib",
+      "source": "adm",
+      "threshold": "Urban Sustainability Studies: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "a-level",
+      "source": "adm",
+      "threshold": "Urban Sustainability Studies: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "adm",
+      "threshold": "Urban Sustainability Studies: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "adm",
+      "threshold": "Urban Sustainability Studies: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "adm",
+      "threshold": "Urban Sustainability Studies: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

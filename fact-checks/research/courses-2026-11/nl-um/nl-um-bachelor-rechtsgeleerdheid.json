@@ -1,0 +1,107 @@
+{
+  "uni": "nl-um",
+  "slug": "bachelor-rechtsgeleerdheid",
+  "sources": {
+    "course": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/rechtsgeleerdheid",
+      "page": "390975f6b8c4",
+      "title": "Rechtsgeleerdheid | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "Rechtsgeleerdheid - Come study at Maastricht University",
+        "Language Dutch Format",
+        "You'll obtain a Bachelor of Laws (LLB) degree",
+        "This is a three-year, full-time programme"
+      ]
+    },
+    "fees": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/rechtsgeleerdheid/tuition-fees",
+      "page": "b35e0b478c3e",
+      "title": "Tuition fees: Rechtsgeleerdheid | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "Academic year 2027/28 The statutory tuition fee (generally for EU/EEA students) for this programme is: €2,771 The institutional tuition fee (generally for non-EU/EEA students) for this programme is: €13,400"
+      ]
+    },
+    "adm": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/rechtsgeleerdheid/admission-requirements",
+      "page": "cb4acbab72f1",
+      "title": "Admission requirements: Rechtsgeleerdheid | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "Rechtsgeleerdheid"
+      ]
+    }
+  },
+  "program": {
+    "name": "Rechtsgeleerdheid",
+    "degree_type": "LLB",
+    "field": "Rechtsgeleerdheid",
+    "faculty": "",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "nl"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "Studielink",
+    "source": "course",
+    "summary": "Rechtsgeleerdheid, Maastricht University; taught in Dutch.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eea",
+      "currency": "EUR",
+      "tuition_annual": 13400,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Institutional fee (generally for non-EU/EEA students): €13,400 (2027/28)."
+    },
+    {
+      "residency": "eu-eea",
+      "currency": "EUR",
+      "tuition_annual": 2771,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Statutory fee (generally for EU/EEA students): €2,771 (2027/28)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "ib",
+      "source": "adm",
+      "threshold": "Rechtsgeleerdheid: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "a-level",
+      "source": "adm",
+      "threshold": "Rechtsgeleerdheid: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "adm",
+      "threshold": "Rechtsgeleerdheid: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "adm",
+      "threshold": "Rechtsgeleerdheid: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "adm",
+      "threshold": "Rechtsgeleerdheid: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

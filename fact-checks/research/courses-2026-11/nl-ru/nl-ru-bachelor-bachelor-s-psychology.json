@@ -1,0 +1,142 @@
+{
+  "uni": "nl-ru",
+  "slug": "bachelor-bachelor-s-psychology",
+  "sources": {
+    "course": {
+      "url": "https://www.ru.nl/en/education/bachelors/psychology",
+      "page": "2de570ddc62b",
+      "title": "Bachelor's Psychology | Radboud University",
+      "organization": "Radboud University",
+      "quotes": [
+        "Bachelor's Psychology | Radboud University",
+        "Main language English Study duration 3 years (180 EC)",
+        "Houtlaan 4 6525 XZ Nijmegen",
+        "Degree Bachelor of Science",
+        "Faculty Faculty of Social Sciences CROHO"
+      ]
+    },
+    "fees": {
+      "url": "https://www.ru.nl/en/education/bachelors/psychology/tuition",
+      "page": "951753ecc43d",
+      "title": "Tuition: Bachelor's Psychology | Radboud University",
+      "organization": "Radboud University",
+      "quotes": [
+        "Academic year 2027 - 2028 Statutory tuition fee €2,771.00 Institutional tuition fee EEA €9,427.00* Institutional tuition fee non-EEA €13,812.00*",
+        "The institutional tuition fees are still subject to change."
+      ]
+    },
+    "adm": {
+      "url": "https://www.ru.nl/en/education/bachelors/psychology/admission-and-application",
+      "page": "5241c46624c6",
+      "title": "Admission and application: Bachelor's Psychology | Radboud University",
+      "organization": "Radboud University",
+      "quotes": [
+        "If the level of your previous education is assessed as sufficient, you are considered admissible.",
+        "Diploma-specific requirements To see whether you may be admissible, please fill out the Eligibility Check form by clicking the button below.",
+        "Steps Step 1: Submit an enrolment application in Studielink If you wish to apply for a numerus fixus study programme, you will need to make sure that you submit your enrolment request in Studielink by 15 January at the latest .",
+        "TOEFL iBT certificate with a total score of at least 80, and all four sub-scores at least 20; IELTS Academic test certificate with an overall score of at least 6.0, and all four sub-scores at least 6."
+      ]
+    }
+  },
+  "program": {
+    "name": "Bachelor's Psychology",
+    "degree_type": "BSc",
+    "field": "Psychology",
+    "faculty": "Faculty of Social Sciences",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "Studielink",
+    "source": "course",
+    "summary": "Bachelor's Psychology, Radboud University; study duration 3 years.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eea",
+      "currency": "EUR",
+      "tuition_annual": 13812,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Institutional tuition fee non-EEA: €13,812 (2027-2028; Radboud says institutional fees are still subject to change)."
+    },
+    {
+      "residency": "eu-eea",
+      "currency": "EUR",
+      "tuition_annual": 2771,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Statutory tuition fee: €2,771 (2027-2028)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "ib",
+      "source": "adm",
+      "threshold": "Bachelor's Psychology: Radboud publishes no minimum grade for your curriculum on this page. It says: If the level of your previous education is assessed as sufficient, you are considered admissible. Diploma-specific requirements To see whether you may be admissible, please fill out the Eligibility Check form by clicking the button below. Steps Step 1: Submit an enrolment application in Studielink If you wish to apply for a numerus fixus study programme, you will need to make sure that you submit your enrolment request in Studielink by 15 January at the latest .",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "TOEFL iBT / IELTS Academic",
+        "source": "adm",
+        "min_score": "TOEFL iBT 80 (each part 20); IELTS Academic 6.0 (each part 6).",
+        "notes": "TOEFL Home Edition and IELTS Online are not accepted."
+      }
+    },
+    {
+      "curriculum": "a-level",
+      "source": "adm",
+      "threshold": "Bachelor's Psychology: Radboud publishes no minimum grade for your curriculum on this page. It says: If the level of your previous education is assessed as sufficient, you are considered admissible. Diploma-specific requirements To see whether you may be admissible, please fill out the Eligibility Check form by clicking the button below. Steps Step 1: Submit an enrolment application in Studielink If you wish to apply for a numerus fixus study programme, you will need to make sure that you submit your enrolment request in Studielink by 15 January at the latest .",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "TOEFL iBT / IELTS Academic",
+        "source": "adm",
+        "min_score": "TOEFL iBT 80 (each part 20); IELTS Academic 6.0 (each part 6).",
+        "notes": "TOEFL Home Edition and IELTS Online are not accepted."
+      }
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "adm",
+      "threshold": "Bachelor's Psychology: Radboud publishes no minimum grade for your curriculum on this page. It says: If the level of your previous education is assessed as sufficient, you are considered admissible. Diploma-specific requirements To see whether you may be admissible, please fill out the Eligibility Check form by clicking the button below. Steps Step 1: Submit an enrolment application in Studielink If you wish to apply for a numerus fixus study programme, you will need to make sure that you submit your enrolment request in Studielink by 15 January at the latest .",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "TOEFL iBT / IELTS Academic",
+        "source": "adm",
+        "min_score": "TOEFL iBT 80 (each part 20); IELTS Academic 6.0 (each part 6).",
+        "notes": "TOEFL Home Edition and IELTS Online are not accepted."
+      }
+    },
+    {
+      "curriculum": "cbse",
+      "source": "adm",
+      "threshold": "Bachelor's Psychology: Radboud publishes no minimum grade for your curriculum on this page. It says: If the level of your previous education is assessed as sufficient, you are considered admissible. Diploma-specific requirements To see whether you may be admissible, please fill out the Eligibility Check form by clicking the button below. Steps Step 1: Submit an enrolment application in Studielink If you wish to apply for a numerus fixus study programme, you will need to make sure that you submit your enrolment request in Studielink by 15 January at the latest .",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "TOEFL iBT / IELTS Academic",
+        "source": "adm",
+        "min_score": "TOEFL iBT 80 (each part 20); IELTS Academic 6.0 (each part 6).",
+        "notes": "TOEFL Home Edition and IELTS Online are not accepted."
+      }
+    },
+    {
+      "curriculum": "international-other",
+      "source": "adm",
+      "threshold": "Bachelor's Psychology: Radboud publishes no minimum grade for your curriculum on this page. It says: If the level of your previous education is assessed as sufficient, you are considered admissible. Diploma-specific requirements To see whether you may be admissible, please fill out the Eligibility Check form by clicking the button below. Steps Step 1: Submit an enrolment application in Studielink If you wish to apply for a numerus fixus study programme, you will need to make sure that you submit your enrolment request in Studielink by 15 January at the latest .",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "TOEFL iBT / IELTS Academic",
+        "source": "adm",
+        "min_score": "TOEFL iBT 80 (each part 20); IELTS Academic 6.0 (each part 6).",
+        "notes": "TOEFL Home Edition and IELTS Online are not accepted."
+      }
+    }
+  ]
+}

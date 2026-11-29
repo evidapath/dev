@@ -965,6 +965,8 @@ export function overallPercent(text: string): number | null {
     )
       continue;
     if (SUBJECT.test(before.split(/[;.]/).pop() ?? "")) continue;
+    // "Grades 75%: your average counts most" is a selection weighting, not a minimum.
+    if (/^\s*:/.test(after) || /\b(?:weight|counts? for|worth)\s*$/i.test(before)) continue;
     return Number(m[1]);
   }
   return null;

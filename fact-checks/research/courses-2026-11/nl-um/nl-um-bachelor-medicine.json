@@ -1,0 +1,108 @@
+{
+  "uni": "nl-um",
+  "slug": "bachelor-medicine",
+  "sources": {
+    "course": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/medicine",
+      "page": "0d0c9aa5aa51",
+      "title": "Medicine | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "Medicine - Come study at Maastricht University",
+        "Language Dutch Format",
+        "You'll obtain a Bachelor of Science (BSc) degree",
+        "This is a three-year, full-time programme"
+      ]
+    },
+    "fees": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/medicine/tuition-fees",
+      "page": "de6c7e618e2a",
+      "title": "Tuition fees: Medicine | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "Academic year 2027/28 The statutory tuition fee (generally for EU/EEA students) for this programme is: €2,771 The institutional tuition fee (generally for non-EU/EEA students) for this programme is: €32,000"
+      ]
+    },
+    "adm": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/medicine/admission-requirements",
+      "page": "e37cfadf8dcd",
+      "title": "Admission requirements: Medicine | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "If you have a non-Dutch diploma equivalent to the Dutch VWO diploma you qualify - in principle - for admission to this programme.",
+        "The addendum to the portfolio (round 1 selection procedure) You can find information about the addendum to the portfolio in the relevant task in the MyApplication portal."
+      ]
+    }
+  },
+  "program": {
+    "name": "Medicine",
+    "degree_type": "BSc",
+    "field": "Medicine",
+    "faculty": "",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "nl"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "Studielink",
+    "source": "course",
+    "summary": "Medicine, Maastricht University; taught in Dutch.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eea",
+      "currency": "EUR",
+      "tuition_annual": 32000,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Institutional fee (generally for non-EU/EEA students): €32,000 (2027/28)."
+    },
+    {
+      "residency": "eu-eea",
+      "currency": "EUR",
+      "tuition_annual": 2771,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Statutory fee (generally for EU/EEA students): €2,771 (2027/28)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "ib",
+      "source": "adm",
+      "threshold": "Medicine: Maastricht publishes no minimum grade for your curriculum on this page. It says: If you have a non-Dutch diploma equivalent to the Dutch VWO diploma you qualify - in principle - for admission to this programme. The addendum to the portfolio (round 1 selection procedure) You can find information about the addendum to the portfolio in the relevant task in the MyApplication portal.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "a-level",
+      "source": "adm",
+      "threshold": "Medicine: Maastricht publishes no minimum grade for your curriculum on this page. It says: If you have a non-Dutch diploma equivalent to the Dutch VWO diploma you qualify - in principle - for admission to this programme. The addendum to the portfolio (round 1 selection procedure) You can find information about the addendum to the portfolio in the relevant task in the MyApplication portal.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "adm",
+      "threshold": "Medicine: Maastricht publishes no minimum grade for your curriculum on this page. It says: If you have a non-Dutch diploma equivalent to the Dutch VWO diploma you qualify - in principle - for admission to this programme. The addendum to the portfolio (round 1 selection procedure) You can find information about the addendum to the portfolio in the relevant task in the MyApplication portal.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "adm",
+      "threshold": "Medicine: Maastricht publishes no minimum grade for your curriculum on this page. It says: If you have a non-Dutch diploma equivalent to the Dutch VWO diploma you qualify - in principle - for admission to this programme. The addendum to the portfolio (round 1 selection procedure) You can find information about the addendum to the portfolio in the relevant task in the MyApplication portal.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "adm",
+      "threshold": "Medicine: Maastricht publishes no minimum grade for your curriculum on this page. It says: If you have a non-Dutch diploma equivalent to the Dutch VWO diploma you qualify - in principle - for admission to this programme. The addendum to the portfolio (round 1 selection procedure) You can find information about the addendum to the portfolio in the relevant task in the MyApplication portal.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

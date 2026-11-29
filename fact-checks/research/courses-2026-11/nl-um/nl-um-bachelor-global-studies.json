@@ -1,0 +1,107 @@
+{
+  "uni": "nl-um",
+  "slug": "bachelor-global-studies",
+  "sources": {
+    "course": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/global-studies",
+      "page": "b9ae6c2ce8e7",
+      "title": "Global Studies | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "Global Studies - Come study at Maastricht University",
+        "Language English Format",
+        "You'll obtain a Bachelor of Science (BSc) degree",
+        "This is a three-year, full-time programme"
+      ]
+    },
+    "fees": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/global-studies/tuition-fees",
+      "page": "57235038ee65",
+      "title": "Tuition fees: Global Studies | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "Academic year 2027/28 The statutory tuition fee (generally for EU/EEA students) for this programme is: €4,595 The institutional tuition fee (generally for non-EU/EEA students) for this programme is: €18,700"
+      ]
+    },
+    "adm": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/global-studies/admission-requirements",
+      "page": "ed2dc45826d7",
+      "title": "Admission requirements: Global Studies | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "If you have a non-Dutch diploma equivalent to the Dutch VWO diploma you qualify - in principle - for admission to this programme."
+      ]
+    }
+  },
+  "program": {
+    "name": "Global Studies",
+    "degree_type": "BSc",
+    "field": "Global Studies",
+    "faculty": "",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "Studielink",
+    "source": "course",
+    "summary": "Global Studies, Maastricht University; taught in English.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eea",
+      "currency": "EUR",
+      "tuition_annual": 18700,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Institutional fee (generally for non-EU/EEA students): €18,700 (2027/28)."
+    },
+    {
+      "residency": "eu-eea",
+      "currency": "EUR",
+      "tuition_annual": 4595,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Statutory fee (generally for EU/EEA students): €4,595 (2027/28)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "ib",
+      "source": "adm",
+      "threshold": "Global Studies: Maastricht publishes no minimum grade for your curriculum on this page. It says: If you have a non-Dutch diploma equivalent to the Dutch VWO diploma you qualify - in principle - for admission to this programme.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "a-level",
+      "source": "adm",
+      "threshold": "Global Studies: Maastricht publishes no minimum grade for your curriculum on this page. It says: If you have a non-Dutch diploma equivalent to the Dutch VWO diploma you qualify - in principle - for admission to this programme.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "adm",
+      "threshold": "Global Studies: Maastricht publishes no minimum grade for your curriculum on this page. It says: If you have a non-Dutch diploma equivalent to the Dutch VWO diploma you qualify - in principle - for admission to this programme.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "adm",
+      "threshold": "Global Studies: Maastricht publishes no minimum grade for your curriculum on this page. It says: If you have a non-Dutch diploma equivalent to the Dutch VWO diploma you qualify - in principle - for admission to this programme.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "adm",
+      "threshold": "Global Studies: Maastricht publishes no minimum grade for your curriculum on this page. It says: If you have a non-Dutch diploma equivalent to the Dutch VWO diploma you qualify - in principle - for admission to this programme.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

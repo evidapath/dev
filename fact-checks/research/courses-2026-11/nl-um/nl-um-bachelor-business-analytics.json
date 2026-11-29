@@ -1,0 +1,107 @@
+{
+  "uni": "nl-um",
+  "slug": "bachelor-business-analytics",
+  "sources": {
+    "course": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/business-analytics",
+      "page": "bd6d62990b15",
+      "title": "Business Analytics | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "Business Analytics - Come study at Maastricht University",
+        "Language English Format",
+        "You'll obtain a Bachelor of Science (BSc) degree",
+        "This is a three-year, full-time programme"
+      ]
+    },
+    "fees": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/business-analytics/tuition-fees",
+      "page": "8f39ec1b1263",
+      "title": "Tuition fees: Business Analytics | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "Academic year 2027/28 The statutory tuition fee (generally for EU/EEA students) for this programme is: €2,771 The institutional tuition fee (generally for non-EU/EEA students) for this programme is: €13,400"
+      ]
+    },
+    "adm": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/business-analytics/admission-requirements",
+      "page": "0f47e862e19a",
+      "title": "Admission requirements: Business Analytics | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "* For this study programme, mathematics B on VWO level is required."
+      ]
+    }
+  },
+  "program": {
+    "name": "Business Analytics",
+    "degree_type": "BSc",
+    "field": "Business",
+    "faculty": "",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "Studielink",
+    "source": "course",
+    "summary": "Business Analytics, Maastricht University; taught in English.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eea",
+      "currency": "EUR",
+      "tuition_annual": 13400,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Institutional fee (generally for non-EU/EEA students): €13,400 (2027/28)."
+    },
+    {
+      "residency": "eu-eea",
+      "currency": "EUR",
+      "tuition_annual": 2771,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Statutory fee (generally for EU/EEA students): €2,771 (2027/28)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "ib",
+      "source": "adm",
+      "threshold": "Business Analytics: Maastricht publishes no minimum grade for your curriculum on this page. It says: * For this study programme, mathematics B on VWO level is required.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "a-level",
+      "source": "adm",
+      "threshold": "Business Analytics: Maastricht publishes no minimum grade for your curriculum on this page. It says: * For this study programme, mathematics B on VWO level is required.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "adm",
+      "threshold": "Business Analytics: Maastricht publishes no minimum grade for your curriculum on this page. It says: * For this study programme, mathematics B on VWO level is required.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "adm",
+      "threshold": "Business Analytics: Maastricht publishes no minimum grade for your curriculum on this page. It says: * For this study programme, mathematics B on VWO level is required.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "adm",
+      "threshold": "Business Analytics: Maastricht publishes no minimum grade for your curriculum on this page. It says: * For this study programme, mathematics B on VWO level is required.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

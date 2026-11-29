@@ -1,0 +1,49 @@
+{
+  "uni": "nl-ru",
+  "name": "Radboud University",
+  "aliases": [
+    "Radboud Universiteit",
+    "Radboud University Nijmegen"
+  ],
+  "type": "public",
+  "website": "https://www.ru.nl",
+  "country": {
+    "cc": "nl",
+    "name": "Netherlands",
+    "currency": "EUR"
+  },
+  "city": {
+    "slug": "nl-nijmegen",
+    "name": "Nijmegen"
+  },
+  "sources": {
+    "main": {
+      "url": "https://www.ru.nl/en/education/bachelors/american-studies",
+      "page": "e68cc614f94b",
+      "title": "Bachelor's American Studies | Radboud University",
+      "organization": "Radboud University",
+      "quotes": [
+        "Bachelor's American Studies | Radboud University",
+        "Main language English Study duration 3 years (180 EC)",
+        "Houtlaan 4 6525 XZ Nijmegen",
+        "Degree Bachelor of Arts",
+        "Faculty Faculty of Arts CROHO"
+      ]
+    }
+  },
+  "main_source": "main",
+  "residency": [
+    {
+      "key": "non-eea",
+      "label": "Non-EU/EEA students",
+      "description": "Institutional tuition fee for non-EEA students.",
+      "source": "main"
+    },
+    {
+      "key": "eu-eea",
+      "label": "EU/EEA students",
+      "description": "Statutory tuition fee.",
+      "source": "main"
+    }
+  ]
+}

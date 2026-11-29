@@ -1,0 +1,141 @@
+{
+  "uni": "nl-ru",
+  "slug": "bachelor-bachelor-s-artificial-intelligence",
+  "sources": {
+    "course": {
+      "url": "https://www.ru.nl/en/education/bachelors/artificial-intelligence",
+      "page": "10405e046afe",
+      "title": "Bachelor's Artificial Intelligence | Radboud University",
+      "organization": "Radboud University",
+      "quotes": [
+        "Bachelor's Artificial Intelligence | Radboud University",
+        "Main language English Study duration 3 years (180 EC)",
+        "Houtlaan 4 6525 XZ Nijmegen",
+        "Degree Bachelor of Science",
+        "Faculty Faculty of Social Sciences CROHO"
+      ]
+    },
+    "fees": {
+      "url": "https://www.ru.nl/en/education/bachelors/artificial-intelligence/tuition",
+      "page": "4c2ab9e32bc6",
+      "title": "Tuition: Bachelor's Artificial Intelligence | Radboud University",
+      "organization": "Radboud University",
+      "quotes": [
+        "Academic year 2027 - 2028 Statutory tuition fee €2,771.00 Institutional tuition fee EEA €12,755.00* Institutional tuition fee non-EEA €17,701.00*",
+        "The institutional tuition fees are still subject to change."
+      ]
+    },
+    "adm": {
+      "url": "https://www.ru.nl/en/education/bachelors/artificial-intelligence/admission-and-application",
+      "page": "4da9b6abbfa3",
+      "title": "Admission and application: Bachelor's Artificial Intelligence | Radboud University",
+      "organization": "Radboud University",
+      "quotes": [
+        "If the level of your previous education is assessed as sufficient, you are considered admissible.",
+        "Diploma-specific requirements To see whether you may be admissible, please fill out the Eligibility Check form by clicking the button below.",
+        "TOEFL iBT certificate with a total score of at least 80, and all four sub-scores at least 20; IELTS Academic test certificate with an overall score of at least 6.0, and all four sub-scores at least 6."
+      ]
+    }
+  },
+  "program": {
+    "name": "Bachelor's Artificial Intelligence",
+    "degree_type": "BSc",
+    "field": "Computer Science",
+    "faculty": "Faculty of Social Sciences",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "Studielink",
+    "source": "course",
+    "summary": "Bachelor's Artificial Intelligence, Radboud University; study duration 3 years.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eea",
+      "currency": "EUR",
+      "tuition_annual": 17701,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Institutional tuition fee non-EEA: €17,701 (2027-2028; Radboud says institutional fees are still subject to change)."
+    },
+    {
+      "residency": "eu-eea",
+      "currency": "EUR",
+      "tuition_annual": 2771,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Statutory tuition fee: €2,771 (2027-2028)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "ib",
+      "source": "adm",
+      "threshold": "Bachelor's Artificial Intelligence: Radboud publishes no minimum grade for your curriculum on this page. It says: If the level of your previous education is assessed as sufficient, you are considered admissible. Diploma-specific requirements To see whether you may be admissible, please fill out the Eligibility Check form by clicking the button below.",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "TOEFL iBT / IELTS Academic",
+        "source": "adm",
+        "min_score": "TOEFL iBT 80 (each part 20); IELTS Academic 6.0 (each part 6).",
+        "notes": "TOEFL Home Edition and IELTS Online are not accepted."
+      }
+    },
+    {
+      "curriculum": "a-level",
+      "source": "adm",
+      "threshold": "Bachelor's Artificial Intelligence: Radboud publishes no minimum grade for your curriculum on this page. It says: If the level of your previous education is assessed as sufficient, you are considered admissible. Diploma-specific requirements To see whether you may be admissible, please fill out the Eligibility Check form by clicking the button below.",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "TOEFL iBT / IELTS Academic",
+        "source": "adm",
+        "min_score": "TOEFL iBT 80 (each part 20); IELTS Academic 6.0 (each part 6).",
+        "notes": "TOEFL Home Edition and IELTS Online are not accepted."
+      }
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "adm",
+      "threshold": "Bachelor's Artificial Intelligence: Radboud publishes no minimum grade for your curriculum on this page. It says: If the level of your previous education is assessed as sufficient, you are considered admissible. Diploma-specific requirements To see whether you may be admissible, please fill out the Eligibility Check form by clicking the button below.",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "TOEFL iBT / IELTS Academic",
+        "source": "adm",
+        "min_score": "TOEFL iBT 80 (each part 20); IELTS Academic 6.0 (each part 6).",
+        "notes": "TOEFL Home Edition and IELTS Online are not accepted."
+      }
+    },
+    {
+      "curriculum": "cbse",
+      "source": "adm",
+      "threshold": "Bachelor's Artificial Intelligence: Radboud publishes no minimum grade for your curriculum on this page. It says: If the level of your previous education is assessed as sufficient, you are considered admissible. Diploma-specific requirements To see whether you may be admissible, please fill out the Eligibility Check form by clicking the button below.",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "TOEFL iBT / IELTS Academic",
+        "source": "adm",
+        "min_score": "TOEFL iBT 80 (each part 20); IELTS Academic 6.0 (each part 6).",
+        "notes": "TOEFL Home Edition and IELTS Online are not accepted."
+      }
+    },
+    {
+      "curriculum": "international-other",
+      "source": "adm",
+      "threshold": "Bachelor's Artificial Intelligence: Radboud publishes no minimum grade for your curriculum on this page. It says: If the level of your previous education is assessed as sufficient, you are considered admissible. Diploma-specific requirements To see whether you may be admissible, please fill out the Eligibility Check form by clicking the button below.",
+      "required_subjects": [],
+      "tests": [],
+      "english": {
+        "test_name": "TOEFL iBT / IELTS Academic",
+        "source": "adm",
+        "min_score": "TOEFL iBT 80 (each part 20); IELTS Academic 6.0 (each part 6).",
+        "notes": "TOEFL Home Edition and IELTS Online are not accepted."
+      }
+    }
+  ]
+}

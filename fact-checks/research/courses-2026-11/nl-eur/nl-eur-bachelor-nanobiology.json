@@ -1,0 +1,97 @@
+{
+  "uni": "nl-eur",
+  "slug": "bachelor-nanobiology",
+  "sources": {
+    "course": {
+      "url": "https://www.eur.nl/en/bachelor/nanobiology/facts-figures",
+      "page": "1f8612bebb9b",
+      "title": "Facts & Figures for Bachelor Nanobiology | Erasmus University Rotterdam",
+      "organization": "Erasmus University Rotterdam",
+      "quotes": [
+        "Facts & Figures for Bachelor Nanobiology | Erasmus University Rotterdam",
+        "Degree BSc Duration 3 years",
+        "Instruction language English",
+        "Annual tuition fees (2027-2028)** €2.771 (Statutory fee: Dutch / EEA students) €20.563 (Institutional fee: Dutch / EEA students) €20.563 (Institutional fee: non-EEA students)",
+        "Faculty Erasmus MC"
+      ]
+    },
+    "adm": {
+      "url": "https://www.eur.nl/en/bachelor/nanobiology/admission",
+      "page": "81856d191772",
+      "title": "Admission: Nanobiology | Erasmus University Rotterdam",
+      "organization": "Erasmus University Rotterdam",
+      "quotes": []
+    }
+  },
+  "program": {
+    "name": "Nanobiology",
+    "degree_type": "BSc",
+    "field": "Nanobiology",
+    "faculty": "Erasmus MC",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "Studielink",
+    "source": "course",
+    "summary": "BSc Nanobiology, Erasmus University Rotterdam; 3 years, taught in English.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eea",
+      "currency": "EUR",
+      "tuition_annual": 20563,
+      "academic_year": "2027-2028",
+      "source": "course",
+      "note": "Institutional fee for non-EEA students: €20.563 (2027-2028)."
+    },
+    {
+      "residency": "eu-eea",
+      "currency": "EUR",
+      "tuition_annual": 2771,
+      "academic_year": "2027-2028",
+      "source": "course",
+      "note": "Statutory fee for Dutch/EEA students: €2.771 (2027-2028)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "ib",
+      "source": "adm",
+      "threshold": "Nanobiology: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "a-level",
+      "source": "adm",
+      "threshold": "Nanobiology: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "adm",
+      "threshold": "Nanobiology: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "adm",
+      "threshold": "Nanobiology: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "adm",
+      "threshold": "Nanobiology: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "uni": "nl-ru",
+  "slug": "bachelor-bachelor-s-english-language-and-culture",
+  "sources": {
+    "course": {
+      "url": "https://www.ru.nl/en/education/bachelors/english-language-and-culture",
+      "page": "f560dc62a278",
+      "title": "Bachelor's English Language and Culture | Radboud University",
+      "organization": "Radboud University",
+      "quotes": [
+        "Bachelor's English Language and Culture | Radboud University",
+        "Main language English Study duration 3 years (180 EC)",
+        "Houtlaan 4 6525 XZ Nijmegen",
+        "Degree Bachelor of Arts",
+        "Faculty Faculty of Arts CROHO"
+      ]
+    },
+    "fees": {
+      "url": "https://www.ru.nl/en/education/bachelors/english-language-and-culture/tuition",
+      "page": "6a8019670812",
+      "title": "Tuition: Bachelor's English Language and Culture | Radboud University",
+      "organization": "Radboud University",
+      "quotes": [
+        "Academic year 2027 - 2028 Statutory tuition fee €2,771.00 Institutional tuition fee EEA €9,427.00* Institutional tuition fee non-EEA €13,812.00*",
+        "The institutional tuition fees are still subject to change."
+      ]
+    }
+  },
+  "program": {
+    "name": "Bachelor's English Language and Culture",
+    "degree_type": "BA",
+    "field": "English",
+    "faculty": "Faculty of Arts",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "Studielink",
+    "source": "course",
+    "summary": "Bachelor's English Language and Culture, Radboud University; study duration 3 years.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eea",
+      "currency": "EUR",
+      "tuition_annual": 13812,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Institutional tuition fee non-EEA: €13,812 (2027-2028; Radboud says institutional fees are still subject to change)."
+    },
+    {
+      "residency": "eu-eea",
+      "currency": "EUR",
+      "tuition_annual": 2771,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Statutory tuition fee: €2,771 (2027-2028)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "ib",
+      "source": "course",
+      "threshold": "Bachelor's English Language and Culture: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "a-level",
+      "source": "course",
+      "threshold": "Bachelor's English Language and Culture: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "course",
+      "threshold": "Bachelor's English Language and Culture: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "course",
+      "threshold": "Bachelor's English Language and Culture: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "course",
+      "threshold": "Bachelor's English Language and Culture: no diploma or grade rule could be read from the admission page text.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

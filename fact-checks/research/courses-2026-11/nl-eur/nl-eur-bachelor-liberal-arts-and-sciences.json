@@ -1,0 +1,99 @@
+{
+  "uni": "nl-eur",
+  "slug": "bachelor-liberal-arts-and-sciences",
+  "sources": {
+    "course": {
+      "url": "https://www.eur.nl/en/bachelor/liberal-arts-and-sciences/facts-figures",
+      "page": "7b545100b329",
+      "title": "Facts & Figures for Bachelor Liberal Arts and Sciences | Erasmus University Rotterdam",
+      "organization": "Erasmus University Rotterdam",
+      "quotes": [
+        "Facts & Figures for Bachelor Liberal Arts and Sciences | Erasmus University Rotterdam",
+        "Degree BSc Duration 3 years",
+        "Instruction language English",
+        "Annual tuition fees (2027-2028)** €6.000 (Statutory fee: Dutch / EEA students) €6.000 (Institutional fee: Dutch / EEA students) €17.800 (Institutional fee: non-EEA students)",
+        "Faculty Erasmus University College"
+      ]
+    },
+    "adm": {
+      "url": "https://www.eur.nl/en/bachelor/liberal-arts-and-sciences/admission",
+      "page": "b5e302189a4b",
+      "title": "Admission: Liberal Arts and Sciences | Erasmus University Rotterdam",
+      "organization": "Erasmus University Rotterdam",
+      "quotes": [
+        "Our selection process aims to understand your unique potential and how you can contribute to our dynamic academic environment."
+      ]
+    }
+  },
+  "program": {
+    "name": "Liberal Arts and Sciences",
+    "degree_type": "BSc",
+    "field": "Art",
+    "faculty": "Erasmus University College",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "Studielink",
+    "source": "course",
+    "summary": "BSc Liberal Arts and Sciences, Erasmus University Rotterdam; 3 years, taught in English.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eea",
+      "currency": "EUR",
+      "tuition_annual": 17800,
+      "academic_year": "2027-2028",
+      "source": "course",
+      "note": "Institutional fee for non-EEA students: €17.800 (2027-2028)."
+    },
+    {
+      "residency": "eu-eea",
+      "currency": "EUR",
+      "tuition_annual": 6000,
+      "academic_year": "2027-2028",
+      "source": "course",
+      "note": "Statutory fee for Dutch/EEA students: €6.000 (2027-2028)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "ib",
+      "source": "adm",
+      "threshold": "Liberal Arts and Sciences: Erasmus publishes no minimum grade for your curriculum on this page. It says: Our selection process aims to understand your unique potential and how you can contribute to our dynamic academic environment.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "a-level",
+      "source": "adm",
+      "threshold": "Liberal Arts and Sciences: Erasmus publishes no minimum grade for your curriculum on this page. It says: Our selection process aims to understand your unique potential and how you can contribute to our dynamic academic environment.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "adm",
+      "threshold": "Liberal Arts and Sciences: Erasmus publishes no minimum grade for your curriculum on this page. It says: Our selection process aims to understand your unique potential and how you can contribute to our dynamic academic environment.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "adm",
+      "threshold": "Liberal Arts and Sciences: Erasmus publishes no minimum grade for your curriculum on this page. It says: Our selection process aims to understand your unique potential and how you can contribute to our dynamic academic environment.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "adm",
+      "threshold": "Liberal Arts and Sciences: Erasmus publishes no minimum grade for your curriculum on this page. It says: Our selection process aims to understand your unique potential and how you can contribute to our dynamic academic environment.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

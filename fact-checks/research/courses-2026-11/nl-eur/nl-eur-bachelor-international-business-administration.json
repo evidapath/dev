@@ -1,0 +1,101 @@
+{
+  "uni": "nl-eur",
+  "slug": "bachelor-international-business-administration",
+  "sources": {
+    "course": {
+      "url": "https://www.eur.nl/en/bachelor/bachelor-international-business-administration/facts-figures",
+      "page": "9bf12d53d245",
+      "title": "Facts & Figures for Bachelor Bachelor International Business Administration | Erasmus University Rotterdam",
+      "organization": "Erasmus University Rotterdam",
+      "quotes": [
+        "Facts & Figures for Bachelor Bachelor International Business Administration | Erasmus University Rotterdam",
+        "Degree BSc Duration 3 years",
+        "Instruction language English",
+        "Annual tuition fees (2027-2028) €2.771 (Statutory fee: Dutch / EEA students) €8.600 (Institutional fee: Dutch / EEA students) €15.200 (Institutional fee: non-EEA students)",
+        "Faculty Rotterdam School of Management, Erasmus University"
+      ]
+    },
+    "adm": {
+      "url": "https://www.eur.nl/en/bachelor/bachelor-international-business-administration/admission",
+      "page": "6f04cbd513ce",
+      "title": "Admission: Bachelor International Business Administration | Erasmus University Rotterdam",
+      "organization": "Erasmus University Rotterdam",
+      "quotes": [
+        "As a numerux fixus programme, IBA applicants are given selection points, which are used for ranking and selecting the top 650 applicants.",
+        "The selection points are based on your grades and your motivation; Grades 75%: Your average grade counts the most for the final ranking.",
+        "You must also meet the minimum English and Mathematics requirements listed for your diploma type."
+      ]
+    }
+  },
+  "program": {
+    "name": "International Business Administration",
+    "degree_type": "BSc",
+    "field": "Business",
+    "faculty": "Rotterdam School of Management, Erasmus University",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "Studielink",
+    "source": "course",
+    "summary": "BSc International Business Administration, Erasmus University Rotterdam; 3 years, taught in English.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eea",
+      "currency": "EUR",
+      "tuition_annual": 15200,
+      "academic_year": "2027-2028",
+      "source": "course",
+      "note": "Institutional fee for non-EEA students: €15.200 (2027-2028)."
+    },
+    {
+      "residency": "eu-eea",
+      "currency": "EUR",
+      "tuition_annual": 2771,
+      "academic_year": "2027-2028",
+      "source": "course",
+      "note": "Statutory fee for Dutch/EEA students: €2.771 (2027-2028)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "ib",
+      "source": "adm",
+      "threshold": "International Business Administration: Erasmus publishes no minimum grade for your curriculum on this page. It says: As a numerux fixus programme, IBA applicants are given selection points, which are used for ranking and selecting the top 650 applicants. The selection points are based on your grades and your motivation; Grades 75%: Your average grade counts the most for the final ranking. You must also meet the minimum English and Mathematics requirements listed for your diploma type.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "a-level",
+      "source": "adm",
+      "threshold": "International Business Administration: Erasmus publishes no minimum grade for your curriculum on this page. It says: As a numerux fixus programme, IBA applicants are given selection points, which are used for ranking and selecting the top 650 applicants. The selection points are based on your grades and your motivation; Grades 75%: Your average grade counts the most for the final ranking. You must also meet the minimum English and Mathematics requirements listed for your diploma type.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "adm",
+      "threshold": "International Business Administration: Erasmus publishes no minimum grade for your curriculum on this page. It says: As a numerux fixus programme, IBA applicants are given selection points, which are used for ranking and selecting the top 650 applicants. The selection points are based on your grades and your motivation; Grades 75%: Your average grade counts the most for the final ranking. You must also meet the minimum English and Mathematics requirements listed for your diploma type.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "adm",
+      "threshold": "International Business Administration: Erasmus publishes no minimum grade for your curriculum on this page. It says: As a numerux fixus programme, IBA applicants are given selection points, which are used for ranking and selecting the top 650 applicants. The selection points are based on your grades and your motivation; Grades 75%: Your average grade counts the most for the final ranking. You must also meet the minimum English and Mathematics requirements listed for your diploma type.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "adm",
+      "threshold": "International Business Administration: Erasmus publishes no minimum grade for your curriculum on this page. It says: As a numerux fixus programme, IBA applicants are given selection points, which are used for ranking and selecting the top 650 applicants. The selection points are based on your grades and your motivation; Grades 75%: Your average grade counts the most for the final ranking. You must also meet the minimum English and Mathematics requirements listed for your diploma type.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

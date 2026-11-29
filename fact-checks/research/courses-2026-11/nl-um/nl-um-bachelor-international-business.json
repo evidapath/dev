@@ -1,0 +1,107 @@
+{
+  "uni": "nl-um",
+  "slug": "bachelor-international-business",
+  "sources": {
+    "course": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/international-business",
+      "page": "631c2f469d9b",
+      "title": "International Business | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "International Business - Come study at Maastricht University",
+        "Language English Format",
+        "You'll obtain a Bachelor of Science (BSc) degree",
+        "This is a three-year, full-time programme"
+      ]
+    },
+    "fees": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/international-business/tuition-fees",
+      "page": "080883edfb3c",
+      "title": "Tuition fees: International Business | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "Academic year 2027/28 The statutory tuition fee (generally for EU/EEA students) for this programme is: €2,771 The institutional tuition fee (generally for non-EU/EEA students) for this programme is: €13,400"
+      ]
+    },
+    "adm": {
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/international-business/admission-requirements",
+      "page": "73dbc162a79b",
+      "title": "Admission requirements: International Business | Maastricht University",
+      "organization": "Maastricht University",
+      "quotes": [
+        "International Business is a numerus fixus programme with selection by Maastricht School of Business and Economics."
+      ]
+    }
+  },
+  "program": {
+    "name": "International Business",
+    "degree_type": "BSc",
+    "field": "Business",
+    "faculty": "",
+    "duration_years": 3,
+    "duration_source": "course",
+    "languages": [
+      "en"
+    ],
+    "entry_year": "2027-2028",
+    "platform": "Studielink",
+    "source": "course",
+    "summary": "International Business, Maastricht University; taught in English.",
+    "application_requirements": []
+  },
+  "costs": [
+    {
+      "residency": "non-eea",
+      "currency": "EUR",
+      "tuition_annual": 13400,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Institutional fee (generally for non-EU/EEA students): €13,400 (2027/28)."
+    },
+    {
+      "residency": "eu-eea",
+      "currency": "EUR",
+      "tuition_annual": 2771,
+      "academic_year": "2027-2028",
+      "source": "fees",
+      "note": "Statutory fee (generally for EU/EEA students): €2,771 (2027/28)."
+    }
+  ],
+  "admissions": [
+    {
+      "curriculum": "ib",
+      "source": "adm",
+      "threshold": "International Business: Maastricht publishes no minimum grade for your curriculum on this page. It says: International Business is a numerus fixus programme with selection by Maastricht School of Business and Economics.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "a-level",
+      "source": "adm",
+      "threshold": "International Business: Maastricht publishes no minimum grade for your curriculum on this page. It says: International Business is a numerus fixus programme with selection by Maastricht School of Business and Economics.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "us-hs",
+      "source": "adm",
+      "threshold": "International Business: Maastricht publishes no minimum grade for your curriculum on this page. It says: International Business is a numerus fixus programme with selection by Maastricht School of Business and Economics.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "cbse",
+      "source": "adm",
+      "threshold": "International Business: Maastricht publishes no minimum grade for your curriculum on this page. It says: International Business is a numerus fixus programme with selection by Maastricht School of Business and Economics.",
+      "required_subjects": [],
+      "tests": []
+    },
+    {
+      "curriculum": "international-other",
+      "source": "adm",
+      "threshold": "International Business: Maastricht publishes no minimum grade for your curriculum on this page. It says: International Business is a numerus fixus programme with selection by Maastricht School of Business and Economics.",
+      "required_subjects": [],
+      "tests": []
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "uni": "nl-eur",
+  "name": "Erasmus University Rotterdam",
+  "aliases": [
+    "EUR",
+    "Erasmus Universiteit Rotterdam"
+  ],
+  "type": "public",
+  "website": "https://www.eur.nl",
+  "country": {
+    "cc": "nl",
+    "name": "Netherlands",
+    "currency": "EUR"
+  },
+  "city": {
+    "slug": "nl-rotterdam",
+    "name": "Rotterdam"
+  },
+  "sources": {
+    "main": {
+      "url": "https://www.eur.nl/en/bachelor/bachelor-international-business-administration/facts-figures",
+      "page": "9bf12d53d245",
+      "title": "Facts & Figures for Bachelor Bachelor International Business Administration | Erasmus University Rotterdam",
+      "organization": "Erasmus University Rotterdam",
+      "quotes": [
+        "Facts & Figures for Bachelor Bachelor International Business Administration | Erasmus University Rotterdam",
+        "Degree BSc Duration 3 years",
+        "Instruction language English",
+        "Annual tuition fees (2027-2028) €2.771 (Statutory fee: Dutch / EEA students) €8.600 (Institutional fee: Dutch / EEA students) €15.200 (Institutional fee: non-EEA students)",
+        "Faculty Rotterdam School of Management, Erasmus University"
+      ]
+    }
+  },
+  "main_source": "main",
+  "residency": [
+    {
+      "key": "non-eea",
+      "label": "Non-EU/EEA students",
+      "description": "Institutional tuition fee for non-EEA students.",
+      "source": "main"
+    },
+    {
+      "key": "eu-eea",
+      "label": "EU/EEA students",
+      "description": "Statutory tuition fee for Dutch/EEA students (first bachelor's).",
+      "source": "main"
+    }
+  ]
+}
