@@ -673,3 +673,26 @@ EGP, IRR), or Spanish/French catalogues without a checkable length.
 ## 2026-11-29: entry requirements for 44 universities
 
 See `fact-checks/research/admissions-2026-11/README.md`. Pending files: `fact-checks/pending/2026-11-29-adm-*.ndjson` (57 files, dry-run HTTP 200).
+
+## 2026-12-03: storage restructure (Sanity document limit)
+
+Sanity's free plan allows 10,000 documents; staging held 11,683, so nothing new could be saved.
+`scripts/research/fold.py` moves each fee row (costProfile) and entry row (admissionsRequirement)
+into its programme (`program.costs[]`, `program.admissions[]`) with its residency / curriculum
+category copied in, and deletes the separate documents. Source documents (sourceRecord) stay as
+they are, and every row keeps its source links.
+
+- Pending set: `fact-checks/pending/2026-12-03-fold-01.ndjson` to `-62` (live data folded, plus
+  everything not yet applied: Ghent, Grenoble Alpes, UPC, Sorbonne, Paris-Saclay, Erasmus,
+  Maastricht, Radboud, Trinity College Dublin, St Andrews and the 57 entry-row files). Apply in
+  order: files 01-59 move existing data (each lowers the count), 60-62 add the new universities.
+- Count: 11,683 now, 6,129 after (155 universities, 3,204 programmes, 2,179 sources).
+- Tested: the app's own queries give identical results on the folded data (Find My Path data
+  4,048,609 characters both sides; answers page 3,235 fee rows and 2,506 entry rows identical);
+  `scripts/research/sim` gives 0 differences for three students (248 result rows); all 62 files
+  pass Sanity's dry run.
+- Where live and an old pending file disagreed (370 records: Bonn durations, ADU fees, source
+  details), live was kept: it holds later corrections.
+- Backup before the fold: `.research-cache/backups/sanity-staging-2026-12-03.ndjson`.
+- To check: Sanity Studio shows the new programme fields as "unknown fields" until the schema
+  gets `costs` / `admissions` arrays (data and site unaffected).

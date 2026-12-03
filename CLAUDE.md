@@ -118,6 +118,12 @@ What they mean in practice here:
    when shared required subjects are quoted), `tuition_formula`, `tuition_per_credit` +
    `degree_credits` or `credits_per_year`, `tuition_per_term` + `terms_per_year` +
    `terms_evidence` (+ `mandatory_per_term`), `duration_source`, `deadline`.
+   Then fold (Sanity's free plan holds 10,000 documents; since 2026-12-03 fees and entry rows
+   live inside the programme as `program.costs[]` / `program.admissions[]`, never as separate
+   costProfile/admissionsRequirement documents):
+   `python3 -I scripts/research/backup.py .research-cache/backups/<date>.ndjson && python3 -I scripts/research/fold.py .research-cache/backups/<date>.ndjson fact-checks/pending/<date>-<name> <out.ndjson>`
+   (writes `<date>-<name>-NN.ndjson`; patches carry `ifRevisionID`). Old-format pending files
+   are in `fact-checks/pending/superseded-by-fold/`: never apply those.
 4. Keep only new records when re-building a folder that was partly applied:
    `python3 -I scripts/research/keep_new.py <out.ndjson> <pending.ndjson>`.
 5. Dry-run against Sanity (`/data/mutate/staging?dryRun=true`), check patched excerpts only

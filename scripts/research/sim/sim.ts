@@ -13,7 +13,9 @@ const byId = new Map(docs.map((d) => [d._id, d]));
 for (const file of process.argv[2]!.split(",")) for (const line of readFileSync(file, "utf8").split("\n").filter(Boolean)) {
   const m = JSON.parse(line);
   if (m.createOrReplace) { byId.set(m.createOrReplace._id, m.createOrReplace); continue; }
+  if (m.delete) { byId.delete(m.delete.id); continue; }
   const doc = byId.get(m.patch.id); if (!doc) continue;
+  for (const k of m.patch.unset ?? []) delete doc[k];
   for (const [k, v] of Object.entries(m.patch.set ?? {})) {
     const parts = k.split("."); let o: any = doc;
     for (const part of parts.slice(0, -1)) o = o[part] ??= {};

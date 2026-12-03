@@ -65,6 +65,31 @@ const ADMISSIONS_QUERY = `*[_type=="admissionsRequirement" && defined(program_re
   "source": source_refs[0]->{url, title}
 }`;
 
+// The same rows stored inside the programme (scripts/research/fold.py). Both shapes are read
+// while either exists; flattened to CostRow/AdmissionRow in getAnswersFromSanity.
+const EMBEDDED_QUERY = `*[_type=="program" && (count(costs) > 0 || count(admissions) > 0)]{
+  "programme": {program_name, degree_type,
+    "uni": university_ref->{id, canonical_name, "country": country_ref->name, "city": primary_city_ref->name}},
+  "costs": costs[defined(tuition_annual)]{
+    tuition_annual, currency, academic_year, verification_status, tuition_basis,
+    "feeNote": extension_metadata.fields[key=="fee_note"][0].value,
+    "residencyLabel": residency_label,
+    "source": source_refs[0]->{url, title}
+  },
+  "admissions": admissions[]{
+    curriculum_type, academic_threshold, verification_status, academic_year,
+    "tests": standardized_tests[]{test_name, required, notes},
+    "english": language_requirements[]{language, min_score},
+    "source": source_refs[0]->{url, title}
+  }
+}`;
+
+interface EmbeddedRow {
+  programme: CostRow["programme"];
+  costs: Omit<CostRow, "programme">[] | null;
+  admissions: Omit<AdmissionRow, "programme">[] | null;
+}
+
 interface CostRow {
   tuition_annual: number;
   currency: string | null;
@@ -136,10 +161,17 @@ const ENGLISH_ASKED = ["ae-uaeu"];
 const SAT_ASKED = ["ae-aus", "us-harvard", "us-mit"];
 
 export async function getAnswersFromSanity(): Promise<AnswersData> {
-  const [costRows, admissionRows] = await Promise.all([
+  const [docCosts, docAdmissions, embedded] = await Promise.all([
     sanityQuery<CostRow[]>(COSTS_QUERY),
     sanityQuery<AdmissionRow[]>(ADMISSIONS_QUERY),
+    sanityQuery<EmbeddedRow[]>(EMBEDDED_QUERY),
   ]);
+  const costRows: CostRow[] = [...docCosts];
+  const admissionRows: AdmissionRow[] = [...docAdmissions];
+  for (const e of embedded) {
+    for (const c of e.costs ?? []) costRows.push({ ...c, programme: e.programme });
+    for (const a of e.admissions ?? []) admissionRows.push({ ...a, programme: e.programme });
+  }
 
   // Fees international students pay: the international tier, or one fee for everyone.
   const fees: (FeeFact & { country: string })[] = [];

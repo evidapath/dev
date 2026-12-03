@@ -47,7 +47,17 @@ const UNIVERSITIES_FLAT_QUERY = `{
   "programs": *[_type=="program"] | order(program_name){
     _id, "uni": university_ref._ref,
     program_name, degree_type, duration_value, duration_unit, field_of_study,
-    language_of_instruction, record_status
+    language_of_instruction, record_status,
+    "costsE": costs[]{
+      tuition_annual, tuition_basis, mandatory_fees_annual, estimated_living_costs_annual,
+      living_cost_source_note, "livingBasis": living_cost_source_basis.kind, verification_status,
+      currency, duration_years, "residencyDesc": residency_description, "residencyLabel": residency_label
+    },
+    "admissionsE": admissions[]{
+      curriculum_type, academic_threshold, student_summary, required_subjects, verification_status,
+      "tests": standardized_tests[]{test_name, required, notes},
+      "languages": language_requirements[]{language, min_score}
+    }
   },
   "costs": *[_type=="costProfile"]{
     "prog": program_ref._ref,
@@ -67,7 +77,14 @@ const UNIVERSITIES_FLAT_QUERY = `{
 interface FlatResult {
   unis: (Omit<SanityUniversity, "deadlines" | "programs"> & { _id: string })[];
   plans: (SanityDeadline & { uni: string | null })[];
-  programs: (Omit<SanityProgram, "costs" | "admissions"> & { _id: string; uni: string | null })[];
+  // costsE/admissionsE: fees and entry rows stored inside the programme (scripts/research/fold.py);
+  // costs/admissions: the older separate documents. Both are read while either exists.
+  programs: (Omit<SanityProgram, "costs" | "admissions"> & {
+    _id: string;
+    uni: string | null;
+    costsE: SanityCost[] | null;
+    admissionsE: SanityAdmissionReq[] | null;
+  })[];
   costs: (SanityCost & { prog: string | null })[];
   admissions: (SanityAdmissionReq & { prog: string | null })[];
 }
@@ -93,10 +110,10 @@ function joinFlat(f: FlatResult): SanityUniversity[] {
   return (f.unis || []).map(({ _id, scholarshipCount, ...u }) => ({
     ...u,
     deadlines: (plans.get(_id) ?? []).map(({ uni: _u, ...d }) => d),
-    programs: (programs.get(_id) ?? []).map(({ _id: pid, uni: _u, ...p }) => ({
+    programs: (programs.get(_id) ?? []).map(({ _id: pid, uni: _u, costsE, admissionsE, ...p }) => ({
       ...p,
-      costs: (costs.get(pid) ?? []).map(({ prog: _p, ...c }) => c),
-      admissions: (admissions.get(pid) ?? []).map(({ prog: _p, ...a }) => a),
+      costs: [...(costs.get(pid) ?? []).map(({ prog: _p, ...c }) => c), ...(costsE ?? [])],
+      admissions: [...(admissions.get(pid) ?? []).map(({ prog: _p, ...a }) => a), ...(admissionsE ?? [])],
     })),
     scholarshipCount,
   }));
