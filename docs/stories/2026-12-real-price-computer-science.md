@@ -12,9 +12,10 @@ approximate and our calculation.
 
 ## Headline (draft)
 
-The same subject, taught in English, costs from about US$24,000 in total tuition (Charles University,
-Prague) to about US$292,000 (Boston University) for international students: a gap of more than
-twelve times. The cheaper options are mostly 3-year bachelor's degrees in Europe.
+The same subject, taught in English, costs from about US$21,000 in total tuition (KAIST, South Korea)
+and about US$24,000 (Charles University, Prague) to about US$292,000 (Boston University) for
+international students: a gap of about fourteen times. Several of the cheaper options are 3-year
+bachelor's degrees in Europe.
 
 ## Table (tuition only, international / non-EU fee)
 
