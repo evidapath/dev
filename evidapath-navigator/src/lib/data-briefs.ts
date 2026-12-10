@@ -1,4 +1,5 @@
 import { annualCostUsd } from "./budget";
+import { toUsd } from "./fx.functions";
 import { fmtDate, teachingLanguage, usd } from "./decision-engine";
 import type { LiveData } from "./use-live-data";
 import type { ProgramView, University } from "./mock-data";
@@ -175,6 +176,46 @@ export function buildBriefs(data: LiveData): Brief[] {
       .map(({ u, d }) => ({ label: `${flagName(u)} · ${d.label}`, value: fmtDate(d.deadline!) })),
     basis: "official application deadlines",
   });
+
+  // 6. Whole-degree tuition for computer science taught in English
+  const cs = new Map<string, { u: University; p: ProgramView; total: number; usd: number }>();
+  for (const u of unis) {
+    for (const p of u.programDetails ?? []) {
+      const t = p.costs.tuitionPerYear;
+      // A computer science degree: the field and the name both say so (not a joint degree
+      // that only mentions it, e.g. "Medicinal Chemistry and Computer Science").
+      if (!/^computer science\b/i.test(p.fieldOfStudy) || !/computer science/i.test(p.name)) continue;
+      if (teachingLanguage(p) || p.costs.notChecked) continue;
+      if (t == null || !p.costs.currency || !(p.durationYears > 0)) continue;
+      const total = t * p.durationYears;
+      const inUsd = toUsd(total, p.costs.currency, fx);
+      if (inUsd == null) continue;
+      const prev = cs.get(u.id);
+      if (!prev || inUsd < prev.usd) cs.set(u.id, { u, p, total, usd: inUsd });
+    }
+  }
+  const csList = [...cs.values()].sort((a, b) => a.usd - b.usd);
+  if (csList.length >= 6) {
+    const low = csList[0]!;
+    const high = csList[csList.length - 1]!;
+    const shown = [...csList.slice(0, 5), high];
+    const threeYear = csList.slice(0, 5).filter((x) => x.p.durationYears <= 3).length;
+    briefs.push({
+      slug: "computer-science-whole-degree",
+      category: "Affordability",
+      title: "What a computer science degree taught in English costs in tuition",
+      lead: `Across ${csList.length} universities, tuition for a whole computer science degree taught in English runs from ≈ ${usd(low.usd)} to ≈ ${usd(high.usd)}: about ${Math.round(high.usd / low.usd)}× apart. ${threeYear} of the 5 cheapest are degrees of 3 years or less.`,
+      takeaway:
+        "This is tuition × degree length only. Living costs, compulsory fees and later-year rises come on top, and some universities publish only the first year's fee.",
+      columns: ["University · programme", "Whole-degree tuition (USD)"],
+      rows: shown.map(({ u, p, total, usd: inUsd }) => ({
+        label: `${flagName(u)} · ${p.name} (${p.durationYears} yrs, ${Math.round(total).toLocaleString("en-US")} ${p.costs.currency})`,
+        value: `≈ ${usd(inUsd)}`,
+      })),
+      basis: `${csList.length} universities with a checked tuition figure for an English-taught computer science degree`,
+      money: true,
+    });
+  }
 
   return briefs;
 }
