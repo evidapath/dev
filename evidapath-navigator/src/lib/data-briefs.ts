@@ -184,7 +184,8 @@ export function buildBriefs(data: LiveData): Brief[] {
       const t = p.costs.tuitionPerYear;
       // A computer science degree: the field and the name both say so (not a joint degree
       // that only mentions it, e.g. "Medicinal Chemistry and Computer Science").
-      if (!/^computer science\b/i.test(p.fieldOfStudy) || !/computer science/i.test(p.name)) continue;
+      if (!/^computer science\b/i.test(p.fieldOfStudy) || !/computer science/i.test(p.name))
+        continue;
       if (teachingLanguage(p) || p.costs.notChecked) continue;
       if (t == null || !p.costs.currency || !(p.durationYears > 0)) continue;
       const total = t * p.durationYears;
