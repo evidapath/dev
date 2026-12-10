@@ -1,6 +1,6 @@
 # The real price of a computer science degree taught in English (DRAFT, not published)
 
-Status: draft for review, 8 Dec 2026. Not on the site yet. Every fee below was re-read on the
+Status: 8 Dec 2026 draft. A live version is on the site's Data Briefs page (computer-science-whole-degree), computed from the records, after the next deploy. Every fee below was re-read on the
 university's own page on 8 Dec 2026; rows that could not be re-read that day are left out (list at
 the end). Whole-degree tuition = yearly tuition x degree length (our calculation). Degree lengths come
 from EvidaPath's records (checked against course pages in Nov 2026). Living costs, compulsory fees
@@ -46,7 +46,9 @@ Notes to check before publishing:
 ## Data to check in EvidaPath (found while building this)
 
 - University of Vienna, Freiburg, Heidelberg, Tübingen, American University of Sharjah: the cost
-  record's year field says "per semester"; confirm the stored figure is yearly.
+  record's year field says "per semester". Checked 10 Dec 2026: the stored figure is yearly (e.g.
+  Vienna's fee note: "tuition €726.72 + Students' Union fee €26.20 = €752.92 per semester", stored as
+  €1,453.44 tuition a year). Only the label is misleading; no fix to the figures needed.
 - University of Bonn, Miskolc, Obuda, Pécs, Khalifa: fee year not stated on the source.
 - UAE (AED) programmes: no official AED rate fetched (UAE Central Bank page returned 403), so not converted.
 - Boston University appears once per computer science programme (5 records); fine in the app, but
