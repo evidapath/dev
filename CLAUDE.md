@@ -94,12 +94,20 @@ What they mean in practice here:
   what is uncertain, with the figures and sources. Never "should work": tested or not.
 - List data problems found in existing records as "to check" unless fixed from a source.
 - End every report with the full copy-paste commands in one block (Subhan pastes it whole):
-  apply file(s) → staging build + deploy → GHL dry run + push, chained with `&&`, then
-  "preview and publish in AI Studio". Never "same as before". Template:
+  apply file(s) → staging build + deploy, chained with `&&`, then "preview and publish in
+  AI Studio". Never "same as before". Template:
 
   ```
-  cd ~/Desktop/evidapath && scripts/apply-sanity-mutations.sh fact-checks/pending/<file>.ndjson && cd ~/Desktop/evidapath/evidapath-navigator && bun install && bun run build:cf && cd ../deploy/cloudflare && npx wrangler@4 deploy && cd ~/Desktop/evidapath && scripts/sync-ghl.sh && scripts/sync-ghl.sh --push
+  cd ~/Desktop/evidapath && scripts/apply-sanity-mutations.sh fact-checks/pending/<file>.ndjson && cd ~/Desktop/evidapath/evidapath-navigator && bun install && bun run build:cf && cd ../deploy/cloudflare && npx wrangler@4 deploy
   ```
+
+## The app code (since 13 Dec 2026)
+
+The VeridaPath app and its tools live in GHL's repo `sub7an/evidapath-navigator`, synced both
+ways with GHL AI Studio. The old monorepo-to-GHL sync script is retired (it would overwrite work
+built in GHL). App fixes are committed to GHL's repo (only the files changed, by name: on macOS
+three case-clashing route files show as modified and must not be committed), then Subhan pushes,
+checks the AI Studio preview and publishes. See `docs/tool-tests/README.md`.
 
 ## How data gets in (the verified workflow)
 
