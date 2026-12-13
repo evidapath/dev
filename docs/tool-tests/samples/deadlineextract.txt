@@ -1,0 +1,8 @@
+# DeadlineExtract test inputs: real public pages; compare each extracted date to the page text by hand.
+## D1 (UK, single deadline style)
+https://www.ucas.com/undergraduate/applying-to-university/when-to-apply-and-key-dates
+## D2 (US, ED/EA/RD rounds)
+https://admission.princeton.edu/apply
+## D3 negative test: a page with no deadlines (tool must return none, not invent)
+https://en.wikipedia.org/wiki/University
+## Expected: every date shown must appear on the page; unclear ones flagged; no dates invented.

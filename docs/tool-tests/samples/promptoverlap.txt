@@ -1,0 +1,14 @@
+# PromptOverlap test inputs (fictional prompts written for testing).
+## School A
+1. Describe a community you belong to and your place in it. (250 words)
+2. Why are you interested in attending School A? Mention specific programs. (200 words)
+## School B
+1. Tell us about a time you were part of a group and what you contributed. (300 words)
+2. What intellectual topic excites you and why? (250 words)
+## School C
+1. Reflect on a challenge you faced and what you learned. (250 words)
+2. What would you add to our campus community? (150 words)
+## Expected
+- A1, B1 and C2 share a "community/contribution" story.
+- A2 must stay unique (why-us).
+- No essays may be written by the tool.

@@ -1,0 +1,22 @@
+NORTHFIELD INTERNATIONAL SCHOOL (FICTIONAL - TEST DOCUMENT)
+Official Academic Transcript
+Student: Test Student A          Student ID: TS-0001
+Date of birth: 01/01/2009        Date issued: 10 December 2026
+Programme: IB Diploma Programme
+
+GRADE 11 (2025-2026)                     Grade   Credits
+  English A: Literature HL                6       1.0
+  Mathematics: Analysis HL                7       1.0
+  Physics HL                              6       1.0
+  Spanish B SL                            5       1.0
+  History SL                              6       1.0
+  Computer Science SL                     7       1.0
+
+GRADE 12 (2026-2027) - IN PROGRESS
+  English A: Literature HL                IP      1.0
+  Mathematics: Analysis HL                IP      1.0
+  Physics HL                              IP      1.0
+
+Cumulative GPA (school scale 1-7): 6.17
+Grading scale: 7 excellent ... 1 very poor. IP = in progress.
+Registrar signature: ____________ (fictional)

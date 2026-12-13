@@ -1,0 +1,10 @@
+# Activity150 test inputs (fictional). Each block: input, then what must NOT appear in output.
+## A1 long description (272 chars), limit 150
+I was the founder and president of the Robotics Club at my high school, where I recruited and trained over 40 students, organized weekly build sessions, raised $3,200 through local sponsorships, and led our team to 2nd place at the 2025 state championship out of 38 teams.
+# Must keep: founder/president, 40 students, $3,200, 2nd of 38. Must NOT add: awards, titles, numbers not above.
+## A2 no numbers, limit 150 (tool must not invent any numbers)
+I volunteer at the local animal shelter on weekends where I help clean kennels, walk dogs, and sometimes help with adoption events and talking to families who want to adopt a pet.
+## A3 already short (60 chars), limit 150: should return unchanged or nearly
+Varsity soccer captain; led warmups and team meetings.
+## A4 UC limit 350, long text (should fit 350 without inventing)
+Over three summers I worked part-time at my family's grocery store, starting at the register and later managing inventory orders for produce, training two new employees, and redesigning the shelf layout which customers said made it easier to find items, while also translating for Spanish-speaking customers and handling end-of-day cash reconciliation.
