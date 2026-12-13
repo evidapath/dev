@@ -14,6 +14,14 @@
 # the GHL project. Check whether GHL then republishes evidapath.com on its own.
 set -euo pipefail
 
+# RETIRED 13 Dec 2026: the app is now built in GHL AI Studio (VeridaPath tools), and GHL's repo has
+# work that is not in this monorepo. Syncing from here would overwrite it. Fixes go straight into
+# sub7an/evidapath-navigator instead (see docs/tool-tests/README.md, "How the app code is worked on now").
+if [[ "${LEGACY_SYNC_I_KNOW:-}" != "1" ]]; then
+  echo "sync-ghl.sh is retired: the app now lives in GHL's repo. See docs/tool-tests/README.md." >&2
+  exit 3
+fi
+
 GHL_REPO="${GHL_REPO:-https://github.com/sub7an/evidapath-navigator.git}"
 PREFIX="evidapath-navigator"
 MARK="Sync from evidapath/dev@"
