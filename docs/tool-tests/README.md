@@ -32,3 +32,22 @@ or an agent, can rerun the same tests. Each file says what the output must and m
 - Prices on the site differ from the planning sheet (sheet: Activity150 $5, TranscriptCSV $9/file,
   DeadlineExtract $9/year; site: Activity150 Plus $19, TranscriptCSV 10 credits $19, PromptOverlap Plus
   $29, Family Report $19, Student Pass $59).
+
+## Fixes (13 Dec 2026), commit c027f5b in sub7an/evidapath-navigator (GHL's repo)
+- Activity150: when the AI doesn't answer, the page now shows an error and asks to try again,
+  instead of offering the student's own text cut off mid-sentence as three "versions".
+- Activity150 examples: "recruited and led 12 tutors" -> "managed 12 volunteer tutors" (as in the original);
+  "coached 15 juniors" -> "coached younger students" (the original gives no number).
+- OfferLetterCompare: with one offer the heading says "Add a second offer to compare".
+- PromptOverlap: sample Calder prompt no longer motto-based; AI instruction example no longer lists
+  "the school's motto" as a must-cover item (it contradicted the rule that motto prompts stay separate).
+- Not changed: the lowercase route files (deadlineextract.tsx etc.) are intentional 301 redirects to the
+  camel-case routes; they only clash on case-insensitive disks (macOS), not on GHL's Linux build.
+
+## How the app code is worked on now (agreed 13 Dec 2026)
+- The app (VeridaPath, all tools) lives in GHL's repo, sub7an/evidapath-navigator. GHL syncs it both ways.
+- Suhail builds and publishes in GHL AI Studio. Fixes from here are committed to that repo; GHL pulls them.
+- scripts/sync-ghl.sh (monorepo -> GHL) is retired: it would overwrite the tools. evidapath/dev keeps the
+  data pipeline (research, Sanity) only.
+- Before committing to GHL's repo on a Mac: commit only the files you changed by name (the case-clashing
+  route files show as modified on macOS and must not be committed).
