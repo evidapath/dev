@@ -64,7 +64,7 @@ What they mean in practice here:
 ## Rule 3. Who does what
 
 - Subhan runs: Sanity applies (`scripts/apply-sanity-mutations.sh`), staging deploys
-  (`wrangler deploy`), GHL pushes (`scripts/sync-ghl.sh --push`), Studio deploys, AI Studio
+  (`wrangler deploy`), pushes to GHL's repo, Studio deploys, AI Studio
   publish. Claude writes pending files under `fact-checks/pending/`, dry-runs them, and
   gives him the commands. The Bash guard hook blocks Claude from running these.
 - Claude may commit and push to `github.com/evidapath/dev` (public repo), after a secret

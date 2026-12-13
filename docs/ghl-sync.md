@@ -26,3 +26,5 @@ evidapath/dev (source of truth)
 - Server secrets live in GHL → More → Cloud → Secrets: `SANITY_READ_TOKEN` (a **Viewer** token).
   Do **not** set `SANITY_PERSPECTIVE` there, so only published Sanity content is shown, never drafts.
   Project ID and dataset default to `jxwrtsiz` / `staging` in `src/lib/sanity.server.ts`.
+
+> RETIRED 13 Dec 2026: the app is now built in GHL AI Studio; the sync script below would overwrite that work. See docs/tool-tests/README.md and CLAUDE.md "The app code".
